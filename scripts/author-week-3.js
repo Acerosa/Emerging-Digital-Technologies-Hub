@@ -107,12 +107,12 @@ const week3Activities = [
   activity(
     "week-3-starter",
     "Welcome to Week 3",
-    "Retrieve where data lives, then set the focus for cloud service models (AC1.1).",
+    "Retrieve where data lives, then set the focus on cloud service models.",
     "Starter",
     [
       block("week-3-starter-h", "heading", { text: "Welcome to Week 3", level: 2 }),
       block("week-3-starter-p1", "paragraph", {
-        text: "This week you outline cloud technology and distinguish SaaS, IaaS, PaaS and DaaS (AC1.1)."
+        text: "This week you outline cloud technology and distinguish SaaS, IaaS, PaaS and DaaS."
       }),
       block("week-3-starter-p2", "paragraph", {
         text: "By the end, define cloud computing, match everyday services to a model, and write a short cloud profile."
@@ -528,7 +528,7 @@ const week3Activities = [
     [
       block("week-3-profile-h", "heading", { text: "Cloud technology profile", level: 2 }),
       block("week-3-profile-p", "paragraph", {
-        text: "Independent task: build a short profile you could reuse when outlining technologies for AC1.1 practice. This is formative, not Gateway assignment evidence."
+        text: "Independent task: build a short profile you could reuse when outlining emerging technologies. This is formative practice, not official Gateway assignment evidence."
       }),
       reflection(
         "week-3-profile-q",
@@ -597,7 +597,7 @@ const sessions = JSON.parse(fs.readFileSync(sessionsPath, "utf8"));
 const week3Session = sessions.find((item) => item.id === "week-3-session");
 if (!week3Session) throw new Error("week-3-session missing");
 week3Session.metadata.summary =
-  "One 1.5-hour session: cloud technology, SaaS, IaaS, PaaS, DaaS, benefits, dependencies and a cloud profile (AC1.1).";
+  "One 1.5-hour session: cloud technology, SaaS, IaaS, PaaS, DaaS, benefits, dependencies and a cloud profile.";
 if (!week3Session.metadata.status) week3Session.metadata.status = "available";
 week3Session.relationships.activities = activityIds;
 fs.writeFileSync(sessionsPath, `${JSON.stringify(sessions, null, 2)}\n`);
@@ -606,7 +606,7 @@ const weeks = JSON.parse(fs.readFileSync(path.join(ROOT, "weeks.json"), "utf8"))
 const week3 = weeks.find((item) => item.id === "week-3");
 if (week3) {
   week3.metadata.professionalPractice =
-    "LO1 / AC 1.1 - outline cloud technology and service models (SaaS, IaaS, PaaS, DaaS)";
+    "Outline cloud technology and service models (SaaS, IaaS, PaaS, DaaS)";
   fs.writeFileSync(path.join(ROOT, "weeks.json"), `${JSON.stringify(weeks, null, 2)}\n`);
 }
 

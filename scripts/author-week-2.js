@@ -107,12 +107,12 @@ const week2Activities = [
   activity(
     "week-2-starter",
     "Welcome to Week 2",
-    "Set the focus for AC1.1: outline IoT, connected devices, RFID, NFC and wearables.",
+    "Set the focus for this week: outline IoT, connected devices, RFID, NFC and wearables.",
     "Starter",
     [
       block("week-2-starter-h", "heading", { text: "Welcome to Week 2", level: 2 }),
       block("week-2-starter-p1", "paragraph", {
-        text: "This week you outline Internet of Things (IoT), connected devices, RFID, NFC and wearables (AC1.1)."
+        text: "This week you outline Internet of Things (IoT), connected devices, RFID, NFC and wearables."
       }),
       block("week-2-starter-p2", "paragraph", {
         text: "By the end, define each technology, give an example, and note one benefit and one risk."
@@ -468,7 +468,7 @@ const week2Activities = [
     [
       block("week-2-reflection-h", "heading", { text: "Portfolio reflection", level: 2 }),
       block("week-2-reflection-p", "paragraph", {
-        text: "Write one example each for IoT, RFID, NFC and wearables. This is practice only, not Gateway assignment evidence."
+        text: "Write one example each for IoT, RFID, NFC and wearables. This is formative practice, not official Gateway assignment evidence."
       }),
       reflection(
         "week-2-reflection-q",
@@ -515,6 +515,9 @@ const week2Activities = [
   )
 ];
 
+const week2Reflection = week2Activities.find((item) => item.id === "week-2-reflection");
+if (week2Reflection) week2Reflection.version = "0.1.1";
+
 const activityIds = week2Activities.map((item) => item.id);
 
 const activitiesPath = path.join(ROOT, "activities.json");
@@ -534,7 +537,7 @@ const sessions = JSON.parse(fs.readFileSync(sessionsPath, "utf8"));
 const week2Session = sessions.find((item) => item.id === "week-2-session");
 if (!week2Session) throw new Error("week-2-session missing");
 week2Session.metadata.summary =
-  "One 1.5-hour session: IoT, connected devices, RFID, NFC, wearables, benefits, risks and privacy (AC1.1).";
+  "One 1.5-hour session: IoT, connected devices, RFID, NFC, wearables, benefits, risks and privacy.";
 if (!week2Session.metadata.status) week2Session.metadata.status = "available";
 week2Session.relationships.activities = activityIds;
 fs.writeFileSync(sessionsPath, `${JSON.stringify(sessions, null, 2)}\n`);
@@ -543,7 +546,7 @@ const weeks = JSON.parse(fs.readFileSync(path.join(ROOT, "weeks.json"), "utf8"))
 const week2 = weeks.find((item) => item.id === "week-2");
 if (week2) {
   week2.metadata.professionalPractice =
-    "LO1 / AC 1.1 - outline IoT, connected devices, RFID, NFC and wearables";
+    "Outline IoT, connected devices, RFID, NFC and wearables";
   fs.writeFileSync(path.join(ROOT, "weeks.json"), `${JSON.stringify(weeks, null, 2)}\n`);
 }
 

@@ -2,7 +2,7 @@
 "use strict";
 
 /**
- * Author Week 11: Benefits of emerging technologies (AC2.2).
+ * Author Week 11: Benefits of emerging technologies and how to measure them.
  * Regenerates week-11 activities, session, week row and package.json.
  * Only week-11-* activities and the week-11 session/week rows are replaced;
  * content for other weeks (for example weeks 9 and 10) is preserved.
@@ -151,11 +151,11 @@ const week11Activities = [
   build(
     "week-11-starter",
     "Welcome to Week 11",
-    "Introduce AC2.2 benefits of emerging technologies and how to measure them after adoption.",
+    "Introduce benefits of emerging technologies for organisations and how to measure them after adoption.",
     "Starter",
     5,
     [
-      "This week you explain the benefits of emerging technologies for organisations. This is part of Assessment Criterion (AC) 2.2 and Learning Outcome (LO) 2. A benefit is the improvement an organisation gets after it has adopted a technology.",
+      "This week you explain the benefits of emerging technologies for organisations. A benefit is the improvement an organisation gets after it has adopted a technology.",
       "Think of the last three weeks as a chain. In Week 9 you looked at the objective an organisation wants to reach. In Week 10 you looked at the reason for investing. This week asks: what actually improved, and how could the organisation measure it?",
       {
         title: "Benefit, not decision",
@@ -579,7 +579,7 @@ const week11Activities = [
       mc(
         "week-11-sales-opportunities",
         2,
-        "Which sentence is best for an Assignment 2 style explanation?",
+        "Which sentence is best for a clear explanation with reason and technology?",
         "Mobile payments could increase sales by letting customers buy wherever they are",
         [
           "Mobile payments will definitely double sales",
@@ -1386,13 +1386,13 @@ const week11Activities = [
   activity(
     "week-11-reflection",
     "Reflection: benefits for a selected organisation",
-    "Assignment 2 preparation: explain how two benefits of an emerging technology could be achieved.",
+    "Explain how two benefits of an emerging technology could be achieved.",
     "Reflection",
     [
       heading("week-11-reflection-h", "Reflection: benefits for a selected organisation"),
       para(
         "week-11-reflection-p1",
-        "This is practice for Assignment 2 and for AC2.2. It is formative, so it is not marked as Gateway evidence and there is no model answer to copy. Choose an organisation and one emerging technology it could use. Harbour View Stores is fine if you want to use it."
+        "This is formative practice and summative-style preparation. It is not official assignment evidence and there is no model answer to copy. Choose an organisation and one emerging technology it could use. Harbour View Stores is fine if you want to use it."
       ),
       para(
         "week-11-reflection-p2",
@@ -1441,7 +1441,7 @@ sessions.push(
       title: "Week 11 session",
       kind: "session",
       summary:
-        "One 1.5-hour session on benefits of emerging technologies, measurement and Assignment 2 preparation (AC2.2).",
+        "One 1.5-hour session on benefits of emerging technologies, measurement and summative-style practice.",
       sortOrder: 1,
       defaultOpen: true,
       status: "available"
@@ -1462,7 +1462,7 @@ weeks.push(
       teachingWeek: 11,
       title: "Benefits of Emerging Technologies",
       status: "planned",
-      professionalPractice: "LO2 / AC 2.2 - explain benefits of emerging technologies for organisations",
+      professionalPractice: "Explain benefits of emerging technologies for organisations",
       route: "week-11/"
     },
     {
@@ -1473,11 +1473,17 @@ weeks.push(
     }
   )
 );
+weeks.sort((a, b) => Number(a.metadata?.teachingWeek || 0) - Number(b.metadata?.teachingWeek || 0));
 fs.writeFileSync(weeksPath, `${JSON.stringify(weeks, null, 2)}\n`);
 
 const curriculumPath = path.join(ROOT, "curriculum.json");
 const curriculum = JSON.parse(fs.readFileSync(curriculumPath, "utf8"));
 if (!curriculum.relationships.weeks.includes("week-11")) curriculum.relationships.weeks.push("week-11");
+curriculum.relationships.weeks = [...new Set(curriculum.relationships.weeks)].sort((a, b) => {
+  const na = Number(String(a).replace(/^week-/, "")) || 0;
+  const nb = Number(String(b).replace(/^week-/, "")) || 0;
+  return na - nb;
+});
 fs.writeFileSync(curriculumPath, `${JSON.stringify(curriculum, null, 2)}\n`);
 
 const pkg = content.loadPackageSync(ROOT, {

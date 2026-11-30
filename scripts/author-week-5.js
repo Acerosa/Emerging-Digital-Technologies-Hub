@@ -2,7 +2,7 @@
 "use strict";
 
 /**
- * Author Week 5: VR, AR, 3D printing and 4D printing (AC1.1).
+ * Author Week 5: VR, AR, 3D printing and 4D printing.
  * Regenerates week-5 activities, session, week row and package.json.
  */
 
@@ -129,13 +129,13 @@ const week5Activities = [
   activity(
     "week-5-starter",
     "Welcome to Week 5",
-    "Recap Week 4 AI ideas, then set the focus for VR, AR, 3D printing and 4D printing (AC1.1).",
+    "Recap Week 4 AI ideas, then set the focus on VR, AR, 3D printing and 4D printing.",
     "Starter",
     [
       heading("week-5-starter-h", "Welcome to Week 5"),
       para(
         "week-5-starter-p1",
-        "This week you outline four more emerging technologies: virtual reality (VR), augmented reality (AR), 3D printing and 4D printing (AC1.1)."
+        "This week you outline four more emerging technologies: virtual reality (VR), augmented reality (AR), 3D printing and 4D printing."
       ),
       callout(
         "week-5-starter-c",
@@ -161,7 +161,7 @@ const week5Activities = [
       ),
       sc(
         "week-5-starter-q2",
-        "Which four technologies will you outline this week for AC1.1?",
+        "Which four technologies will you outline this week?",
         [
           "Email, spreadsheets, passwords and printers only",
           "Virtual reality, augmented reality, 3D printing and 4D printing",
@@ -169,7 +169,7 @@ const week5Activities = [
           "Only cloud storage and Wi-Fi routers"
         ],
         "b",
-        "Correct. This week focuses on VR, AR, 3D printing and 4D printing so you can outline them for AC1.1.",
+        "Correct. This week focuses on VR, AR, 3D printing and 4D printing so you can outline them clearly.",
         "Not quite. Read the welcome text again. This week is about VR, AR, 3D printing and 4D printing."
       )
     ],
@@ -1211,7 +1211,7 @@ const week5Activities = [
       ),
       para(
         "week-5-4d-future-p3",
-        "For AC1.1, you should be able to outline the idea and give a sensible example. You should also say clearly when something is still experimental."
+        "You should be able to outline the idea and give a sensible example. You should also say clearly when something is still experimental."
       ),
       sc(
         "week-5-4d-future-q1",
@@ -1383,7 +1383,7 @@ const week5Activities = [
   activity(
     "week-5-knowledge-check",
     "Knowledge check: VR, AR and printing",
-    "Check key AC1.1 ideas from this week without repeating earlier wording.",
+    "Check key ideas from this week without repeating earlier wording.",
     "Knowledge check",
     [
       heading("week-5-kc-h", "Knowledge check"),
@@ -1520,13 +1520,13 @@ const week5Activities = [
   activity(
     "week-5-reflection",
     "Extension: technology profile homework",
-    "Optional homework: build a short AC1.1-style profile of one Week 5 technology.",
+    "Optional homework: build a short profile of one Week 5 technology.",
     "Extension",
     [
       heading("week-5-ref-h", "Extension: technology profile homework"),
       para(
         "week-5-ref-p",
-        "Optional homework or research: choose VR, AR, 3D printing or 4D printing and write a short profile you could reuse when outlining technologies for AC1.1 practice. This is formative, not Gateway assignment evidence."
+        "Optional homework or research: choose VR, AR, 3D printing or 4D printing and write a short profile you could reuse when outlining emerging technologies. This is formative practice, not official Gateway assignment evidence."
       ),
       reflection(
         "week-5-ref-q",
@@ -1582,7 +1582,7 @@ sessions.push(envelope(
   {
     title: "Week 5 session",
     kind: "session",
-    summary: "One 1.5-hour session: VR, AR, 3D printing, 4D printing, benefits, limitations and Pixel Forge Games scenarios (AC1.1).",
+    summary: "One 1.5-hour session: VR, AR, 3D printing, 4D printing, benefits, limitations and Pixel Forge Games scenarios.",
     sortOrder: 1,
     defaultOpen: true,
     status: "available"
@@ -1602,7 +1602,7 @@ weeks.push(envelope(
     teachingWeek: 5,
     title: "Virtual Reality, Augmented Reality, 3D Printing and 4D Printing",
     status: "planned",
-    professionalPractice: "LO1 / AC 1.1 - outline VR, AR, 3D printing and 4D printing",
+    professionalPractice: "Outline VR, AR, 3D printing and 4D printing",
     route: "week-5/"
   },
   {

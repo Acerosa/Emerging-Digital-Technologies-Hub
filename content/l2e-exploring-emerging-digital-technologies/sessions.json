@@ -37,7 +37,7 @@
     "metadata": {
       "title": "Week 2 session",
       "kind": "session",
-      "summary": "One 1.5-hour session: IoT, connected devices, RFID, NFC, wearables, benefits, risks and privacy (AC1.1).",
+      "summary": "One 1.5-hour session: IoT, connected devices, RFID, NFC, wearables, benefits, risks and privacy.",
       "sortOrder": 1,
       "defaultOpen": true,
       "status": "available"
@@ -69,7 +69,7 @@
     "metadata": {
       "title": "Week 3 session",
       "kind": "session",
-      "summary": "One 1.5-hour session: cloud technology, SaaS, IaaS, PaaS, DaaS, benefits, dependencies and a cloud profile (AC1.1).",
+      "summary": "One 1.5-hour session: cloud technology, SaaS, IaaS, PaaS, DaaS, benefits, dependencies and a cloud profile.",
       "sortOrder": 1,
       "defaultOpen": true,
       "status": "available"
@@ -103,7 +103,7 @@
     "metadata": {
       "title": "Week 4 session",
       "kind": "session",
-      "summary": "One 1.5-hour session: AI and intelligent computing, smart devices, robots, neural networks, benefits, limitations and applied scenarios (AC1.1).",
+      "summary": "One 1.5-hour session: AI and intelligent computing, smart devices, robots, neural networks, benefits, limitations and applied scenarios.",
       "sortOrder": 1,
       "defaultOpen": true,
       "status": "available"
@@ -143,7 +143,7 @@
     "metadata": {
       "title": "Week 5 session",
       "kind": "session",
-      "summary": "One 1.5-hour session: VR, AR, 3D printing, 4D printing, benefits, limitations and Pixel Forge Games scenarios (AC1.1).",
+      "summary": "One 1.5-hour session: VR, AR, 3D printing, 4D printing, benefits, limitations and Pixel Forge Games scenarios.",
       "sortOrder": 1,
       "defaultOpen": true,
       "status": "available"
@@ -194,7 +194,7 @@
     "metadata": {
       "title": "Week 6 session",
       "kind": "session",
-      "summary": "One 1.5-hour session: 5G, IPv6, blockchain, serverless computing, SD-WAN, uses, limitations and Pixel Forge Games scenarios (AC1.1).",
+      "summary": "One 1.5-hour session: 5G, IPv6, blockchain, serverless computing, SD-WAN, uses, limitations and Pixel Forge Games scenarios.",
       "sortOrder": 1,
       "defaultOpen": true,
       "status": "available"
@@ -243,7 +243,7 @@
     "metadata": {
       "title": "Week 7 session",
       "kind": "session",
-      "summary": "One 1.5-hour session: drones, social media, vlogs, Pixel Forge scenarios and AC1.1 consolidation.",
+      "summary": "One 1.5-hour session: drones, social media, vlogs, Pixel Forge scenarios and emerging technologies consolidation.",
       "sortOrder": 1,
       "defaultOpen": true,
       "status": "available"
@@ -282,56 +282,12 @@
   {
     "schema": "lp.content.session",
     "schemaVersion": "0.1.0",
-    "id": "week-8-session",
-    "version": "0.1.0",
-    "metadata": {
-      "title": "Week 8 session",
-      "kind": "session",
-      "summary": "One 1.5-hour session: personal and business uses of emerging technologies, Pixel Forge scenarios and AC2.1 practice.",
-      "sortOrder": 1,
-      "defaultOpen": true,
-      "status": "available"
-    },
-    "relationships": {
-      "week": "week-8",
-      "activities": [
-        "week-8-starter",
-        "week-8-personal-business",
-        "week-8-recap-uses",
-        "week-8-personal-ai-iot",
-        "week-8-personal-cloud-vr-ar",
-        "week-8-personal-5g-media",
-        "week-8-personal-apply",
-        "week-8-business-ai-iot-cloud",
-        "week-8-business-immersive-drones",
-        "week-8-business-media-chain-serverless",
-        "week-8-business-apply",
-        "week-8-classify-context",
-        "week-8-match-apps",
-        "week-8-pf-dev-support",
-        "week-8-pf-multiplayer-marketing",
-        "week-8-pf-scenarios",
-        "week-8-remote-feedback",
-        "week-8-choose-fit",
-        "week-8-both-contexts",
-        "week-8-compare",
-        "week-8-compare-write",
-        "week-8-knowledge-check",
-        "week-8-knowledge-check-b",
-        "week-8-reflection",
-        "week-8-exit"
-      ]
-    }
-  },
-  {
-    "schema": "lp.content.session",
-    "schemaVersion": "0.1.0",
     "id": "week-9-session",
     "version": "0.1.0",
     "metadata": {
       "title": "Week 9 session",
       "kind": "session",
-      "summary": "One 1.5-hour session on business objectives, problems vs solutions, and emerging technologies that support objectives (AC2.1).",
+      "summary": "One 1.5-hour session on business objectives, problems vs solutions, and emerging technologies that support objectives.",
       "sortOrder": 1,
       "defaultOpen": true,
       "status": "available"
@@ -375,7 +331,7 @@
     "metadata": {
       "title": "Week 10 session",
       "kind": "session",
-      "summary": "One 1.5-hour session on why organisations invest in emerging technologies, productivity, efficiency, growth and competitiveness (AC2.2).",
+      "summary": "One 1.5-hour session on why organisations invest in emerging technologies, productivity, efficiency, growth and competitiveness.",
       "sortOrder": 1,
       "defaultOpen": true,
       "status": "available"
@@ -419,7 +375,7 @@
     "metadata": {
       "title": "Week 11 session",
       "kind": "session",
-      "summary": "One 1.5-hour session on benefits of emerging technologies, measurement and Assignment 2 preparation (AC2.2).",
+      "summary": "One 1.5-hour session on benefits of emerging technologies, measurement and summative-style practice.",
       "sortOrder": 1,
       "defaultOpen": true,
       "status": "available"
@@ -452,6 +408,50 @@
         "week-11-measure-before-after",
         "week-11-measure-mixed",
         "week-11-reflection"
+      ]
+    }
+  },
+  {
+    "schema": "lp.content.session",
+    "schemaVersion": "0.1.0",
+    "id": "week-8-session",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Week 8 session",
+      "kind": "session",
+      "summary": "One 1.5-hour session: personal and business uses of emerging technologies, Pixel Forge scenarios and practice explaining uses.",
+      "sortOrder": 1,
+      "defaultOpen": true,
+      "status": "available"
+    },
+    "relationships": {
+      "week": "week-8",
+      "activities": [
+        "week-8-starter",
+        "week-8-personal-business",
+        "week-8-recap-uses",
+        "week-8-personal-ai-iot",
+        "week-8-personal-cloud-vr-ar",
+        "week-8-personal-5g-media",
+        "week-8-personal-apply",
+        "week-8-business-ai-iot-cloud",
+        "week-8-business-immersive-drones",
+        "week-8-business-media-chain-serverless",
+        "week-8-business-apply",
+        "week-8-classify-context",
+        "week-8-match-apps",
+        "week-8-pf-dev-support",
+        "week-8-pf-multiplayer-marketing",
+        "week-8-pf-scenarios",
+        "week-8-remote-feedback",
+        "week-8-choose-fit",
+        "week-8-both-contexts",
+        "week-8-compare",
+        "week-8-compare-write",
+        "week-8-knowledge-check",
+        "week-8-knowledge-check-b",
+        "week-8-reflection",
+        "week-8-exit"
       ]
     }
   }

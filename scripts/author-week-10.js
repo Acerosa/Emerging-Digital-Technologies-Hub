@@ -2,7 +2,7 @@
 "use strict";
 
 /**
- * Author Week 10: Why organisations invest in emerging technologies (AC2.2).
+ * Author Week 10: Why organisations invest in emerging technologies.
  * Regenerates week-10 activities, session, week row and package.json.
  * Only week-10-* activities and the week-10 session/week rows are replaced.
  */
@@ -147,13 +147,13 @@ const week10Activities = [
   activity(
     "week-10-starter",
     "Welcome to Week 10",
-    "Introduce AC2.2: why organisations invest in emerging technologies, and link Weeks 9, 10 and 11.",
+    "Introduce why organisations invest in emerging technologies, and link Weeks 9, 10 and 11.",
     "Starter",
     [
       heading("week-10-starter-h", "Welcome to Week 10"),
       para(
         "week-10-starter-p1",
-        "This week you explain why organisations invest in emerging technologies for Assessment Criterion (AC) 2.2, which sits under Learning Outcome (LO) 2. You have already met technologies such as Artificial Intelligence (AI), cloud computing and the Internet of Things (IoT). Now the question is different: why would an organisation spend money and time on them?"
+        "This week you explain why organisations invest in emerging technologies. You have already met technologies such as Artificial Intelligence (AI), cloud computing and the Internet of Things (IoT). Now the question is different: why would an organisation spend money and time on them?"
       ),
       callout(
         "week-10-starter-c",
@@ -173,7 +173,7 @@ const week10Activities = [
           "Calculating detailed profit and loss tables",
           "Repairing computer hardware"
         ],
-        "Correct. AC2.2 is about the reasons organisations invest.",
+        "Correct. This week is about the reasons organisations invest.",
         "Not quite. This week is about the reasons behind investment decisions, not technical features or advanced finance."
       ),
       mc(
@@ -1292,13 +1292,13 @@ const week10Activities = [
   activity(
     "week-10-reflection",
     "Reflection: why should an organisation invest?",
-    "Practise explaining why an organisation should invest in a technology linked to a specific need (Assignment 2 preparation).",
+    "Practise explaining why an organisation should invest in a technology linked to a specific need.",
     "Reflection",
     [
       heading("week-10-reflection-h", "Reflection: why should an organisation invest?"),
       para(
         "week-10-reflection-p1",
-        "This task helps you prepare for Assignment 2. It is formative practice and not Gateway assignment evidence. You will practise the skill of explaining a reason for investment. Do not copy anything from this course as a finished answer. Use your own words."
+        "This is formative practice and summative-style preparation. It is not official assignment evidence. You will practise a clear explanation with reason and technology. Do not copy anything from this course as a finished answer. Use your own words."
       ),
       para(
         "week-10-reflection-p2",
@@ -1333,7 +1333,7 @@ sessions.push(
       title: "Week 10 session",
       kind: "session",
       summary:
-        "One 1.5-hour session on why organisations invest in emerging technologies, productivity, efficiency, growth and competitiveness (AC2.2).",
+        "One 1.5-hour session on why organisations invest in emerging technologies, productivity, efficiency, growth and competitiveness.",
       sortOrder: 1,
       defaultOpen: true,
       status: "available"
@@ -1354,7 +1354,7 @@ weeks.push(
       teachingWeek: 10,
       title: "Why Organisations Invest in Emerging Technologies",
       status: "planned",
-      professionalPractice: "LO2 / AC 2.2 - explain why organisations invest in emerging technologies",
+      professionalPractice: "Explain why organisations invest in emerging technologies",
       route: "week-10/"
     },
     {
@@ -1365,11 +1365,17 @@ weeks.push(
     }
   )
 );
+weeks.sort((a, b) => Number(a.metadata?.teachingWeek || 0) - Number(b.metadata?.teachingWeek || 0));
 fs.writeFileSync(weeksPath, `${JSON.stringify(weeks, null, 2)}\n`);
 
 const curriculumPath = path.join(ROOT, "curriculum.json");
 const curriculum = JSON.parse(fs.readFileSync(curriculumPath, "utf8"));
 if (!curriculum.relationships.weeks.includes("week-10")) curriculum.relationships.weeks.push("week-10");
+curriculum.relationships.weeks = [...new Set(curriculum.relationships.weeks)].sort((a, b) => {
+  const na = Number(String(a).replace(/^week-/, "")) || 0;
+  const nb = Number(String(b).replace(/^week-/, "")) || 0;
+  return na - nb;
+});
 fs.writeFileSync(curriculumPath, `${JSON.stringify(curriculum, null, 2)}\n`);
 
 const pkg = content.loadPackageSync(ROOT, {

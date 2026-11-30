@@ -8,7 +8,7 @@
       "teachingWeek": 1,
       "title": "Introduction to New and Emerging Digital Technologies",
       "status": "available",
-      "professionalPractice": "LO1 / AC 1.1 - outline different new and emerging digital technologies",
+      "professionalPractice": "Outline different new and emerging digital technologies",
       "route": "week-1/"
     },
     "relationships": {
@@ -31,7 +31,7 @@
       "teachingWeek": 2,
       "title": "Internet of Things, RFID, NFC and Wearables",
       "status": "available",
-      "professionalPractice": "LO1 / AC 1.1 - outline IoT, connected devices, RFID, NFC and wearables",
+      "professionalPractice": "Outline IoT, connected devices, RFID, NFC and wearables",
       "route": "week-2/"
     },
     "relationships": {
@@ -54,7 +54,7 @@
       "teachingWeek": 3,
       "title": "Cloud Technology, SaaS, IaaS, PaaS and DaaS",
       "status": "available",
-      "professionalPractice": "LO1 / AC 1.1 - outline cloud technology and service models (SaaS, IaaS, PaaS, DaaS)",
+      "professionalPractice": "Outline cloud technology and service models (SaaS, IaaS, PaaS, DaaS)",
       "route": "week-3/"
     },
     "relationships": {
@@ -77,7 +77,7 @@
       "teachingWeek": 4,
       "title": "AI and Intelligent Computing: Smart Devices, Robots and Neural Networks",
       "status": "planned",
-      "professionalPractice": "LO1 / AC 1.1 - outline AI and intelligent computing: smart devices, robots and neural networks",
+      "professionalPractice": "Outline AI and intelligent computing: smart devices, robots and neural networks",
       "route": "week-4/"
     },
     "relationships": {
@@ -100,7 +100,7 @@
       "teachingWeek": 5,
       "title": "Virtual Reality, Augmented Reality, 3D Printing and 4D Printing",
       "status": "planned",
-      "professionalPractice": "LO1 / AC 1.1 - outline VR, AR, 3D printing and 4D printing",
+      "professionalPractice": "Outline VR, AR, 3D printing and 4D printing",
       "route": "week-5/"
     },
     "relationships": {
@@ -123,7 +123,7 @@
       "teachingWeek": 6,
       "title": "5G, IPv6, Blockchain, Serverless Computing and SD-WAN",
       "status": "planned",
-      "professionalPractice": "LO1 / AC 1.1 - outline 5G, IPv6, blockchain, serverless computing and SD-WAN",
+      "professionalPractice": "Outline 5G, IPv6, blockchain, serverless computing and SD-WAN",
       "route": "week-6/"
     },
     "relationships": {
@@ -146,7 +146,7 @@
       "teachingWeek": 7,
       "title": "Drones, Social Media, Vlogs and Emerging Technologies Consolidation",
       "status": "planned",
-      "professionalPractice": "LO1 / AC 1.1 - outline drones, social media, vlogs and consolidate emerging technologies",
+      "professionalPractice": "Outline drones, social media, vlogs and consolidate emerging technologies",
       "route": "week-7/"
     },
     "relationships": {
@@ -169,7 +169,7 @@
       "teachingWeek": 8,
       "title": "Personal and Business Uses of Emerging Technologies",
       "status": "planned",
-      "professionalPractice": "LO2 / AC 2.1 - explain personal and business uses of emerging technologies",
+      "professionalPractice": "Explain personal and business uses of emerging technologies",
       "route": "week-8/"
     },
     "relationships": {
@@ -192,7 +192,7 @@
       "teachingWeek": 9,
       "title": "Business Objectives",
       "status": "planned",
-      "professionalPractice": "LO2 / AC 2.1 - explain personal and business uses of emerging technologies",
+      "professionalPractice": "Explain personal and business uses of emerging technologies",
       "route": "week-9/"
     },
     "relationships": {
@@ -215,7 +215,7 @@
       "teachingWeek": 10,
       "title": "Why Organisations Invest in Emerging Technologies",
       "status": "planned",
-      "professionalPractice": "LO2 / AC 2.2 - explain why organisations invest in emerging technologies",
+      "professionalPractice": "Explain why organisations invest in emerging technologies",
       "route": "week-10/"
     },
     "relationships": {
@@ -238,7 +238,7 @@
       "teachingWeek": 11,
       "title": "Benefits of Emerging Technologies",
       "status": "planned",
-      "professionalPractice": "LO2 / AC 2.2 - explain benefits of emerging technologies for organisations",
+      "professionalPractice": "Explain benefits of emerging technologies for organisations",
       "route": "week-11/"
     },
     "relationships": {

@@ -2,7 +2,7 @@
 "use strict";
 
 /**
- * Author Week 7: Drones, social media, vlogs and AC1.1 consolidation.
+ * Author Week 7: Drones, social media, vlogs and emerging technologies consolidation.
  * Regenerates week-7 activities, session, week row and package.json.
  */
 
@@ -124,18 +124,18 @@ const week7Activities = [
   activity(
     "week-7-starter",
     "Welcome to Week 7",
-    "Recap Week 6 ideas, then set the focus for drones, social media, vlogs and AC1.1 consolidation.",
+    "Recap Week 6 ideas, then set the focus for drones, social media, vlogs and consolidating earlier technologies.",
     "Starter",
     [
       heading("week-7-starter-h", "Welcome to Week 7"),
       para(
         "week-7-starter-p1",
-        "This week you outline drones, social media and vlogs. You then consolidate emerging technologies from Weeks 1 to 6 for Assessment Criterion (AC) 1.1."
+        "This week you outline drones, social media and vlogs. You then consolidate emerging technologies from Weeks 1 to 6 using clear definitions and real-world uses."
       ),
       callout(
         "week-7-starter-c",
         "By the end of this week",
-        "You will be able to say what drones, social media and vlogs are, give practical uses for each, and match earlier technologies to simple real-world examples. This is the last teaching week focused on AC1.1 before later learning outcomes."
+        "You will be able to say what drones, social media and vlogs are, give practical uses for each, and match earlier technologies to simple real-world examples. This is the last teaching week focused on outlining emerging technologies before you move on to explaining how they are used."
       ),
       para(
         "week-7-starter-p2",
@@ -156,15 +156,15 @@ const week7Activities = [
       ),
       sc(
         "week-7-starter-q2",
-        "What will you focus on this week for AC1.1?",
+        "What will you focus on this week when outlining emerging technologies?",
         [
           "Only spreadsheet formulas and paper filing",
           "Drones, social media, vlogs, then consolidation of emerging technologies from earlier weeks",
-          "Only AC2.2 cost tables with no technology outlines",
+          "Only investment cost tables with no technology outlines",
           "Only repairing physical network cables"
         ],
         "b",
-        "Correct. This week adds three technologies and consolidates AC1.1 ideas from Weeks 1 to 6.",
+        "Correct. This week adds three technologies and consolidates outline ideas from Weeks 1 to 6.",
         "Not quite. Read the welcome text again."
       )
     ],
@@ -204,7 +204,7 @@ const week7Activities = [
         [
           "Promotional footage, announcements and development diaries support player engagement",
           "Games never use video or online communities",
-          "AC1.1 only covers printers",
+          "Outlining technologies only covers 3D printers",
           "Drones replace the need for any game design"
         ],
         "a",
@@ -228,7 +228,7 @@ const week7Activities = [
       ),
       para(
         "week-7-drone-intro-p2",
-        "People often control drones from the ground with a remote controller or an app. Some drones can follow set routes more independently. You do not need deep engineering detail for AC1.1. Focus on what they are and what they are used for."
+        "People often control drones from the ground with a remote controller or an app. Some drones can follow set routes more independently. You do not need deep engineering detail at Level 2. Focus on what they are and what they are used for."
       ),
       callout(
         "week-7-drone-intro-c",
@@ -881,11 +881,11 @@ const week7Activities = [
 
   activity(
     "week-7-consolidate-map",
-    "AC1.1 consolidation: match technologies",
+    "Consolidation: match technologies",
     "Match earlier emerging technologies to simple use cases.",
     "Classification",
     [
-      heading("week-7-consolidate-map-h", "AC1.1 consolidation: match technologies"),
+      heading("week-7-consolidate-map-h", "Consolidation: match technologies"),
       para(
         "week-7-consolidate-map-p",
         "Use Weeks 1 to 6 ideas. Pick the technology that best fits each short need."
@@ -939,11 +939,11 @@ const week7Activities = [
   ),
   activity(
     "week-7-consolidate-check",
-    "AC1.1 consolidation: quick outlines",
+    "Consolidation: quick outlines",
     "Check that learners can outline key technologies from earlier weeks.",
     "Knowledge check",
     [
-      heading("week-7-consolidate-check-h", "AC1.1 consolidation: quick outlines"),
+      heading("week-7-consolidate-check-h", "Consolidation: quick outlines"),
       sc(
         "week-7-consolidate-check-q1",
         "Which statement about the Internet of Things (IoT) is correct?",
@@ -1014,11 +1014,11 @@ const week7Activities = [
   ),
   activity(
     "week-7-consolidate-write",
-    "AC1.1 consolidation: short written outline",
+    "Consolidation: short written outline",
     "Write a short outline of two technologies and one real-world use for each.",
     "Application",
     [
-      heading("week-7-consolidate-write-h", "AC1.1 consolidation: short written outline"),
+      heading("week-7-consolidate-write-h", "Consolidation: short written outline"),
       para(
         "week-7-consolidate-write-p",
         "Pick any two technologies from Weeks 1 to 7. Keep explanations short and clear."
@@ -1109,14 +1109,14 @@ const week7Activities = [
   ),
   activity(
     "week-7-knowledge-check-b",
-    "Knowledge check: AC1.1 judgements",
-    "Apply consolidation ideas to short cases without moving into AC2 depth.",
+    "Knowledge check: judging technology outlines",
+    "Apply consolidation ideas to short cases without moving into use explanations in depth.",
     "Knowledge check",
     [
-      heading("week-7-kcb-h", "Knowledge check: AC1.1 judgements"),
+      heading("week-7-kcb-h", "Knowledge check: judging technology outlines"),
       sc(
         "week-7-kcb-q1",
-        "A learner must outline a technology and give one use. Which answer is best quality for AC1.1 practice?",
+        "A learner must outline a technology and give one use. Which answer is best quality for outline practice?",
         [
           "RFID uses radio tags to identify items; warehouses can scan tagged stock",
           "RFID is magic and needs no explanation",
@@ -1124,12 +1124,12 @@ const week7Activities = [
           "RFID only means writing essays about brand values"
         ],
         "a",
-        "Correct. Clear outline plus a practical use matches AC1.1 practice.",
+        "Correct. Clear outline plus a practical use is strong outline practice.",
         "Not quite. Keep meaning and use plain and specific."
       ),
       sc(
         "week-7-kcb-q2",
-        "Which statement stays within AC1.1-style outlining?",
+        "Which statement stays within clear technology outlining?",
         [
           "Cloud SaaS delivers software online; a studio can use it for email or design tools",
           "A full financial investment case for every department with no technology definition",
@@ -1137,7 +1137,7 @@ const week7Activities = [
           "Ignoring what the technology does"
         ],
         "a",
-        "Correct. Definition plus use is the AC1.1 focus here.",
+        "Correct. Definition plus use is the focus here.",
         "Not quite. Avoid drifting into deep cost or investment analysis."
       ),
       sc(
@@ -1155,7 +1155,7 @@ const week7Activities = [
       ),
       sc(
         "week-7-kcb-q4",
-        "Before finishing AC1.1 practice, what should a learner be able to do?",
+        "Before finishing consolidation practice, what should a learner be able to do?",
         [
           "Identify key emerging technologies, explain them simply, and give real-world uses",
           "Memorise every chip voltage on a drone",
@@ -1171,14 +1171,14 @@ const week7Activities = [
   ),
   activity(
     "week-7-reflection",
-    "Extension: AC1.1 technology profile homework",
+    "Extension: technology profile homework",
     "Optional homework: profile one Week 7 technology or compare two unit technologies.",
     "Extension",
     [
-      heading("week-7-ref-h", "Extension: AC1.1 technology profile homework"),
+      heading("week-7-ref-h", "Extension: technology profile homework"),
       para(
         "week-7-ref-p",
-        "Optional homework: choose drones, social media or vlogs, or compare one of them with an earlier technology. This is formative, not Gateway assignment evidence."
+        "Optional homework: choose drones, social media or vlogs, or compare one of them with an earlier technology. This is formative practice, not official assignment evidence."
       ),
       reflection(
         "week-7-ref-q",
@@ -1192,7 +1192,7 @@ const week7Activities = [
   activity(
     "week-7-exit",
     "Exit ticket",
-    "Quick check on drones, social media, vlogs and AC1.1 consolidation confidence.",
+    "Quick check on drones, social media, vlogs and consolidation confidence.",
     "Exit ticket",
     [
       heading("week-7-exit-h", "Exit ticket"),
@@ -1200,18 +1200,18 @@ const week7Activities = [
         "week-7-exit-q1",
         "Which short summary is correct?",
         [
-          "Drones are unmanned aircraft; social media shares and engages online; vlogs are video blogs; AC1.1 needs clear outlines and real-world uses of emerging technologies",
+          "Drones are unmanned aircraft; social media shares and engages online; vlogs are video blogs; clear outlines need definitions and real-world uses of emerging technologies",
           "Drones, social media and vlogs are three names for IPv6 only",
-          "AC1.1 only means memorising chip voltages",
+          "Good outlines only mean memorising chip voltages",
           "Vlogs cannot be shared and drones never use cameras"
         ],
         "a",
-        "Correct. That summary keeps this week's ideas and AC1.1 focus clear.",
+        "Correct. That summary keeps this week's ideas and outline quality clear.",
         "Not quite. Keep each idea separate and practical."
       ),
       para(
         "week-7-exit-p",
-        "Tell your tutor how confident you feel outlining drones, social media, vlogs and the earlier AC1.1 technologies."
+        "Tell your tutor how confident you feel outlining drones, social media, vlogs and the earlier emerging technologies."
       )
     ],
     2
@@ -1236,7 +1236,7 @@ sessions.push(
       title: "Week 7 session",
       kind: "session",
       summary:
-        "One 1.5-hour session: drones, social media, vlogs, Pixel Forge scenarios and AC1.1 consolidation.",
+        "One 1.5-hour session: drones, social media, vlogs, Pixel Forge scenarios and emerging technologies consolidation.",
       sortOrder: 1,
       defaultOpen: true,
       status: "available"
@@ -1257,7 +1257,7 @@ weeks.push(
       teachingWeek: 7,
       title: "Drones, Social Media, Vlogs and Emerging Technologies Consolidation",
       status: "planned",
-      professionalPractice: "LO1 / AC 1.1 - outline drones, social media, vlogs and consolidate emerging technologies",
+      professionalPractice: "Outline drones, social media, vlogs and consolidate emerging technologies",
       route: "week-7/"
     },
     {
