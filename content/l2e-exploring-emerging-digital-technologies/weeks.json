@@ -182,5 +182,74 @@
         "week-8-session"
       ]
     }
+  },
+  {
+    "schema": "lp.content.week",
+    "schemaVersion": "0.1.0",
+    "id": "week-9",
+    "version": "0.1.0",
+    "metadata": {
+      "teachingWeek": 9,
+      "title": "Business Objectives",
+      "status": "planned",
+      "professionalPractice": "LO2 / AC 2.1 - explain personal and business uses of emerging technologies",
+      "route": "week-9/"
+    },
+    "relationships": {
+      "curriculum": "l2e-exploring-emerging-digital-technologies-curriculum",
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "sessions": [
+        "week-9-session"
+      ]
+    }
+  },
+  {
+    "schema": "lp.content.week",
+    "schemaVersion": "0.1.0",
+    "id": "week-10",
+    "version": "0.1.0",
+    "metadata": {
+      "teachingWeek": 10,
+      "title": "Why Organisations Invest in Emerging Technologies",
+      "status": "planned",
+      "professionalPractice": "LO2 / AC 2.2 - explain why organisations invest in emerging technologies",
+      "route": "week-10/"
+    },
+    "relationships": {
+      "curriculum": "l2e-exploring-emerging-digital-technologies-curriculum",
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "sessions": [
+        "week-10-session"
+      ]
+    }
+  },
+  {
+    "schema": "lp.content.week",
+    "schemaVersion": "0.1.0",
+    "id": "week-11",
+    "version": "0.1.0",
+    "metadata": {
+      "teachingWeek": 11,
+      "title": "Benefits of Emerging Technologies",
+      "status": "planned",
+      "professionalPractice": "LO2 / AC 2.2 - explain benefits of emerging technologies for organisations",
+      "route": "week-11/"
+    },
+    "relationships": {
+      "curriculum": "l2e-exploring-emerging-digital-technologies-curriculum",
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "sessions": [
+        "week-11-session"
+      ]
+    }
   }
 ]

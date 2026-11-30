@@ -322,5 +322,137 @@
         "week-8-exit"
       ]
     }
+  },
+  {
+    "schema": "lp.content.session",
+    "schemaVersion": "0.1.0",
+    "id": "week-9-session",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Week 9 session",
+      "kind": "session",
+      "summary": "One 1.5-hour session on business objectives, problems vs solutions, and emerging technologies that support objectives (AC2.1).",
+      "sortOrder": 1,
+      "defaultOpen": true,
+      "status": "available"
+    },
+    "relationships": {
+      "week": "week-9",
+      "activities": [
+        "week-9-starter",
+        "week-9-what-is-objective",
+        "week-9-why-objectives",
+        "week-9-problem-objective-solution",
+        "week-9-marketing-reach",
+        "week-9-marketing-promote",
+        "week-9-marketing-personalise",
+        "week-9-marketing-tech",
+        "week-9-data-why",
+        "week-9-data-behaviour",
+        "week-9-data-patterns",
+        "week-9-data-decisions",
+        "week-9-service-needs",
+        "week-9-service-response",
+        "week-9-service-availability",
+        "week-9-service-personal",
+        "week-9-collab-employees",
+        "week-9-collab-remote",
+        "week-9-collab-sharing",
+        "week-9-collab-locations",
+        "week-9-scenario-retail",
+        "week-9-scenario-health",
+        "week-9-scenario-logistics",
+        "week-9-scenario-games",
+        "week-9-reflection"
+      ]
+    }
+  },
+  {
+    "schema": "lp.content.session",
+    "schemaVersion": "0.1.0",
+    "id": "week-10-session",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Week 10 session",
+      "kind": "session",
+      "summary": "One 1.5-hour session on why organisations invest in emerging technologies, productivity, efficiency, growth and competitiveness (AC2.2).",
+      "sortOrder": 1,
+      "defaultOpen": true,
+      "status": "available"
+    },
+    "relationships": {
+      "week": "week-10",
+      "activities": [
+        "week-10-starter",
+        "week-10-what-is-investment",
+        "week-10-why-spend",
+        "week-10-purchase-vs-invest",
+        "week-10-consider-needs",
+        "week-10-productivity-meaning",
+        "week-10-productivity-more-work",
+        "week-10-productivity-reduce-manual",
+        "week-10-productivity-automation",
+        "week-10-efficiency-meaning",
+        "week-10-efficiency-waste",
+        "week-10-efficiency-processes",
+        "week-10-productivity-vs-efficiency",
+        "week-10-growth-markets",
+        "week-10-growth-customers",
+        "week-10-growth-expand",
+        "week-10-growth-scale",
+        "week-10-competitive-meaning",
+        "week-10-competitive-expectations",
+        "week-10-competitive-improve",
+        "week-10-competitive-respond",
+        "week-10-invest-decide-a",
+        "week-10-invest-decide-b",
+        "week-10-invest-decide-c",
+        "week-10-reflection"
+      ]
+    }
+  },
+  {
+    "schema": "lp.content.session",
+    "schemaVersion": "0.1.0",
+    "id": "week-11-session",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Week 11 session",
+      "kind": "session",
+      "summary": "One 1.5-hour session on benefits of emerging technologies, measurement and Assignment 2 preparation (AC2.2).",
+      "sortOrder": 1,
+      "defaultOpen": true,
+      "status": "available"
+    },
+    "relationships": {
+      "week": "week-11",
+      "activities": [
+        "week-11-starter",
+        "week-11-ops-delays",
+        "week-11-ops-processes",
+        "week-11-ops-manual",
+        "week-11-ops-resources",
+        "week-11-sales-reach",
+        "week-11-sales-experience",
+        "week-11-sales-personalise",
+        "week-11-sales-opportunities",
+        "week-11-prod-more-tasks",
+        "week-11-prod-repetitive",
+        "week-11-prod-support",
+        "week-11-prod-output",
+        "week-11-cost-waste",
+        "week-11-cost-energy",
+        "week-11-cost-admin",
+        "week-11-cost-maintenance",
+        "week-11-brand-meaning",
+        "week-11-brand-perception",
+        "week-11-brand-innovation",
+        "week-11-brand-trust",
+        "week-11-measure-ways",
+        "week-11-measure-before-after",
+        "week-11-measure-mixed",
+        "week-11-reflection"
+      ]
+    }
   }
 ]
