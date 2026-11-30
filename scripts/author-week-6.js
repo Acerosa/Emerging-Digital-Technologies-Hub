@@ -2,7 +2,7 @@
 "use strict";
 
 /**
- * Author Week 6: 5G, IPv6, Blockchain, Serverless Computing and SD-WAN (AC1.1).
+ * Author Week 6: 5G, IPv6, Blockchain, Serverless Computing and SD-WAN.
  * Regenerates week-6 activities, session, week row and package.json.
  */
 
@@ -129,13 +129,13 @@ const week6Activities = [
   activity(
     "week-6-starter",
     "Welcome to Week 6",
-    "Recap Week 5 ideas, then set the focus for 5G, IPv6, blockchain, serverless computing and SD-WAN (AC1.1).",
+    "Recap Week 5 ideas, then set the focus on 5G, IPv6, blockchain, serverless computing and SD-WAN.",
     "Starter",
     [
       heading("week-6-starter-h", "Welcome to Week 6"),
       para(
         "week-6-starter-p1",
-        "This week you outline five more emerging technologies: 5G (fifth-generation mobile networks), IPv6 (Internet Protocol version 6), blockchain, serverless computing and SD-WAN (Software-Defined Wide Area Network) (AC1.1)."
+        "This week you outline five more emerging technologies: 5G (fifth-generation mobile networks), IPv6 (Internet Protocol version 6), blockchain, serverless computing and SD-WAN (Software-Defined Wide Area Network)."
       ),
       callout(
         "week-6-starter-c",
@@ -161,7 +161,7 @@ const week6Activities = [
       ),
       sc(
         "week-6-starter-q2",
-        "Which five technologies will you outline this week for AC1.1?",
+        "Which five technologies will you outline this week?",
         [
           "Email, printers, passwords, spreadsheets and calculators only",
           "5G, IPv6, blockchain, serverless computing and SD-WAN",
@@ -169,7 +169,7 @@ const week6Activities = [
           "Only robots and RFID tags"
         ],
         "b",
-        "Correct. This week focuses on 5G, IPv6, blockchain, serverless computing and SD-WAN so you can outline them for AC1.1.",
+        "Correct. This week focuses on 5G, IPv6, blockchain, serverless computing and SD-WAN so you can outline them clearly.",
         "Not quite. Read the welcome text again. This week covers five networking and computing technologies."
       )
     ],
@@ -210,7 +210,7 @@ const week6Activities = [
           "Because the topics cover mobile networks, IP addressing, cloud code and site-to-site networking",
           "Because the only topic this week is 3D printing plastic cases",
           "Because games never use networks",
-          "Because AC1.1 only covers paper-based technologies"
+          "Because emerging digital technologies are limited to paper-based tools"
         ],
         "a",
         "Correct. Mobile networks, addressing, cloud functions and wide-area links all appear in this week's five technologies.",
@@ -1081,7 +1081,7 @@ const week6Activities = [
       heading("week-6-match-uses-h", "Match each technology to a suitable use"),
       para(
         "week-6-match-uses-p",
-        "Read each need carefully. Choose the technology that fits best for AC1.1 outlining practice."
+        "Read each need carefully. Choose the technology that fits best for outlining practice."
       ),
       classify(
         "week-6-match-uses-q",
@@ -1285,7 +1285,7 @@ const week6Activities = [
         ],
         "a",
         "Correct. Outline uses without claiming one perfect design for everything.",
-        "Not quite. Keep a balanced AC1.1-style outline."
+        "Not quite. Keep a balanced outline with benefits and limitations."
       ),
       sc(
         "week-6-kc-q5",
@@ -1368,13 +1368,13 @@ const week6Activities = [
   activity(
     "week-6-reflection",
     "Extension: technology profile homework",
-    "Optional homework: build a short AC1.1-style profile of one Week 6 technology.",
+    "Optional homework: build a short profile of one Week 6 technology.",
     "Extension",
     [
       heading("week-6-ref-h", "Extension: technology profile homework"),
       para(
         "week-6-ref-p",
-        "Optional homework or research: choose 5G, IPv6, blockchain, serverless computing or SD-WAN and write a short profile you could reuse when outlining technologies for AC1.1 practice. This is formative, not Gateway assignment evidence."
+        "Optional homework or research: choose 5G, IPv6, blockchain, serverless computing or SD-WAN and write a short profile you could reuse when outlining emerging technologies. This is formative practice, not official Gateway assignment evidence."
       ),
       reflection(
         "week-6-ref-q",
@@ -1402,7 +1402,7 @@ const week6Activities = [
           "Serverless computing means no computers exist anywhere"
         ],
         "a",
-        "Correct. That short summary keeps the five ideas distinct for AC1.1.",
+        "Correct. That short summary keeps the five ideas distinct.",
         "Not quite. Keep each technology's main job separate in your outline."
       ),
       para(
@@ -1432,7 +1432,7 @@ sessions.push(
       title: "Week 6 session",
       kind: "session",
       summary:
-        "One 1.5-hour session: 5G, IPv6, blockchain, serverless computing, SD-WAN, uses, limitations and Pixel Forge Games scenarios (AC1.1).",
+        "One 1.5-hour session: 5G, IPv6, blockchain, serverless computing, SD-WAN, uses, limitations and Pixel Forge Games scenarios.",
       sortOrder: 1,
       defaultOpen: true,
       status: "available"
@@ -1454,7 +1454,7 @@ weeks.push(
       teachingWeek: 6,
       title: "5G, IPv6, Blockchain, Serverless Computing and SD-WAN",
       status: "planned",
-      professionalPractice: "LO1 / AC 1.1 - outline 5G, IPv6, blockchain, serverless computing and SD-WAN",
+      professionalPractice: "Outline 5G, IPv6, blockchain, serverless computing and SD-WAN",
       route: "week-6/"
     },
     {

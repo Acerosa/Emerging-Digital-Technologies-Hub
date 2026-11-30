@@ -124,11 +124,11 @@ const week4Activities = [
   activity(
     "week-4-starter",
     "Welcome to Week 4",
-    "Recap the Week 3 cloud models, then set the focus for AI and intelligent computing (AC1.1).",
+    "Recap the Week 3 cloud models, then set the focus on AI and intelligent computing.",
     "Starter",
     [
       heading("week-4-starter-h", "Welcome to Week 4"),
-      para("week-4-starter-p1", "This week you outline artificial intelligence (AI) and intelligent computing: smart devices, robots and neural networks (AC1.1)."),
+      para("week-4-starter-p1", "This week you outline artificial intelligence (AI) and intelligent computing: smart devices, robots and neural networks."),
       callout(
         "week-4-starter-c",
         "By the end of this week",
@@ -847,7 +847,7 @@ const week4Activities = [
     "Extension",
     [
       heading("week-4-ref-h", "Extension: AI technology profile"),
-      para("week-4-ref-p", "Optional homework or research: build a short profile you could reuse when outlining technologies for AC1.1 practice. This is formative, not Gateway assignment evidence."),
+      para("week-4-ref-p", "Optional homework or research: build a short profile you could reuse when outlining emerging technologies. This is formative practice, not official Gateway assignment evidence."),
       reflection(
         "week-4-ref-q",
         "Choose one AI-enabled device or system, such as a smart speaker, robot vacuum, self-driving car or recommendation system. Explain what it does, what data or sensors it uses, what the AI part does, one benefit and one limitation.",
@@ -899,7 +899,7 @@ sessions.push(envelope(
   {
     title: "Week 4 session",
     kind: "session",
-    summary: "One 1.5-hour session: AI and intelligent computing, smart devices, robots, neural networks, benefits, limitations and applied scenarios (AC1.1).",
+    summary: "One 1.5-hour session: AI and intelligent computing, smart devices, robots, neural networks, benefits, limitations and applied scenarios.",
     sortOrder: 1,
     defaultOpen: true,
     status: "available"
@@ -919,7 +919,7 @@ weeks.push(envelope(
     teachingWeek: 4,
     title: "AI and Intelligent Computing: Smart Devices, Robots and Neural Networks",
     status: "planned",
-    professionalPractice: "LO1 / AC 1.1 - outline AI and intelligent computing: smart devices, robots and neural networks",
+    professionalPractice: "Outline AI and intelligent computing: smart devices, robots and neural networks",
     route: "week-4/"
   },
   {

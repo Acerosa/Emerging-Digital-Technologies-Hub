@@ -2,7 +2,7 @@
 "use strict";
 
 /**
- * Author Week 8: Personal and business uses of emerging technologies (AC2.1).
+ * Author Week 8: Personal and business uses of emerging technologies.
  * Regenerates week-8 activities, session, week row and package.json.
  */
 
@@ -124,18 +124,18 @@ const week8Activities = [
   activity(
     "week-8-starter",
     "Welcome to Week 8",
-    "Introduce AC2.1 personal and business uses. Recap that Weeks 1 to 7 already outlined the technologies.",
+    "Introduce personal and business uses. Recap that Weeks 1 to 7 already outlined the technologies.",
     "Starter",
     [
       heading("week-8-starter-h", "Welcome to Week 8"),
       para(
         "week-8-starter-p1",
-        "This week you explain personal and business uses of emerging technologies for Assessment Criterion (AC) 2.1. You already outlined what many technologies are in Weeks 1 to 7. Now you focus on how people and organisations use them."
+        "This week you explain personal and business uses of emerging technologies. You already outlined what many technologies are in Weeks 1 to 7. Now you focus on how people and organisations use them."
       ),
       callout(
         "week-8-starter-c",
-        "AC1.1 versus AC2.1",
-        "AC1.1 is about identifying and outlining technologies. AC2.1 is about explaining how those technologies are used in personal and business contexts."
+        "Outlining technologies versus explaining uses",
+        "Earlier weeks were about identifying and outlining technologies. This week is about explaining how those technologies are used in personal and business contexts."
       ),
       para(
         "week-8-starter-p2",
@@ -143,7 +143,7 @@ const week8Activities = [
       ),
       sc(
         "week-8-starter-q1",
-        "What is the main focus of AC2.1 in this week?",
+        "What is the main focus of this week?",
         [
           "Explaining personal and business uses of emerging technologies",
           "Memorising every chip voltage inside a drone",
@@ -151,17 +151,17 @@ const week8Activities = [
           "Ignoring all real-world examples"
         ],
         "a",
-        "Correct. AC2.1 asks you to explain uses in personal and business contexts.",
+        "Correct. This week asks you to explain uses in personal and business contexts.",
         "Not quite. This week is about how technologies are used, not deep engineering or investment analysis."
       ),
       sc(
         "week-8-starter-q2",
-        "How does AC2.1 differ from AC1.1?",
+        "How does explaining uses differ from outlining a technology?",
         [
-          "AC1.1 outlines what technologies are; AC2.1 explains how they are used by people and organisations",
+          "Outlining describes what a technology is; explaining uses describes how people and organisations apply it",
           "They are identical and only rename the same task",
-          "AC2.1 only means drawing cables",
-          "AC1.1 only covers social media passwords"
+          "Explaining uses only means drawing cables",
+          "Outlining only covers social media passwords"
         ],
         "a",
         "Correct. First identify/outline, then explain uses.",
@@ -223,7 +223,7 @@ const week8Activities = [
   activity(
     "week-8-recap-uses",
     "From outline to use",
-    "Bridge AC1.1 outlines into AC2.1 use explanations with short examples.",
+    "Bridge technology outlines into use explanations with short examples.",
     "Teaching",
     [
       heading("week-8-recap-uses-h", "From outline to use"),
@@ -237,7 +237,7 @@ const week8Activities = [
       ),
       sc(
         "week-8-recap-uses-q1",
-        "Which answer shows an AC2.1-style use explanation?",
+        "Which answer shows a clear use explanation?",
         [
           "Cloud computing is used by Pixel Forge to host shared build files for remote artists",
           "Cloud",
@@ -246,7 +246,7 @@ const week8Activities = [
         ],
         "a",
         "Correct. The sentence explains a clear organisational use.",
-        "Not quite. AC2.1 needs purpose and context, not only a label."
+        "Not quite. A use explanation needs purpose and context, not only a label."
       ),
       sc(
         "week-8-recap-uses-q2",
@@ -254,8 +254,8 @@ const week8Activities = [
         [
           "Outline: what VR is; use: staff training in a headset at Pixel Forge",
           "Outline and use are the same single word with no example",
-          "Use explanations are banned in AC2.1",
-          "Only costs belong in AC2.1"
+          "Use explanations should never mention people or organisations",
+          "Only investment figures belong in a use explanation"
         ],
         "a",
         "Correct. Separate the outline from the use.",
@@ -277,7 +277,7 @@ const week8Activities = [
       ),
       para(
         "week-8-personal-ai-iot-p2",
-        "Personal IoT uses include smart home devices (lights, thermostats) and wearables that track steps or heart rate. The point for AC2.1 is the use, not redesigning the hardware."
+        "Personal IoT uses include smart home devices (lights, thermostats) and wearables that track steps or heart rate. Focus on the use, not redesigning the hardware."
       ),
       sc(
         "week-8-personal-ai-iot-q1",
@@ -707,7 +707,7 @@ const week8Activities = [
       ),
       para(
         "week-8-pf-dev-support-p2",
-        "For player support, AI-assisted tools can suggest answers, while social media and help desks collect feedback. The AC2.1 skill is explaining the use, not listing tool brands."
+        "For player support, AI-assisted tools can suggest answers, while social media and help desks collect feedback. Explain the use, not just list tool brands."
       ),
       sc(
         "week-8-pf-dev-support-q1",
@@ -883,7 +883,7 @@ const week8Activities = [
         "Which explanation best describes a feedback use?",
         [
           "Social channels collect player comments; AI can help group common themes for the studio",
-          "Feedback must be ignored to finish AC2.1",
+          "Player feedback should be ignored when explaining uses",
           "Feedback only means printing random posters",
           "Feedback replaces electricity"
         ],
@@ -960,7 +960,7 @@ const week8Activities = [
       ),
       para(
         "week-8-both-contexts-p2",
-        "For AC2.1, say clearly which purpose you mean. If both apply, give one personal example and one business example."
+        "When you explain a use, say clearly which purpose you mean. If both apply, give one personal example and one business example."
       ),
       sc(
         "week-8-both-contexts-q1",
@@ -979,8 +979,8 @@ const week8Activities = [
         "week-8-both-contexts-q2",
         "Why should learners label the context?",
         [
-          "So the examiner can see whether the use is personal, business, or intentionally both",
-          "Because AC2.1 forbids examples",
+          "So the reader can see whether the use is personal, business, or intentionally both",
+          "Because use explanations must never include examples",
           "Because technologies have no users",
           "Because context never matters"
         ],
@@ -1000,7 +1000,7 @@ const week8Activities = [
       heading("week-8-compare-h", "Compare the same technology in two contexts"),
       para(
         "week-8-compare-p",
-        "Good AC2.1 answers name the technology, state each use, and say how the purpose differs."
+        "Good use explanations name the technology, state each use, and say how the purpose differs."
       ),
       sc(
         "week-8-compare-q1",
@@ -1030,11 +1030,11 @@ const week8Activities = [
       ),
       sc(
         "week-8-compare-q3",
-        "A learner says VR is only for fun. What should they add for AC2.1?",
+        "A learner says VR is only for fun. What should they add?",
         [
           "A business example such as staff training or immersive product demos",
-          "Nothing: one use is always enough for every criterion",
-          "A full AC2.2 cost spreadsheet only",
+          "Nothing: one use is always enough",
+          "A full investment and benefits spreadsheet only",
           "A claim that VR never has business uses"
         ],
         "a",
@@ -1080,17 +1080,17 @@ const week8Activities = [
   activity(
     "week-8-knowledge-check",
     "Knowledge check: personal and business uses",
-    "Check AC2.1 understanding of uses and contexts.",
+    "Check understanding of personal and business uses and contexts.",
     "Knowledge check",
     [
       heading("week-8-kc-h", "Knowledge check: personal and business uses"),
       sc(
         "week-8-kc-q1",
-        "Which statement best describes AC2.1 practice this week?",
+        "Which statement best describes practice this week?",
         [
           "Explain how emerging technologies are used personally and in business",
           "Only rename technologies without any uses",
-          "Only calculate investment returns for AC2.2",
+          "Only calculate investment returns and organisational benefits",
           "Only list cable colours"
         ],
         "a",
@@ -1121,7 +1121,7 @@ const week8Activities = [
         ],
         "a",
         "Correct. The sentence states what 5G is used for.",
-        "Not quite. AC2.1 needs the purpose, not only the label."
+        "Not quite. A use explanation needs the purpose, not only the label."
       ),
       sc(
         "week-8-kc-q4",
@@ -1129,7 +1129,7 @@ const week8Activities = [
         [
           "Because the purpose and user context can change even when the technology type stays the same",
           "Because technologies never have purposes",
-          "Because AC2.1 forbids examples",
+          "Because use explanations must never include examples",
           "Because personal and business always mean identical tasks"
         ],
         "a",
@@ -1155,7 +1155,7 @@ const week8Activities = [
   activity(
     "week-8-knowledge-check-b",
     "Knowledge check: choose a suitable use",
-    "Select appropriate technologies for stated needs without AC2.2 depth.",
+    "Select appropriate technologies for stated needs without full investment analysis.",
     "Knowledge check",
     [
       heading("week-8-kcb-h", "Knowledge check: choose a suitable use"),
@@ -1200,7 +1200,7 @@ const week8Activities = [
       ),
       sc(
         "week-8-kcb-q4",
-        "Which response is too shallow for AC2.1?",
+        "Which response is too shallow for a use explanation?",
         [
           "Writing only the word \"cloud\" with no explanation of the use",
           "Explaining that cloud hosting keeps multiplayer available to players",
@@ -1209,7 +1209,7 @@ const week8Activities = [
         ],
         "a",
         "Correct. A bare name is not enough; explain the use.",
-        "Not quite. AC2.1 needs purpose and context."
+        "Not quite. A use explanation needs purpose and context."
       )
     ],
     5
@@ -1223,7 +1223,7 @@ const week8Activities = [
       heading("week-8-ref-h", "Extension: personal vs business profile"),
       para(
         "week-8-ref-p",
-        "Optional homework: choose one emerging technology and prepare a short AC2.1-style profile. This is formative, not Gateway assignment evidence."
+        "Optional homework: choose one emerging technology and prepare a short profile of personal and business uses. This is formative practice to try at home."
       ),
       reflection(
         "week-8-ref-q",
@@ -1237,7 +1237,7 @@ const week8Activities = [
   activity(
     "week-8-exit",
     "Exit ticket",
-    "Quick check that learners can explain personal and business uses for AC2.1.",
+    "Quick check that learners can explain personal and business uses.",
     "Exit ticket",
     [
       heading("week-8-exit-h", "Exit ticket"),
@@ -1245,13 +1245,13 @@ const week8Activities = [
         "week-8-exit-q1",
         "Which short summary is correct?",
         [
-          "Personal use serves individuals; business use serves organisations; the same technology can do both when the purpose changes; AC2.1 needs clear explanations of those uses",
-          "AC2.1 only means listing technology names with no uses",
+          "Personal use serves individuals; business use serves organisations; the same technology can do both when the purpose changes; clear explanations of those uses matter",
+          "Explaining uses only means listing technology names with no purpose",
           "Personal and business uses are impossible to compare",
           "Pixel Forge never uses any emerging technology"
         ],
         "a",
-        "Correct. That summary captures this week's AC2.1 focus.",
+        "Correct. That summary captures this week's focus on personal and business uses.",
         "Not quite. Keep uses and contexts clear."
       ),
       para(
@@ -1281,7 +1281,7 @@ sessions.push(
       title: "Week 8 session",
       kind: "session",
       summary:
-        "One 1.5-hour session: personal and business uses of emerging technologies, Pixel Forge scenarios and AC2.1 practice.",
+        "One 1.5-hour session: personal and business uses of emerging technologies, Pixel Forge scenarios and practice explaining uses.",
       sortOrder: 1,
       defaultOpen: true,
       status: "available"
@@ -1302,7 +1302,7 @@ weeks.push(
       teachingWeek: 8,
       title: "Personal and Business Uses of Emerging Technologies",
       status: "planned",
-      professionalPractice: "LO2 / AC 2.1 - explain personal and business uses of emerging technologies",
+      professionalPractice: "Explain personal and business uses of emerging technologies",
       route: "week-8/"
     },
     {
@@ -1313,11 +1313,17 @@ weeks.push(
     }
   )
 );
+weeks.sort((a, b) => Number(a.metadata?.teachingWeek || 0) - Number(b.metadata?.teachingWeek || 0));
 fs.writeFileSync(weeksPath, `${JSON.stringify(weeks, null, 2)}\n`);
 
 const curriculumPath = path.join(ROOT, "curriculum.json");
 const curriculum = JSON.parse(fs.readFileSync(curriculumPath, "utf8"));
 if (!curriculum.relationships.weeks.includes("week-8")) curriculum.relationships.weeks.push("week-8");
+curriculum.relationships.weeks = [...new Set(curriculum.relationships.weeks)].sort((a, b) => {
+  const na = Number(String(a).replace(/^week-/, "")) || 0;
+  const nb = Number(String(b).replace(/^week-/, "")) || 0;
+  return na - nb;
+});
 fs.writeFileSync(curriculumPath, `${JSON.stringify(curriculum, null, 2)}\n`);
 
 const pkg = content.loadPackageSync(ROOT, {

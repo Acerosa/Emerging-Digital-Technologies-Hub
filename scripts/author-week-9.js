@@ -2,7 +2,7 @@
 "use strict";
 
 /**
- * Author Week 9: Business objectives (AC2.1 continues, LO2).
+ * Author Week 9: Business objectives and how emerging technologies support them.
  * Regenerates week-9 activities, session, week row and package.json.
  */
 
@@ -137,13 +137,13 @@ const week9Activities = [
   activity(
     "week-9-starter",
     "Welcome to Week 9",
-    "Introduce business objectives and link them to the Week 8 uses of technology. AC2.1 continues.",
+    "Introduce business objectives and link them to the Week 8 uses of technology.",
     "Starter",
     [
       heading("week-9-starter-h", "Welcome to Week 9"),
       para(
         "week-9-starter-p1",
-        "In Week 8 you explained personal and business uses of emerging technologies for Assessment Criterion (AC) 2.1. This week you ask a different question: why does an organisation use a technology at all?"
+        "In Week 8 you explained personal and business uses of emerging technologies. This week you ask a different question: why does an organisation use a technology at all?"
       ),
       para(
         "week-9-starter-p2",
@@ -164,7 +164,7 @@ const week9Activities = [
           "Writing a full financial plan with costs and profits"
         ],
         "b",
-        "Correct. Week 9 links organisational goals to technologies that could help achieve them, which continues AC2.1.",
+        "Correct. Week 9 links organisational goals to technologies that could help achieve them, building on how you explained business uses in Week 8.",
         "Not quite. This week starts with what the organisation wants to achieve, not with device specifications or costs."
       ),
       scv(
@@ -1584,16 +1584,16 @@ const week9Activities = [
       ),
       scv(
         "week-9-scenario-games-q7",
-        "Why does this link to AC2.1?",
-        "AC2.1 asks you to explain how emerging technologies are used in business, including the goals they support",
+        "How does this link to business uses of emerging technologies?",
+        "It asks you to explain how emerging technologies are used in business, including the goals they support",
         [
-          "AC2.1 only asks you to name technologies",
-          "AC2.1 is about personal hobbies only",
-          "AC2.1 ignores the purpose of technology"
+          "It only asks you to name technologies",
+          "It is about personal hobbies only",
+          "It ignores the purpose of technology"
         ],
         "d",
-        "Correct. Explaining the objective behind a technology makes your AC2.1 explanation stronger.",
-        "Not quite. AC2.1 is about explaining uses and the purposes they serve."
+        "Correct. Explaining the objective behind a technology makes your explanation of business uses stronger.",
+        "Not quite. Business uses are about explaining uses and the purposes they serve."
       )
     ],
     12
@@ -1615,7 +1615,7 @@ const week9Activities = [
       ),
       para(
         "week-9-reflection-p2",
-        "This is formative practice that prepares you for Assignment 2. It is your own thinking, so there are no model answers to copy. Your tutor will give feedback on the clarity of your explanation."
+        "This is formative practice and summative-style preparation: you will practise a clear explanation with reason and technology. It is not official assignment evidence. It is your own thinking, so there are no model answers to copy. Your tutor will give feedback on the clarity of your explanation."
       ),
       callout(
         "week-9-reflection-c",
@@ -1660,7 +1660,7 @@ sessions.push(
       title: "Week 9 session",
       kind: "session",
       summary:
-        "One 1.5-hour session on business objectives, problems vs solutions, and emerging technologies that support objectives (AC2.1).",
+        "One 1.5-hour session on business objectives, problems vs solutions, and emerging technologies that support objectives.",
       sortOrder: 1,
       defaultOpen: true,
       status: "available"
@@ -1681,7 +1681,7 @@ weeks.push(
       teachingWeek: 9,
       title: "Business Objectives",
       status: "planned",
-      professionalPractice: "LO2 / AC 2.1 - explain personal and business uses of emerging technologies",
+      professionalPractice: "Explain personal and business uses of emerging technologies",
       route: "week-9/"
     },
     {
@@ -1692,11 +1692,17 @@ weeks.push(
     }
   )
 );
+weeks.sort((a, b) => Number(a.metadata?.teachingWeek || 0) - Number(b.metadata?.teachingWeek || 0));
 fs.writeFileSync(weeksPath, `${JSON.stringify(weeks, null, 2)}\n`);
 
 const curriculumPath = path.join(ROOT, "curriculum.json");
 const curriculum = JSON.parse(fs.readFileSync(curriculumPath, "utf8"));
 if (!curriculum.relationships.weeks.includes("week-9")) curriculum.relationships.weeks.push("week-9");
+curriculum.relationships.weeks = [...new Set(curriculum.relationships.weeks)].sort((a, b) => {
+  const na = Number(String(a).replace(/^week-/, "")) || 0;
+  const nb = Number(String(b).replace(/^week-/, "")) || 0;
+  return na - nb;
+});
 fs.writeFileSync(curriculumPath, `${JSON.stringify(curriculum, null, 2)}\n`);
 
 const pkg = content.loadPackageSync(ROOT, {
