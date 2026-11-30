@@ -24,10 +24,14 @@ describe("L2E package hydration", () => {
     expect(result.valid).toBe(true);
   });
 
-  it("exposes Weeks 1 to 8 for the learner home and week pages", () => {
+  it("exposes Weeks 1 to 11 for the learner home and week pages", () => {
     const weeks = homeWeeksFromPackage(pkg);
-    expect(weeks.map((item) => item.label)).toEqual(["Week 1", "Week 2", "Week 3", "Week 4", "Week 5", "Week 6", "Week 7", "Week 8"]);
-    expect(weeks.map((item) => item.path)).toEqual(["week-1/", "week-2/", "week-3/", "week-4/", "week-5/", "week-6/", "week-7/", "week-8/"]);
+    expect(weeks.map((item) => item.label)).toEqual([
+      "Week 1", "Week 2", "Week 3", "Week 4", "Week 5", "Week 6", "Week 7", "Week 8", "Week 9", "Week 10", "Week 11"
+    ]);
+    expect(weeks.map((item) => item.path)).toEqual([
+      "week-1/", "week-2/", "week-3/", "week-4/", "week-5/", "week-6/", "week-7/", "week-8/", "week-9/", "week-10/", "week-11/"
+    ]);
     expect(weeks[0].title).toBe("Introduction to New and Emerging Digital Technologies");
     expect(weeks[1].title).toBe("Internet of Things, RFID, NFC and Wearables");
     expect(weeks[2].title).toBe("Cloud Technology, SaaS, IaaS, PaaS and DaaS");
@@ -36,6 +40,9 @@ describe("L2E package hydration", () => {
     expect(weeks[5].title).toBe("5G, IPv6, Blockchain, Serverless Computing and SD-WAN");
     expect(weeks[6].title).toBe("Drones, Social Media, Vlogs and Emerging Technologies Consolidation");
     expect(weeks[7].title).toBe("Personal and Business Uses of Emerging Technologies");
+    expect(weeks[8].title).toBe("Business Objectives");
+    expect(weeks[9].title).toBe("Why Organisations Invest in Emerging Technologies");
+    expect(weeks[10].title).toBe("Benefits of Emerging Technologies");
     expect(weeks[0].current).toBe(true);
     const week1 = weekPageFromPackage(pkg, "week-1");
     expect(week1?.sessions.map((item) => item.id)).toEqual(["week-1-session"]);
@@ -449,6 +456,138 @@ describe("L2E package hydration", () => {
           expect(content.items?.every((item) => categoryIds.has(item.correctCategoryId)), block.id).toBe(true);
         }
       }
+    }
+  });
+
+  it("wires the Week 9 business objectives session with unique ids and a reflection", () => {
+    const published = structuredClone(bundled);
+    const week9 = published.weeks?.find((item) => item.id === "week-9");
+    if (!week9?.metadata) throw new Error("missing week-9");
+    week9.metadata.status = "available";
+    const page = weekPageFromPackage(published, "week-9");
+    const ids = page?.sessions[0]?.activities.map((item) => item.id) || [];
+    expect(page?.sessions.map((item) => item.id)).toEqual(["week-9-session"]);
+    expect(ids).toEqual([
+      "week-9-starter",
+      "week-9-what-is-objective",
+      "week-9-why-objectives",
+      "week-9-problem-objective-solution",
+      "week-9-marketing-reach",
+      "week-9-marketing-promote",
+      "week-9-marketing-personalise",
+      "week-9-marketing-tech",
+      "week-9-data-why",
+      "week-9-data-behaviour",
+      "week-9-data-patterns",
+      "week-9-data-decisions",
+      "week-9-service-needs",
+      "week-9-service-response",
+      "week-9-service-availability",
+      "week-9-service-personal",
+      "week-9-collab-employees",
+      "week-9-collab-remote",
+      "week-9-collab-sharing",
+      "week-9-collab-locations",
+      "week-9-scenario-retail",
+      "week-9-scenario-health",
+      "week-9-scenario-logistics",
+      "week-9-scenario-games",
+      "week-9-reflection"
+    ]);
+    expect(week9.relationships?.learningOutcomes).toEqual(["lo2"]);
+    const activities = ids.map((id) => pkg.activities.find((item) => item.id === id));
+    expect(activities.every(Boolean)).toBe(true);
+    const types = new Set(activities.flatMap((activity) => (activity?.blocks || []).map((block) => String(block.type))));
+    for (const type of ["single-choice", "classification", "short-response", "reflection"]) {
+      expect(types.has(type), type).toBe(true);
+    }
+  });
+
+  it("wires the Week 10 investment session with unique ids and a reflection", () => {
+    const published = structuredClone(bundled);
+    const week10 = published.weeks?.find((item) => item.id === "week-10");
+    if (!week10?.metadata) throw new Error("missing week-10");
+    week10.metadata.status = "available";
+    const page = weekPageFromPackage(published, "week-10");
+    const ids = page?.sessions[0]?.activities.map((item) => item.id) || [];
+    expect(page?.sessions.map((item) => item.id)).toEqual(["week-10-session"]);
+    expect(ids).toEqual([
+      "week-10-starter",
+      "week-10-what-is-investment",
+      "week-10-why-spend",
+      "week-10-purchase-vs-invest",
+      "week-10-consider-needs",
+      "week-10-productivity-meaning",
+      "week-10-productivity-more-work",
+      "week-10-productivity-reduce-manual",
+      "week-10-productivity-automation",
+      "week-10-efficiency-meaning",
+      "week-10-efficiency-waste",
+      "week-10-efficiency-processes",
+      "week-10-productivity-vs-efficiency",
+      "week-10-growth-markets",
+      "week-10-growth-customers",
+      "week-10-growth-expand",
+      "week-10-growth-scale",
+      "week-10-competitive-meaning",
+      "week-10-competitive-expectations",
+      "week-10-competitive-improve",
+      "week-10-competitive-respond",
+      "week-10-invest-decide-a",
+      "week-10-invest-decide-b",
+      "week-10-invest-decide-c",
+      "week-10-reflection"
+    ]);
+    expect(week10.relationships?.learningOutcomes).toEqual(["lo2"]);
+    const activities = ids.map((id) => pkg.activities.find((item) => item.id === id));
+    expect(activities.every(Boolean)).toBe(true);
+    const types = new Set(activities.flatMap((activity) => (activity?.blocks || []).map((block) => String(block.type))));
+    for (const type of ["single-choice", "classification", "short-response", "reflection"]) {
+      expect(types.has(type), type).toBe(true);
+    }
+  });
+
+  it("wires the Week 11 benefits session with unique ids and a reflection", () => {
+    const published = structuredClone(bundled);
+    const week11 = published.weeks?.find((item) => item.id === "week-11");
+    if (!week11?.metadata) throw new Error("missing week-11");
+    week11.metadata.status = "available";
+    const page = weekPageFromPackage(published, "week-11");
+    const ids = page?.sessions[0]?.activities.map((item) => item.id) || [];
+    expect(page?.sessions.map((item) => item.id)).toEqual(["week-11-session"]);
+    expect(ids).toEqual([
+      "week-11-starter",
+      "week-11-ops-delays",
+      "week-11-ops-processes",
+      "week-11-ops-manual",
+      "week-11-ops-resources",
+      "week-11-sales-reach",
+      "week-11-sales-experience",
+      "week-11-sales-personalise",
+      "week-11-sales-opportunities",
+      "week-11-prod-more-tasks",
+      "week-11-prod-repetitive",
+      "week-11-prod-support",
+      "week-11-prod-output",
+      "week-11-cost-waste",
+      "week-11-cost-energy",
+      "week-11-cost-admin",
+      "week-11-cost-maintenance",
+      "week-11-brand-meaning",
+      "week-11-brand-perception",
+      "week-11-brand-innovation",
+      "week-11-brand-trust",
+      "week-11-measure-ways",
+      "week-11-measure-before-after",
+      "week-11-measure-mixed",
+      "week-11-reflection"
+    ]);
+    expect(week11.relationships?.learningOutcomes).toEqual(["lo2"]);
+    const activities = ids.map((id) => pkg.activities.find((item) => item.id === id));
+    expect(activities.every(Boolean)).toBe(true);
+    const types = new Set(activities.flatMap((activity) => (activity?.blocks || []).map((block) => String(block.type))));
+    for (const type of ["single-choice", "classification", "short-response", "reflection"]) {
+      expect(types.has(type), type).toBe(true);
     }
   });
 

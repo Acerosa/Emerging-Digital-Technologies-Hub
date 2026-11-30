@@ -11,7 +11,7 @@ export const APP_CONFIG = Object.freeze({
   submissionContractVersion: "0.1.0",
   schemaVersion: "0.1.0",
   contentPackageVersion: "0.1.0",
-  currentPhase: "Weeks 1 to 8: LO1 AC1.1 and LO2 AC2.1 formative teaching",
+  currentPhase: "Weeks 1 to 11: LO1 AC1.1 and LO2 AC2.1–AC2.2 formative teaching",
   navigation: Object.freeze([
     Object.freeze({ id: "home", label: "Home", path: "" }),
     Object.freeze({ id: "week-1", label: "Week 1", path: "week-1/" }),
@@ -22,6 +22,9 @@ export const APP_CONFIG = Object.freeze({
     Object.freeze({ id: "week-6", label: "Week 6: 5G, IPv6, blockchain, serverless and SD-WAN", path: "week-6/" }),
     Object.freeze({ id: "week-7", label: "Week 7: Drones, social media, vlogs and AC1.1 consolidation", path: "week-7/" }),
     Object.freeze({ id: "week-8", label: "Week 8: Personal and business uses of emerging technologies", path: "week-8/" }),
+    Object.freeze({ id: "week-9", label: "Week 9: Business objectives", path: "week-9/" }),
+    Object.freeze({ id: "week-10", label: "Week 10: Why organisations invest in emerging technologies", path: "week-10/" }),
+    Object.freeze({ id: "week-11", label: "Week 11: Benefits of emerging technologies", path: "week-11/" }),
     Object.freeze({ id: "course-guide", label: "Course Guide", path: "course-guide/" }),
     Object.freeze({ id: "resources", label: "Resources", path: "resources/" }),
     Object.freeze({ id: "help", label: "Help", path: "help/" }),
@@ -37,6 +40,9 @@ export const APP_CONFIG = Object.freeze({
     "week-6",
     "week-7",
     "week-8",
+    "week-9",
+    "week-10",
+    "week-11",
     "course-guide"
   ]),
   features: Object.freeze({

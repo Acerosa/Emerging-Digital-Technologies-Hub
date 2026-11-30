@@ -63,8 +63,8 @@ describe("L2E shared week visibility", () => {
 
     render(<L2eNavigation items={buildL2eNavigation(".", live)} brandTitle="L2E" />);
     const nav = screen.getByRole("navigation", { name: "Main navigation" });
-    expect(within(nav).queryByRole("link", { name: /Week 1/ })).toBeNull();
-    expect(within(nav).getByText(/Week 1/)).toBeTruthy();
+    expect(within(nav).queryByRole("link", { name: /^Week 1(?!\d)/ })).toBeNull();
+    expect(within(nav).getByText(/^Week 1$/)).toBeTruthy();
     cleanup();
 
     render(<WeekPage weekId="week-1" root=".." pkg={runtimeContentPackage(live)} />);
@@ -391,6 +391,64 @@ describe("L2E shared week visibility", () => {
     await waitFor(() => {
       expect(within(article).getByText(/Personal use is for an individual's own life/)).toBeTruthy();
     });
+  });
+
+  it("H6 — Weeks 9 to 11 ship planned and stay locked until publication makes them available", () => {
+    for (const weekId of ["week-9", "week-10", "week-11"] as const) {
+      expect(bundled.weeks?.find((week) => week.id === weekId)?.metadata?.status).toBe("planned");
+      const live = structuredClone(bundled);
+      live.weeks = (live.weeks || []).filter((week) => week.id !== weekId);
+      applyLiveCurriculum(live);
+
+      const label = `Week ${weekId.replace("week-", "")}`;
+      render(<HomePage root="." livePackage={live} />);
+      expect(screen.queryByRole("link", { name: `Open ${label}` })).toBeNull();
+      expect(screen.getByText(label)).toBeTruthy();
+      cleanup();
+
+      render(<WeekPage weekId={weekId} root=".." pkg={runtimeContentPackage(live)} />);
+      expect(screen.getByRole("heading", { name: "Week not available yet" })).toBeTruthy();
+      cleanup();
+    }
+  });
+
+  it("I6 — published Weeks 9 to 11 load in order with formative feedback", async () => {
+    const live = withWeekStatus(bundled, {
+      "week-8": "available",
+      "week-9": "available",
+      "week-10": "available",
+      "week-11": "available"
+    });
+    applyLiveCurriculum(live);
+
+    render(<HomePage root="." livePackage={live} />);
+    expect(screen.getByRole("link", { name: "Open Week 9" }).getAttribute("href")).toBe("./week-9/");
+    expect(screen.getByRole("link", { name: "Open Week 10" }).getAttribute("href")).toBe("./week-10/");
+    expect(screen.getByRole("link", { name: "Open Week 11" }).getAttribute("href")).toBe("./week-11/");
+    cleanup();
+
+    for (const [weekId, activityId, wrongOption, feedback] of [
+      ["week-9", "week-9-what-is-objective", /Buy twenty new tablet computers/, /Not quite\. The other options are actions or purchases/],
+      ["week-10", "week-10-what-is-investment", /Spending money with no plan or purpose/, /Not quite\. Investment has a purpose/],
+      ["week-11", "week-11-ops-delays", /The shop buys more scanners than it needs/, /Not quite\. Buying scanners and choosing suppliers/]
+    ] as const) {
+      const { container } = render(<WeekPage weekId={weekId} root=".." pkg={runtimeContentPackage(live)} />);
+      expect(screen.queryByRole("heading", { name: "Week not available yet" })).toBeNull();
+      expect(screen.getByRole("heading", { name: `${weekId.replace("week-", "Week ")} session` })).toBeTruthy();
+      expect(container.querySelectorAll(`[data-lp-activity^='${weekId}-']`).length).toBe(25);
+
+      const article = await waitFor(() => {
+        const node = container.querySelector(`[data-lp-activity="${activityId}"]`);
+        expect(node?.getAttribute("data-lp-bound")).toBe(activityId);
+        return node as HTMLElement;
+      });
+      fireEvent.click(within(article).getAllByRole("radio", { name: wrongOption })[0]);
+      fireEvent.click(within(article).getAllByRole("button", { name: "Check answer" })[0]);
+      await waitFor(() => {
+        expect(within(article).getByText(feedback)).toBeTruthy();
+      });
+      cleanup();
+    }
   });
 
   it("G — hub isolation: L2E package does not expose Unit 3 week ids", () => {

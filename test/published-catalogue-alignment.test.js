@@ -150,6 +150,87 @@ test("Week 8 activities produce marking keys for choice and classification block
   assert.equal(keys.has("week-8-kc-q6"), false);
 });
 
+test("Week 9 activities produce marking keys for choice and classification blocks", async function () {
+  const { checkCatalogueAlignment } = await import(
+    path.join(root, "scripts/check-catalogue-alignment.mjs")
+  );
+  const pkg = requireEsm(
+    path.join(root, "content/l2e-exploring-emerging-digital-technologies/package.json")
+  );
+  const week9 = pkg.activities.filter((a) => a.id.startsWith("week-9-"));
+  assert.equal(week9.length, 25);
+  assert.ok(week9.every((a) => a.version === "0.1.0"));
+
+  const { rows, issues } = checkCatalogueAlignment(pkg);
+  assert.equal(issues.length, 0, issues.join("\n"));
+  const keys = new Set(rows.map((r) => r.questionId));
+  assert.ok(keys.has("week-9-starter-q1"));
+  assert.ok(keys.has("week-9-problem-objective-solution-q1:x1"));
+  assert.ok(keys.has("week-9-scenario-retail-q1"));
+  assert.ok(keys.has("week-9-reflection-q"));
+});
+
+test("Week 10 activities produce marking keys for choice and classification blocks", async function () {
+  const { checkCatalogueAlignment } = await import(
+    path.join(root, "scripts/check-catalogue-alignment.mjs")
+  );
+  const pkg = requireEsm(
+    path.join(root, "content/l2e-exploring-emerging-digital-technologies/package.json")
+  );
+  const week10 = pkg.activities.filter((a) => a.id.startsWith("week-10-"));
+  assert.equal(week10.length, 25);
+  assert.ok(week10.every((a) => a.version === "0.1.0"));
+
+  const { rows, issues } = checkCatalogueAlignment(pkg);
+  assert.equal(issues.length, 0, issues.join("\n"));
+  const keys = new Set(rows.map((r) => r.questionId));
+  assert.ok(keys.has("week-10-starter-q1"));
+  assert.ok(keys.has("week-10-productivity-vs-efficiency-q:x1"));
+  assert.ok(keys.has("week-10-reflection-q"));
+});
+
+test("Week 11 activities produce marking keys for choice and classification blocks", async function () {
+  const { checkCatalogueAlignment } = await import(
+    path.join(root, "scripts/check-catalogue-alignment.mjs")
+  );
+  const pkg = requireEsm(
+    path.join(root, "content/l2e-exploring-emerging-digital-technologies/package.json")
+  );
+  const week11 = pkg.activities.filter((a) => a.id.startsWith("week-11-"));
+  assert.equal(week11.length, 25);
+  assert.ok(week11.every((a) => a.version === "0.1.0"));
+
+  const { rows, issues } = checkCatalogueAlignment(pkg);
+  assert.equal(issues.length, 0, issues.join("\n"));
+  const keys = new Set(rows.map((r) => r.questionId));
+  assert.ok(keys.has("week-11-starter-q1"));
+  assert.ok(keys.has("week-11-measure-ways-q1:w1"));
+  assert.ok(keys.has("week-11-reflection-q"));
+});
+
+test("package includes Weeks 1 to 11 with expected activity totals", function () {
+  const pkg = requireEsm(
+    path.join(root, "content/l2e-exploring-emerging-digital-technologies/package.json")
+  );
+  assert.equal(pkg.activities.length, 247);
+  assert.deepEqual(
+    pkg.weeks.map((week) => week.id),
+    [
+      "week-1",
+      "week-2",
+      "week-3",
+      "week-4",
+      "week-5",
+      "week-6",
+      "week-7",
+      "week-8",
+      "week-9",
+      "week-10",
+      "week-11"
+    ]
+  );
+});
+
 test("stale catalogue activity ids are not used by the learner package", function () {
   const pkg = requireEsm(
     path.join(root, "content/l2e-exploring-emerging-digital-technologies/package.json")
