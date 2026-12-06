@@ -454,5 +454,49 @@
         "week-8-exit"
       ]
     }
+  },
+  {
+    "schema": "lp.content.session",
+    "schemaVersion": "0.1.0",
+    "id": "week-12-session",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Week 12 session",
+      "kind": "session",
+      "summary": "One 1.5-hour session on the costs and drawbacks of introducing emerging technologies, including hardware, software, training, change management and operational disruption.",
+      "sortOrder": 1,
+      "defaultOpen": true,
+      "status": "available"
+    },
+    "relationships": {
+      "week": "week-12",
+      "activities": [
+        "week-12-starter",
+        "week-12-understand-costs",
+        "week-12-initial-ongoing",
+        "week-12-hardware-purchase",
+        "week-12-hardware-install",
+        "week-12-hardware-maintain",
+        "week-12-software-licences",
+        "week-12-software-integration",
+        "week-12-software-hidden",
+        "week-12-classify-costs",
+        "week-12-why-training",
+        "week-12-training-money",
+        "week-12-training-productivity",
+        "week-12-change-meaning",
+        "week-12-resistance",
+        "week-12-support-staff",
+        "week-12-gradual",
+        "week-12-disruption",
+        "week-12-compatibility",
+        "week-12-compare",
+        "week-12-scenario-retail",
+        "week-12-scenario-health",
+        "week-12-scenario-logistics",
+        "week-12-scenario-games",
+        "week-12-reflection"
+      ]
+    }
   }
 ]

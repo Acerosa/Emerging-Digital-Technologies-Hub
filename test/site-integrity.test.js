@@ -17,6 +17,7 @@ const routes = [
   "week-9/index.html",
   "week-10/index.html",
   "week-11/index.html",
+  "week-12/index.html",
   "course-guide/index.html",
   "resources/index.html",
   "help/index.html",

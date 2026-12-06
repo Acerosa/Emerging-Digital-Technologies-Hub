@@ -393,8 +393,8 @@ describe("L2E shared week visibility", () => {
     });
   });
 
-  it("H6 — Weeks 9 to 11 ship planned and stay locked until publication makes them available", () => {
-    for (const weekId of ["week-9", "week-10", "week-11"] as const) {
+  it("H6 — Weeks 9 to 12 ship planned and stay locked until publication makes them available", () => {
+    for (const weekId of ["week-9", "week-10", "week-11", "week-12"] as const) {
       expect(bundled.weeks?.find((week) => week.id === weekId)?.metadata?.status).toBe("planned");
       const live = structuredClone(bundled);
       live.weeks = (live.weeks || []).filter((week) => week.id !== weekId);
@@ -412,12 +412,13 @@ describe("L2E shared week visibility", () => {
     }
   });
 
-  it("I6 — published Weeks 9 to 11 load in order with formative feedback", async () => {
+  it("I6 — published Weeks 9 to 12 load in order with formative feedback", async () => {
     const live = withWeekStatus(bundled, {
       "week-8": "available",
       "week-9": "available",
       "week-10": "available",
-      "week-11": "available"
+      "week-11": "available",
+      "week-12": "available"
     });
     applyLiveCurriculum(live);
 
@@ -425,12 +426,14 @@ describe("L2E shared week visibility", () => {
     expect(screen.getByRole("link", { name: "Open Week 9" }).getAttribute("href")).toBe("./week-9/");
     expect(screen.getByRole("link", { name: "Open Week 10" }).getAttribute("href")).toBe("./week-10/");
     expect(screen.getByRole("link", { name: "Open Week 11" }).getAttribute("href")).toBe("./week-11/");
+    expect(screen.getByRole("link", { name: "Open Week 12" }).getAttribute("href")).toBe("./week-12/");
     cleanup();
 
     for (const [weekId, activityId, wrongOption, feedback] of [
       ["week-9", "week-9-what-is-objective", /Buy twenty new tablet computers/, /Not quite\. The other options are actions or purchases/],
       ["week-10", "week-10-what-is-investment", /Spending money with no plan or purpose/, /Not quite\. Investment has a purpose/],
-      ["week-11", "week-11-ops-delays", /The shop buys more scanners than it needs/, /Not quite\. Buying scanners and choosing suppliers/]
+      ["week-11", "week-11-ops-delays", /The shop buys more scanners than it needs/, /Not quite\. Buying scanners and choosing suppliers/],
+      ["week-12", "week-12-starter", /What improved after the organisation adopted the technology/, /Not quite\. Benefits after adoption were Week 11/]
     ] as const) {
       const { container } = render(<WeekPage weekId={weekId} root=".." pkg={runtimeContentPackage(live)} />);
       expect(screen.queryByRole("heading", { name: "Week not available yet" })).toBeNull();

@@ -251,5 +251,28 @@
         "week-11-session"
       ]
     }
+  },
+  {
+    "schema": "lp.content.week",
+    "schemaVersion": "0.1.0",
+    "id": "week-12",
+    "version": "0.1.0",
+    "metadata": {
+      "teachingWeek": 12,
+      "title": "Costs and Drawbacks of Emerging Technologies",
+      "status": "planned",
+      "professionalPractice": "Explain costs and drawbacks of introducing emerging technologies",
+      "route": "week-12/"
+    },
+    "relationships": {
+      "curriculum": "l2e-exploring-emerging-digital-technologies-curriculum",
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "sessions": [
+        "week-12-session"
+      ]
+    }
   }
 ]
