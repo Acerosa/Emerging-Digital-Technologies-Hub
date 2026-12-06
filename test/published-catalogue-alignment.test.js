@@ -208,11 +208,31 @@ test("Week 11 activities produce marking keys for choice and classification bloc
   assert.ok(keys.has("week-11-reflection-q"));
 });
 
-test("package includes Weeks 1 to 11 with expected activity totals", function () {
+test("Week 12 activities produce marking keys for choice and classification blocks", async function () {
+  const { checkCatalogueAlignment } = await import(
+    path.join(root, "scripts/check-catalogue-alignment.mjs")
+  );
   const pkg = requireEsm(
     path.join(root, "content/l2e-exploring-emerging-digital-technologies/package.json")
   );
-  assert.equal(pkg.activities.length, 247);
+  const week12 = pkg.activities.filter((a) => a.id.startsWith("week-12-"));
+  assert.equal(week12.length, 25);
+  assert.ok(week12.every((a) => a.version === "0.1.0"));
+
+  const { rows, issues } = checkCatalogueAlignment(pkg);
+  assert.equal(issues.length, 0, issues.join("\n"));
+  const keys = new Set(rows.map((r) => r.questionId));
+  assert.ok(keys.has("week-12-starter-q1"));
+  assert.ok(keys.has("week-12-classify-costs-q1:c1"));
+  assert.ok(keys.has("week-12-compare-q1:f1"));
+  assert.ok(keys.has("week-12-reflection-q"));
+});
+
+test("package includes Weeks 1 to 12 with expected activity totals", function () {
+  const pkg = requireEsm(
+    path.join(root, "content/l2e-exploring-emerging-digital-technologies/package.json")
+  );
+  assert.equal(pkg.activities.length, 272);
   assert.deepEqual(
     pkg.weeks.map((week) => week.id),
     [
@@ -226,7 +246,8 @@ test("package includes Weeks 1 to 11 with expected activity totals", function ()
       "week-8",
       "week-9",
       "week-10",
-      "week-11"
+      "week-11",
+      "week-12"
     ]
   );
 });

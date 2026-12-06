@@ -24,13 +24,13 @@ describe("L2E package hydration", () => {
     expect(result.valid).toBe(true);
   });
 
-  it("exposes Weeks 1 to 11 for the learner home and week pages", () => {
+  it("exposes Weeks 1 to 12 for the learner home and week pages", () => {
     const weeks = homeWeeksFromPackage(pkg);
     expect(weeks.map((item) => item.label)).toEqual([
-      "Week 1", "Week 2", "Week 3", "Week 4", "Week 5", "Week 6", "Week 7", "Week 8", "Week 9", "Week 10", "Week 11"
+      "Week 1", "Week 2", "Week 3", "Week 4", "Week 5", "Week 6", "Week 7", "Week 8", "Week 9", "Week 10", "Week 11", "Week 12"
     ]);
     expect(weeks.map((item) => item.path)).toEqual([
-      "week-1/", "week-2/", "week-3/", "week-4/", "week-5/", "week-6/", "week-7/", "week-8/", "week-9/", "week-10/", "week-11/"
+      "week-1/", "week-2/", "week-3/", "week-4/", "week-5/", "week-6/", "week-7/", "week-8/", "week-9/", "week-10/", "week-11/", "week-12/"
     ]);
     expect(weeks[0].title).toBe("Introduction to New and Emerging Digital Technologies");
     expect(weeks[1].title).toBe("Internet of Things, RFID, NFC and Wearables");
@@ -43,6 +43,7 @@ describe("L2E package hydration", () => {
     expect(weeks[8].title).toBe("Business Objectives");
     expect(weeks[9].title).toBe("Why Organisations Invest in Emerging Technologies");
     expect(weeks[10].title).toBe("Benefits of Emerging Technologies");
+    expect(weeks[11].title).toBe("Costs and Drawbacks of Emerging Technologies");
     expect(weeks[0].current).toBe(true);
     const week1 = weekPageFromPackage(pkg, "week-1");
     expect(week1?.sessions.map((item) => item.id)).toEqual(["week-1-session"]);
@@ -589,6 +590,51 @@ describe("L2E package hydration", () => {
     for (const type of ["single-choice", "classification", "short-response", "reflection"]) {
       expect(types.has(type), type).toBe(true);
     }
+  });
+
+  it("wires the Week 12 costs and drawbacks session with unique ids and a reflection", () => {
+    const published = structuredClone(bundled);
+    const week12 = published.weeks?.find((item) => item.id === "week-12");
+    if (!week12?.metadata) throw new Error("missing week-12");
+    week12.metadata.status = "available";
+    const page = weekPageFromPackage(published, "week-12");
+    const ids = page?.sessions[0]?.activities.map((item) => item.id) || [];
+    expect(page?.sessions.map((item) => item.id)).toEqual(["week-12-session"]);
+    expect(ids).toEqual([
+      "week-12-starter",
+      "week-12-understand-costs",
+      "week-12-initial-ongoing",
+      "week-12-hardware-purchase",
+      "week-12-hardware-install",
+      "week-12-hardware-maintain",
+      "week-12-software-licences",
+      "week-12-software-integration",
+      "week-12-software-hidden",
+      "week-12-classify-costs",
+      "week-12-why-training",
+      "week-12-training-money",
+      "week-12-training-productivity",
+      "week-12-change-meaning",
+      "week-12-resistance",
+      "week-12-support-staff",
+      "week-12-gradual",
+      "week-12-disruption",
+      "week-12-compatibility",
+      "week-12-compare",
+      "week-12-scenario-retail",
+      "week-12-scenario-health",
+      "week-12-scenario-logistics",
+      "week-12-scenario-games",
+      "week-12-reflection"
+    ]);
+    expect(week12.relationships?.learningOutcomes).toEqual(["lo2"]);
+    const activities = ids.map((id) => pkg.activities.find((item) => item.id === id));
+    expect(activities.every(Boolean)).toBe(true);
+    const types = new Set(activities.flatMap((activity) => (activity?.blocks || []).map((block) => String(block.type))));
+    for (const type of ["single-choice", "classification", "short-response", "reflection"]) {
+      expect(types.has(type), type).toBe(true);
+    }
+    expect(new Set(ids).size).toBe(25);
   });
 
   it("hides planned session content while keeping the session placeholder", () => {

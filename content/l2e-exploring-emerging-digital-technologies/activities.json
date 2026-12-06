@@ -35696,5 +35696,4227 @@
         }
       }
     ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-12-starter",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Is new technology always worth the cost?",
+      "status": "available",
+      "summary": "Introduce the costs and drawbacks of bringing emerging technologies into a business, after the benefits studied in Week 11.",
+      "href": null,
+      "difficulty": "standard",
+      "estimatedDurationMinutes": 4,
+      "activityType": "Starter",
+      "topics": []
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-starter-h",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "heading",
+        "content": {
+          "text": "Is new technology always worth the cost?",
+          "level": 2
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-starter-p1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Last week you explained benefits: what a business can gain after it adopts a technology, and how it might measure that gain. Benefits can include faster work, happier customers or lower waste. A benefit on its own does not prove the technology is worth buying."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-starter-p2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "This week asks a different question. What does it cost to introduce the technology, and what can go wrong while people change how they work? You will look at four groups of cost: hardware, software, training and change management. You will also look at disruption to everyday work."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-starter-c1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "callout",
+        "content": {
+          "tone": "info",
+          "title": "Cost, drawback, then impact",
+          "text": "A strong explanation names the cost or drawback, says why it happens, then says how it affects the business. For example: new drones must be repaired (the cost), because parts wear out in daily use (why), so deliveries stop when too many drones are in the workshop (impact)."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-starter-q1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-starter-q1",
+          "prompt": "Which question is the main focus of Week 12?",
+          "options": [
+            {
+              "id": "a",
+              "label": "What improved after the organisation adopted the technology, and how can that be measured?"
+            },
+            {
+              "id": "b",
+              "label": "What costs and drawbacks come with introducing a technology, and how do they affect the business?"
+            },
+            {
+              "id": "c",
+              "label": "Which business objective is the organisation trying to reach?"
+            },
+            {
+              "id": "d",
+              "label": "How does a sensor send a reading from a device to a server?"
+            }
+          ],
+          "correctOptionId": "b",
+          "feedback": {
+            "correct": "Correct. Week 12 explains the costs and drawbacks of introducing technology, and what those mean for the business. Measuring benefits was Week 11.",
+            "incorrect": "Not quite. Benefits after adoption were Week 11. This week looks at the costs and drawbacks of introducing the technology."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-starter-q2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-starter-q2",
+          "prompt": "A shop could save employee time with a stock robot, but the robot is expensive and the team needs training. What should the shop weigh up before it decides?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Only the time saving, because any benefit means the robot is worth buying"
+            },
+            {
+              "id": "b",
+              "label": "Only whether a rival shop has a robot, because matching a rival removes the need to check the costs"
+            },
+            {
+              "id": "c",
+              "label": "Only the robot's model number, because a newer model is always the better spend"
+            },
+            {
+              "id": "d",
+              "label": "The likely benefits together with the costs and drawbacks, because a time saving can still be too expensive or too disruptive"
+            }
+          ],
+          "correctOptionId": "d",
+          "feedback": {
+            "correct": "Correct. A benefit from Week 11 still has to be set against what the business will pay and what may be disrupted.",
+            "incorrect": "Not quite. A benefit, a rival's choice or a newer model does not remove the need to look at costs and drawbacks."
+          },
+          "sourceType": "single"
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-12-understand-costs",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Understanding costs and drawbacks",
+      "status": "available",
+      "summary": "Explain what a cost and a drawback are when a business introduces emerging technology.",
+      "href": null,
+      "difficulty": "standard",
+      "estimatedDurationMinutes": 4,
+      "activityType": "Teaching",
+      "topics": []
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-understand-costs-h",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "heading",
+        "content": {
+          "text": "Understanding costs and drawbacks",
+          "level": 2
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-understand-costs-p1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "A cost is something the business gives up to introduce the technology. Some costs appear on an invoice, such as equipment or a software subscription. Others are harder to see, such as employee time, a slower week while people learn, or meetings to explain the change."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-understand-costs-p2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "A drawback is a negative effect of the introduction. The technology might still be useful and still cause problems: a service pauses during installation, employees worry about their jobs, or the new system does not fit the one the business already uses. Drawbacks matter because they can stop the benefit from happening."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-understand-costs-c1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "callout",
+        "content": {
+          "tone": "info",
+          "title": "Both can be true",
+          "text": "A warehouse robot can pack more boxes, which is a benefit. The same robot can be costly to buy and can slow the warehouse down on the day it is installed. The business needs both sides before it decides."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-understand-costs-q1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-understand-costs-q1",
+          "prompt": "Which statement best explains a cost of introducing technology?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Something the business gives up, such as money or employee time, in order to bring the technology in"
+            },
+            {
+              "id": "b",
+              "label": "Any benefit the business hopes to measure after a year"
+            },
+            {
+              "id": "c",
+              "label": "The name of the company that designed the technology"
+            },
+            {
+              "id": "d",
+              "label": "A promise that the technology will work on the first day"
+            }
+          ],
+          "correctOptionId": "a",
+          "feedback": {
+            "correct": "Correct. Costs are what the business spends or gives up, including time as well as money.",
+            "incorrect": "Not quite. A benefit, a company name or a promise is not a cost. A cost is money, time or another resource the business gives up."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-understand-costs-q2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-understand-costs-q2",
+          "prompt": "A clinic's online booking system could shorten waiting times, but the phone team cannot answer calls during the half-day switchover. What is the drawback?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Shorter waiting times after the system is working well"
+            },
+            {
+              "id": "b",
+              "label": "The fact that patients can book from home once the system is live"
+            },
+            {
+              "id": "c",
+              "label": "Patients cannot get through while the change is happening, so the service is disrupted"
+            },
+            {
+              "id": "d",
+              "label": "A later reduction in missed appointments"
+            }
+          ],
+          "correctOptionId": "c",
+          "feedback": {
+            "correct": "Correct. The drawback is the disruption during the change. Shorter waits would be a benefit, if they happen afterwards.",
+            "incorrect": "Not quite. Shorter waits, home booking and fewer missed appointments are possible benefits. The drawback is the disruption while the system is switched on."
+          },
+          "sourceType": "single"
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-12-initial-ongoing",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Initial and ongoing costs",
+      "status": "available",
+      "summary": "Sort one-off setup costs from costs that continue after the technology is in use.",
+      "href": null,
+      "difficulty": "standard",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Classification",
+      "topics": []
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-initial-ongoing-h",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "heading",
+        "content": {
+          "text": "Initial and ongoing costs",
+          "level": 2
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-initial-ongoing-p1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Initial costs are paid to get started. They include buying equipment, installing it, and the first training course before the technology goes live. Once those jobs are done, that particular bill is not paid again every month."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-initial-ongoing-p2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Ongoing costs continue while the business uses the technology. Examples are monthly software subscriptions, repairs, replacement of worn parts, and short training sessions when the system changes. A business that only looks at the first invoice can miss what it will keep paying."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-initial-ongoing-c1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "callout",
+        "content": {
+          "tone": "info",
+          "title": "Ask when the bill comes back",
+          "text": "If the business pays it to get started, it is initial. If a similar bill returns next month or next year, it is ongoing. Replacing a broken headset two years later is ongoing, because it is not part of the first purchase."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-initial-ongoing-q1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "classification",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-initial-ongoing-q1",
+          "prompt": "Sort each example into an initial cost or an ongoing cost.",
+          "categories": [
+            {
+              "id": "initial",
+              "label": "Initial cost"
+            },
+            {
+              "id": "ongoing",
+              "label": "Ongoing cost"
+            }
+          ],
+          "items": [
+            {
+              "id": "i1",
+              "text": "Buying a set of warehouse robots",
+              "correctCategoryId": "initial"
+            },
+            {
+              "id": "i2",
+              "text": "Paying a technician each year to service those robots",
+              "correctCategoryId": "ongoing"
+            },
+            {
+              "id": "i3",
+              "text": "Fitting Internet of Things (IoT) sensors to the shelves",
+              "correctCategoryId": "initial"
+            },
+            {
+              "id": "i4",
+              "text": "A monthly subscription for the sensor dashboard",
+              "correctCategoryId": "ongoing"
+            },
+            {
+              "id": "i5",
+              "text": "A one-off course for employees before the robots go live",
+              "correctCategoryId": "initial"
+            },
+            {
+              "id": "i6",
+              "text": "Short refresher sessions whenever the robot software changes",
+              "correctCategoryId": "ongoing"
+            }
+          ],
+          "feedback": {
+            "correct": "Well sorted. Buying, fitting and the first course are paid to get started. Servicing, the monthly dashboard and later refreshers keep coming back.",
+            "incorrect": "Not quite. Ask whether this payment gets the technology started, or whether a similar payment returns later. Replacement, subscriptions and refreshers return. The first purchase, the fitting and the first course do not."
+          }
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-initial-ongoing-q2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-initial-ongoing-q2",
+          "prompt": "A business budgets only for the purchase of virtual reality (VR) headsets. Why is that budget incomplete?",
+          "options": [
+            {
+              "id": "a",
+              "label": "The purchase price already includes every future repair and every future subscription"
+            },
+            {
+              "id": "b",
+              "label": "Ongoing costs are only paid by customers, never by the business"
+            },
+            {
+              "id": "c",
+              "label": "Initial costs are paid every month, so the first invoice is the ongoing cost"
+            },
+            {
+              "id": "d",
+              "label": "The headsets will also need setup, and later they may need repairs, replacement or software that is billed again"
+            }
+          ],
+          "correctOptionId": "d",
+          "feedback": {
+            "correct": "Correct. The first invoice is only the start. Setup and later repairs, replacements or subscriptions are further costs.",
+            "incorrect": "Not quite. The purchase price does not automatically cover later repairs or subscriptions, and those bills belong to the business that uses the equipment."
+          },
+          "sourceType": "single"
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-12-hardware-purchase",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Hardware purchasing costs",
+      "status": "available",
+      "summary": "Identify the equipment a business buys when it introduces robotics, IoT devices, drones or virtual reality.",
+      "href": null,
+      "difficulty": "standard",
+      "estimatedDurationMinutes": 4,
+      "activityType": "Teaching",
+      "topics": []
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-hardware-purchase-h",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "heading",
+        "content": {
+          "text": "Hardware purchasing costs",
+          "level": 2
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-hardware-purchase-p1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Hardware means the physical equipment. For emerging technologies that can include warehouse robots, Internet of Things (IoT) sensors, delivery drones and virtual reality (VR) headsets. The purchase cost is the price of that equipment before anyone has installed it or learned to use it."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-hardware-purchase-p2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "The price depends on how many items the business needs and how specialised they are. One VR headset for a design review is a different purchase from a set of headsets for a whole testing team. A surgical robot costs far more than a shop sensor. The business also has to ask whether its current rooms, power supply and network can take the new equipment."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-hardware-purchase-c1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "callout",
+        "content": {
+          "tone": "info",
+          "title": "The invoice is not the whole story",
+          "text": "Paying for a drone, a robot, a sensor or a headset gets the object through the door. Installation, repairs and training are separate costs, even though they exist because the equipment was bought."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-hardware-purchase-q1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-hardware-purchase-q1",
+          "prompt": "Which set is made up of hardware purchase costs?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A monthly cloud fee, a software licence and a helpline subscription"
+            },
+            {
+              "id": "b",
+              "label": "A training course, a team briefing and time spent rewriting job guides"
+            },
+            {
+              "id": "c",
+              "label": "A warehouse robot, IoT shelf sensors, delivery drones and VR headsets"
+            },
+            {
+              "id": "d",
+              "label": "Customer reviews, a brand logo and a social media account"
+            }
+          ],
+          "correctOptionId": "c",
+          "feedback": {
+            "correct": "Correct. Those are physical items the business buys. Software fees and training are real costs, but they are not hardware purchases.",
+            "incorrect": "Not quite. Software fees, training time and publicity are other kinds of cost. Hardware purchases are the physical items, such as robots, sensors, drones and headsets."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-hardware-purchase-q2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-hardware-purchase-q2",
+          "prompt": "Why might two businesses pay very different amounts for virtual reality equipment?",
+          "options": [
+            {
+              "id": "a",
+              "label": "One may need a single headset for occasional design reviews, while the other needs a set for every tester, plus computers powerful enough to run it"
+            },
+            {
+              "id": "b",
+              "label": "Hardware prices are the same for every business, so the totals cannot differ"
+            },
+            {
+              "id": "c",
+              "label": "The business that uses VR for games never pays for headsets"
+            },
+            {
+              "id": "d",
+              "label": "A headset purchase includes all future software and all employee training"
+            }
+          ],
+          "correctOptionId": "a",
+          "feedback": {
+            "correct": "Correct. The hardware bill follows how many people must use the equipment and what else has to be bought so it can run.",
+            "incorrect": "Not quite. Quantities and the computers needed to run the headsets change the bill. Buying headsets does not automatically include software and training."
+          },
+          "sourceType": "single"
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-12-hardware-install",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Hardware installation and upgrades",
+      "status": "available",
+      "summary": "Explain why fitting equipment, and upgrading what the business already has, adds cost after the purchase.",
+      "href": null,
+      "difficulty": "standard",
+      "estimatedDurationMinutes": 4,
+      "activityType": "Teaching",
+      "topics": []
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-hardware-install-h",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "heading",
+        "content": {
+          "text": "Hardware installation and upgrades",
+          "level": 2
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-hardware-install-p1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Installation is the work that puts equipment into use. A robot may need to be fixed to the floor and connected to power. Internet of Things (IoT) sensors may need to be mounted and linked to the network. Drones need a safe charging area. A virtual reality (VR) headset needs a clear space and a computer that can run the software."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-hardware-install-p2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "An upgrade is a change to equipment the business already owns so the new technology can work. Older computers may be too slow for VR. A warehouse wireless network may be too weak for dozens of sensors. Those upgrades are caused by the new technology, even though they are not the robot, sensor, drone or headset itself."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-hardware-install-c1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "callout",
+        "content": {
+          "tone": "info",
+          "title": "Why this affects the business",
+          "text": "Installation and upgrades take money and time. While floors are being fitted or networks are being changed, normal work may have to pause. If the business skips this work, the new equipment may sit unused."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-hardware-install-q1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-hardware-install-q1",
+          "prompt": "A farm buys crop-monitoring drones. Which extra hardware cost is an installation cost?",
+          "options": [
+            {
+              "id": "a",
+              "label": "The advertised price of the drones on the supplier's website"
+            },
+            {
+              "id": "b",
+              "label": "Building a covered charging and storage area and connecting it to power before the drones can be used each day"
+            },
+            {
+              "id": "c",
+              "label": "A monthly fee for the map software the pilots open on a laptop"
+            },
+            {
+              "id": "d",
+              "label": "A one-day course that teaches pilots how to plan a safe flight"
+            }
+          ],
+          "correctOptionId": "b",
+          "feedback": {
+            "correct": "Correct. Preparing a place and a power supply so the drones can actually be used is installation. The purchase, the software fee and the course are different costs.",
+            "incorrect": "Not quite. The website price is the purchase. The map fee is software. The course is training. Installation is the work that puts the equipment in place so it can be used."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-hardware-install-q2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-hardware-install-q2",
+          "prompt": "Pixel Forge Games wants developers to test in virtual reality. The studio computers cannot run the headsets smoothly. What is the upgrade cost?",
+          "options": [
+            {
+              "id": "a",
+              "label": "The original price paid for the headsets"
+            },
+            {
+              "id": "b",
+              "label": "A poster telling players that a VR game is planned"
+            },
+            {
+              "id": "c",
+              "label": "The savings the studio hopes to make next year"
+            },
+            {
+              "id": "d",
+              "label": "Replacing or improving those computers so the headsets can be used for development and testing"
+            }
+          ],
+          "correctOptionId": "d",
+          "feedback": {
+            "correct": "Correct. The computers are existing equipment that must be improved because the new headsets need them. That upgrade is a further cost.",
+            "incorrect": "Not quite. The headset price is the purchase, a poster is publicity, and hoped-for savings are not a cost. The upgrade is the improvement to computers the studio already has."
+          },
+          "sourceType": "single"
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-12-hardware-maintain",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Hardware maintenance and repairs",
+      "status": "available",
+      "summary": "Explain servicing, repairs and replacement as costs that continue after equipment is bought.",
+      "href": null,
+      "difficulty": "standard",
+      "estimatedDurationMinutes": 4,
+      "activityType": "Teaching",
+      "topics": []
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-hardware-maintain-h",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "heading",
+        "content": {
+          "text": "Hardware maintenance and repairs",
+          "level": 2
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-hardware-maintain-p1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Equipment wears out and breaks. Robots need servicing. Drone propellers and batteries need replacing. Virtual reality (VR) cables and headsets get damaged. Internet of Things (IoT) sensors need new batteries or a visit when they stop sending readings. Maintenance is planned care. A repair is the work done after something fails. Replacement means buying the item again when it cannot be fixed."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-hardware-maintain-p2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "These costs continue after the purchase. A business can pay a supplier a maintenance contract, keep spare parts, or lose work while a machine is out of use. A broken delivery drone does not only cost the price of a propeller. Parcels that drone should have carried have to be delivered another way."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-hardware-maintain-c1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "callout",
+        "content": {
+          "tone": "info",
+          "title": "Purchase is not the last hardware cost",
+          "text": "If a business plans only for the day the equipment arrives, it will be surprised by the workshop bill later. Maintenance, repairs and replacement are part of using hardware, not an optional extra."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-hardware-maintain-q1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-hardware-maintain-q1",
+          "prompt": "Which example is a hardware maintenance cost rather than the original purchase?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A yearly service contract for warehouse robots, including checks and replacement of worn parts"
+            },
+            {
+              "id": "b",
+              "label": "The first invoice for buying the robots"
+            },
+            {
+              "id": "c",
+              "label": "A training morning for new starters who have never seen the robots"
+            },
+            {
+              "id": "d",
+              "label": "The rent of the warehouse building, which was already being paid"
+            }
+          ],
+          "correctOptionId": "a",
+          "feedback": {
+            "correct": "Correct. A service contract looks after equipment that has already been bought, so it is maintenance.",
+            "incorrect": "Not quite. The first invoice is the purchase. Training is a people cost. Rent was already a building cost. Maintenance is the planned care of the equipment."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-hardware-maintain-q2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-hardware-maintain-q2",
+          "prompt": "Three of a courier's six drones are waiting for new batteries, so local drone drops stop for two days. What is the impact on the business?",
+          "options": [
+            {
+              "id": "a",
+              "label": "The courier no longer has any hardware costs because the drones were bought last year"
+            },
+            {
+              "id": "b",
+              "label": "Battery replacement is a one-off software licence"
+            },
+            {
+              "id": "c",
+              "label": "The courier pays for the batteries and must deliver those parcels another way until the drones are back in use"
+            },
+            {
+              "id": "d",
+              "label": "Customers receive the parcels faster because fewer drones are flying"
+            }
+          ],
+          "correctOptionId": "c",
+          "feedback": {
+            "correct": "Correct. The repair or replacement costs money, and the failed equipment also disrupts the deliveries it was meant to do.",
+            "incorrect": "Not quite. Buying the drones last year does not cancel later battery costs, and fewer working drones slow those deliveries down."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-hardware-maintain-q3",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-hardware-maintain-q3",
+          "prompt": "Why should a business treat replacement of damaged VR headsets as a planned possibility?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A headset can only be bought once, and suppliers refuse all later orders"
+            },
+            {
+              "id": "b",
+              "label": "Headsets can be broken in everyday testing, so the studio may have to buy more during the life of the project"
+            },
+            {
+              "id": "c",
+              "label": "Replacement is free if the first headset was expensive"
+            },
+            {
+              "id": "d",
+              "label": "Headsets do not wear out when many people use them each day"
+            }
+          ],
+          "correctOptionId": "b",
+          "feedback": {
+            "correct": "Correct. Everyday use can damage equipment, so replacement is a later hardware cost the business may have to pay.",
+            "incorrect": "Not quite. Suppliers do sell replacements, and heavy use can damage headsets. A high first price does not make later replacements free."
+          },
+          "sourceType": "single"
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-12-software-licences",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Software licences and subscriptions",
+      "status": "available",
+      "summary": "Explain payments for software, including licences, subscriptions, cloud services and artificial intelligence tools.",
+      "href": null,
+      "difficulty": "standard",
+      "estimatedDurationMinutes": 4,
+      "activityType": "Teaching",
+      "topics": []
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-software-licences-h",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "heading",
+        "content": {
+          "text": "Software licences and subscriptions",
+          "level": 2
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-software-licences-p1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Software is the programs and online services that make a system work. A business might buy a licence, which is permission to use a program, often for a set number of people or computers. Or it might pay a subscription, which is a fee each month or year to keep using the service."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-software-licences-p2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Cloud services and artificial intelligence (AI) tools are often sold this way. A business might pay every month for an AI customer-service tool, a cloud design platform, or a drone-mapping service. If the subscription stops, the tool may stop too. The fee can also rise when more employees need access, or when the business stores more data."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-software-licences-c1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "callout",
+        "content": {
+          "tone": "info",
+          "title": "Who the licence covers",
+          "text": "A licence for five developers does not automatically cover twenty. Adding people, sites or extra features can raise the bill. That is why a cheap trial price can be a poor guide to the real cost."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-software-licences-q1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-software-licences-q1",
+          "prompt": "Which is a software subscription cost?",
+          "options": [
+            {
+              "id": "a",
+              "label": "The price of the tablets employees hold while they use the tool"
+            },
+            {
+              "id": "b",
+              "label": "A one-off payment to a builder for new shop shelving"
+            },
+            {
+              "id": "c",
+              "label": "A monthly fee so the business can keep using an AI customer-service tool in the cloud"
+            },
+            {
+              "id": "d",
+              "label": "The wages already paid for the normal weekly shift"
+            }
+          ],
+          "correctOptionId": "c",
+          "feedback": {
+            "correct": "Correct. A repeating fee for permission to keep using an online tool is a software subscription.",
+            "incorrect": "Not quite. Tablets are hardware, shelving is a building cost, and ordinary wages are not the software fee. The subscription is the repeating payment for the tool."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-software-licences-q2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-software-licences-q2",
+          "prompt": "A studio's virtual reality engine licence covers eight developers. Twelve people now need it. What happens to the cost?",
+          "options": [
+            {
+              "id": "a",
+              "label": "The business may have to pay for more seats, because the current licence does not cover the extra people"
+            },
+            {
+              "id": "b",
+              "label": "The licence automatically becomes free once more than eight people need it"
+            },
+            {
+              "id": "c",
+              "label": "Hardware repairs on the headsets replace the need for a software licence"
+            },
+            {
+              "id": "d",
+              "label": "The original eight seats can be shared by everyone with no extra fee and no waiting"
+            }
+          ],
+          "correctOptionId": "a",
+          "feedback": {
+            "correct": "Correct. A licence is often limited to a number of users. More users can mean a higher software cost.",
+            "incorrect": "Not quite. Needing more users does not make the licence free, and headset repairs do not replace permission to use the software."
+          },
+          "sourceType": "single"
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-12-software-integration",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Software integration and updates",
+      "status": "available",
+      "summary": "Explain the cost of connecting new software to existing systems and of keeping it updated.",
+      "href": null,
+      "difficulty": "standard",
+      "estimatedDurationMinutes": 4,
+      "activityType": "Teaching",
+      "topics": []
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-software-integration-h",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "heading",
+        "content": {
+          "text": "Software integration and updates",
+          "level": 2
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-software-integration-p1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Integration means connecting the new software to systems the business already uses, such as the till, the stock list, the customer records or the delivery routes. If an artificial intelligence (AI) assistant cannot see the order system, employees may have to copy information across by hand. That joining-up work takes specialist time and can delay the launch."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-software-integration-p2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Updates are later versions of the software. They can fix problems and add features, but they can also change the screens employees know, or break a connection that used to work. The business may pay for technical support, and it may need a short period of retesting before everyone uses the update. Cloud services often update on the supplier's timetable, so the business has to be ready."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-software-integration-c1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "callout",
+        "content": {
+          "tone": "info",
+          "title": "Why the link matters",
+          "text": "Software that sits beside the real business systems creates double work and mistakes. Paying for the program is only useful if it can work with the way the business already runs."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-software-integration-q1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-software-integration-q1",
+          "prompt": "A new stock app cannot read the shop's existing product list. Which cost is this most likely to create?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A lower hardware bill, because software problems reduce the price of the tills"
+            },
+            {
+              "id": "b",
+              "label": "Specialist time to connect the app to the current product list, or extra employee time copying products across"
+            },
+            {
+              "id": "c",
+              "label": "No cost, because a product list never needs to meet another system"
+            },
+            {
+              "id": "d",
+              "label": "An immediate saving equal to the app's subscription"
+            }
+          ],
+          "correctOptionId": "b",
+          "feedback": {
+            "correct": "Correct. Making two systems work together, or bridging them by hand, costs time and can delay the benefit.",
+            "incorrect": "Not quite. A missing connection does not cheapen the tills or create a saving. Someone has to connect the systems or copy the information."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-software-integration-q2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-software-integration-q2",
+          "prompt": "Why can a software update be a cost even when the supplier does not charge an extra fee for it?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A free update deletes the need for any computers"
+            },
+            {
+              "id": "b",
+              "label": "Updates only matter to customers' home devices, never to business systems"
+            },
+            {
+              "id": "c",
+              "label": "An update always removes every existing cost from the budget"
+            },
+            {
+              "id": "d",
+              "label": "Employees may need time to relearn changed screens, and the business may need to retest links to other systems before the update is used widely"
+            }
+          ],
+          "correctOptionId": "d",
+          "feedback": {
+            "correct": "Correct. Even a free update can cost staff time and testing if screens or connections change.",
+            "incorrect": "Not quite. An update does not remove computers or wipe the budget. The cost is the time needed to check the change and help people use it."
+          },
+          "sourceType": "single"
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-12-software-hidden",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Hidden costs of software",
+      "status": "available",
+      "summary": "Explain why software that is free at the start can still cost a business money and time.",
+      "href": null,
+      "difficulty": "standard",
+      "estimatedDurationMinutes": 4,
+      "activityType": "Teaching",
+      "topics": []
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-software-hidden-h",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "heading",
+        "content": {
+          "text": "Hidden costs of software",
+          "level": 2
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-software-hidden-p1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Some software is free to try, free for a small amount of use, or free to download. That does not mean the business can run it at no cost. Someone has to set it up, connect it to other systems, check its results and help employees when it fails. Those hours are a cost even when no invoice arrives."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-software-hidden-p2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "A free artificial intelligence (AI) tool may limit how many questions a business can ask, then charge once the team uses it all day. A cloud store may be free until the files grow, then charge for extra space. A free program may have no technical support, so employees spend longer fixing problems themselves. If the supplier changes the free offer, the business may have to pay or move its work."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-software-hidden-c1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "callout",
+        "content": {
+          "tone": "info",
+          "title": "Look past the first price",
+          "text": "Ask who will set it up, who will support it, what happens when use grows, and whether it still works with the other systems. A zero purchase price can hide all of those."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-software-hidden-q1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-software-hidden-q1",
+          "prompt": "A cafe starts using a free AI menu assistant. Staff still spend an hour a day correcting wrong answers and copying orders into the till. What is the hidden cost?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Employee time spent checking and re-entering work, even though the assistant itself has no fee"
+            },
+            {
+              "id": "b",
+              "label": "There is no cost, because a free tool cannot affect the business"
+            },
+            {
+              "id": "c",
+              "label": "The cafe must buy new tables before any free software can be opened"
+            },
+            {
+              "id": "d",
+              "label": "The only possible cost is the electricity used by the street lights outside"
+            }
+          ],
+          "correctOptionId": "a",
+          "feedback": {
+            "correct": "Correct. Staff time is a real cost. Free software can still create work when its results have to be checked and copied into other systems.",
+            "incorrect": "Not quite. A zero fee does not mean zero cost. The cost here is the time employees spend correcting and re-entering information."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-software-hidden-q2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-software-hidden-q2",
+          "prompt": "A cloud design service is free for the first 2 GB of files. The team now stores 50 GB. Which outcome fits the idea of a hidden software cost?",
+          "options": [
+            {
+              "id": "a",
+              "label": "The supplier must keep the larger store free forever because the trial started at no charge"
+            },
+            {
+              "id": "b",
+              "label": "Extra storage is paid for by buying more delivery drones"
+            },
+            {
+              "id": "c",
+              "label": "The business may have to start paying for storage, support or a larger plan once it depends on the service"
+            },
+            {
+              "id": "d",
+              "label": "Passing the free limit leaves the price at zero, so the business can ignore it"
+            }
+          ],
+          "correctOptionId": "c",
+          "feedback": {
+            "correct": "Correct. A free limit can turn into a paid plan when the business grows into the tool. That later bill is easy to miss at the start.",
+            "incorrect": "Not quite. A free trial does not promise unlimited storage at the same price, and extra cloud space is not a drone purchase. Growing use can create a new software cost."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-software-hidden-q3",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-software-hidden-q3",
+          "prompt": "Why is 'there is no support helpline' a cost for a small business using free software?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A missing helpline means the software cannot be installed on any computer"
+            },
+            {
+              "id": "b",
+              "label": "Employees have to solve problems themselves, so faults take longer and pull people away from customers"
+            },
+            {
+              "id": "c",
+              "label": "Free software is always updated by every employee at no time cost"
+            },
+            {
+              "id": "d",
+              "label": "Without a helpline the business is paid by the supplier"
+            }
+          ],
+          "correctOptionId": "b",
+          "feedback": {
+            "correct": "Correct. Support still happens. If the supplier does not provide it, employee time fills the gap, and customers wait while problems are fixed.",
+            "incorrect": "Not quite. Missing support does not make the software impossible to install, and it does not pay the business. It shifts the fixing work onto employees."
+          },
+          "sourceType": "single"
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-12-classify-costs",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Classifying business costs",
+      "status": "available",
+      "summary": "Sort examples into hardware, software, training and change management costs.",
+      "href": null,
+      "difficulty": "standard",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Classification",
+      "topics": []
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-classify-costs-h",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "heading",
+        "content": {
+          "text": "Classifying business costs",
+          "level": 2
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-classify-costs-p1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "The four cost groups in this unit are hardware, software, training and change management. Hardware is equipment. Software is programs, licences, subscriptions and the work to connect or update them. Training teaches employees how to use the technology. Change management is the work of planning the change and helping people adapt, including communication and support."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-classify-costs-p2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Some bills are easy to misfile. A maintenance contract for drones is still hardware, because it looks after equipment. Connecting a new app to the till is software, even if an employee does the work. A meeting to explain new job roles is change management, even if no trainer sends an invoice."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-classify-costs-c1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "callout",
+        "content": {
+          "tone": "info",
+          "title": "Sort by what the money is for",
+          "text": "Ask what the business is paying for: a physical item or its upkeep, a program or online service, teaching employees, or helping people cope with the change to their work."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-classify-costs-q1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "classification",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-classify-costs-q1",
+          "prompt": "Sort each cost into hardware, software, training or change management.",
+          "categories": [
+            {
+              "id": "hardware",
+              "label": "Hardware"
+            },
+            {
+              "id": "software",
+              "label": "Software"
+            },
+            {
+              "id": "training",
+              "label": "Training"
+            },
+            {
+              "id": "change",
+              "label": "Change management"
+            }
+          ],
+          "items": [
+            {
+              "id": "c1",
+              "text": "Buying delivery drones for a local parcel route",
+              "correctCategoryId": "hardware"
+            },
+            {
+              "id": "c2",
+              "text": "A monthly fee for an artificial intelligence customer-service tool",
+              "correctCategoryId": "software"
+            },
+            {
+              "id": "c3",
+              "text": "A trainer's invoice for a two-day course on the new theatre equipment",
+              "correctCategoryId": "training"
+            },
+            {
+              "id": "c4",
+              "text": "Paid time for meetings that explain new job roles and listen to employee concerns",
+              "correctCategoryId": "change"
+            },
+            {
+              "id": "c5",
+              "text": "Replacement batteries and a service visit for virtual reality headsets",
+              "correctCategoryId": "hardware"
+            },
+            {
+              "id": "c6",
+              "text": "Specialist work to connect a new booking app to the existing patient-record system",
+              "correctCategoryId": "software"
+            }
+          ],
+          "feedback": {
+            "correct": "Well sorted. Equipment and its upkeep are hardware. Fees and connections are software. A course is training. Meetings that help people adapt are change management.",
+            "incorrect": "Not quite. Ask what is being paid for. Drones, batteries and headset servicing are hardware. Tool fees and connecting systems are software. A course is training. Meetings about new roles and concerns are change management."
+          }
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-classify-costs-q2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-classify-costs-q2",
+          "prompt": "A manager calls every cost 'the IT bill'. Why is that unhelpful when the business is deciding whether to invest?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Only hardware can be written down, so the other three groups do not affect the decision"
+            },
+            {
+              "id": "b",
+              "label": "Change management is a type of drone, so it belongs with the purchase price"
+            },
+            {
+              "id": "c",
+              "label": "Training costs are paid by customers at the till, so the business can ignore them"
+            },
+            {
+              "id": "d",
+              "label": "Different costs behave differently. Equipment, subscriptions, courses and support for employees can be cut or delayed in different ways"
+            }
+          ],
+          "correctOptionId": "d",
+          "feedback": {
+            "correct": "Correct. Splitting the costs shows what is paid once, what repeats, and what is about people. That gives a fairer decision than one mixed total.",
+            "incorrect": "Not quite. Software, training and change management all affect the business. They are not drones, and customers do not pay the training invoice."
+          },
+          "sourceType": "single"
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-12-why-training",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Why employees need training",
+      "status": "available",
+      "summary": "Explain why people need to learn new technology, and how that differs from training an artificial intelligence model.",
+      "href": null,
+      "difficulty": "standard",
+      "estimatedDurationMinutes": 4,
+      "activityType": "Teaching",
+      "topics": []
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-why-training-h",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "heading",
+        "content": {
+          "text": "Why employees need training",
+          "level": 2
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-why-training-p1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Employees need training when a technology changes the tasks they do. A nurse using robotic-assisted surgery equipment, a driver working beside delivery drones, or a developer building a virtual reality game cannot rely only on their old routine. Without training they work slowly, make mistakes, avoid the new system, or use only a small part of it. The business then pays for technology it does not fully get the benefit from."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-why-training-p2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Training employees is not the same as training an artificial intelligence (AI) model. Employee training teaches people. Training an AI model means giving the system examples so it can spot patterns. That can cost computing time, carefully prepared data and specialist staff. A business can face both costs: one so the system learns, and one so employees can work with it safely."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-why-training-c1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "callout",
+        "content": {
+          "tone": "info",
+          "title": "People still make the judgement",
+          "text": "Even a well-trained AI tool needs employees who know when to trust it, when to correct it, and how it fits the job. That is a training need, not a software licence."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-why-training-q1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-why-training-q1",
+          "prompt": "Why do employees need training when a new technology is introduced?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Training is only needed when the software was free to download"
+            },
+            {
+              "id": "b",
+              "label": "Their tasks change, so without practice they are more likely to make mistakes, work slowly or leave the new system unused"
+            },
+            {
+              "id": "c",
+              "label": "Employees already know every workplace system if they use a phone at home"
+            },
+            {
+              "id": "d",
+              "label": "People who already work in the business can skip training, because training is only for new starters"
+            }
+          ],
+          "correctOptionId": "b",
+          "feedback": {
+            "correct": "Correct. New tools change the work. Training helps employees use them properly so the business can gain the benefit it paid for.",
+            "incorrect": "Not quite. A free download, a phone at home, or already having a job does not teach the new workplace tasks. People need training because the job itself changes."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-why-training-q2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-why-training-q2",
+          "prompt": "Which sentence correctly separates the two kinds of training?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Training employees teaches people to use the system. Training an AI model feeds examples into the system so it can improve its answers"
+            },
+            {
+              "id": "b",
+              "label": "They are the same job, because employees and AI models attend the same classroom course"
+            },
+            {
+              "id": "c",
+              "label": "Training an AI model means sending every employee on a week away from work"
+            },
+            {
+              "id": "d",
+              "label": "Training employees means deleting customer records so the model has no examples"
+            }
+          ],
+          "correctOptionId": "a",
+          "feedback": {
+            "correct": "Correct. One cost is about people learning the job. The other is about preparing examples and computing so the AI system itself improves.",
+            "incorrect": "Not quite. Employees do not learn by the same process as a model, and training a model is not a staff away-day. Keep the two costs separate."
+          },
+          "sourceType": "single"
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-12-training-money",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Financial costs of training",
+      "status": "available",
+      "summary": "Identify the bills and paid time attached to external training, internal training and cover.",
+      "href": null,
+      "difficulty": "standard",
+      "estimatedDurationMinutes": 4,
+      "activityType": "Teaching",
+      "topics": []
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-training-money-h",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "heading",
+        "content": {
+          "text": "Financial costs of training",
+          "level": 2
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-training-money-p1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "External training is provided by someone outside the business, such as the equipment supplier or a specialist college. The business may pay a course fee, travel, or a charge for the trainer to come on site. Internal training is run by the business's own employees. It may have no course fee, but those employees are paid while they prepare and teach instead of doing their usual work."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-training-money-p2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "There is also the cost of the people being trained. While they are in the session they are not serving customers, packing orders or writing code. Someone else may have to cover their work, and that cover can mean overtime or temporary staff. A short course for a whole team can therefore cost much more than the trainer's invoice."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-training-money-c1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "callout",
+        "content": {
+          "tone": "info",
+          "title": "Add the cover, not just the fee",
+          "text": "Course fee + travel + trainer time + employee time off the job + cover. Missing the last two makes training look cheaper than it is."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-training-money-q1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-training-money-q1",
+          "prompt": "Which list best captures the financial costs of sending theatre staff on an external robotics course?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Only the course fee, because paid time and cover are not business costs"
+            },
+            {
+              "id": "b",
+              "label": "The purchase price of the robot, and nothing to do with people"
+            },
+            {
+              "id": "c",
+              "label": "The course fee, travel, the staff's paid time away from theatre, and any cover for their shifts"
+            },
+            {
+              "id": "d",
+              "label": "A software subscription for a game the staff play in the evening"
+            }
+          ],
+          "correctOptionId": "c",
+          "feedback": {
+            "correct": "Correct. The invoice is only part of the cost. Paid time away from the job, and cover for that time, are training costs too.",
+            "incorrect": "Not quite. Staff are still paid during the course, and their work still needs doing. Those costs sit with the course fee, not with an unrelated subscription."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-training-money-q2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-training-money-q2",
+          "prompt": "An experienced developer spends two days teaching colleagues a new virtual reality tool, and there is no external invoice. Why is this still a financial cost?",
+          "options": [
+            {
+              "id": "a",
+              "label": "The business pays that developer for time that is not spent building the game, and the colleagues are also away from their own work"
+            },
+            {
+              "id": "b",
+              "label": "Internal training is free in every sense because no outside company is paid"
+            },
+            {
+              "id": "c",
+              "label": "The developer is only a cost if they buy a new headset during the session"
+            },
+            {
+              "id": "d",
+              "label": "Colleagues can train themselves in the same two days without stopping their tasks"
+            }
+          ],
+          "correctOptionId": "a",
+          "feedback": {
+            "correct": "Correct. Internal training moves paid people off their normal work. That time is a cost even when no outside trainer sends a bill.",
+            "incorrect": "Not quite. 'No invoice' does not mean 'no cost'. The cost is the paid time of the person teaching and the people learning."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-training-money-q3",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-training-money-q3",
+          "prompt": "A shop trains six people on a new till one morning and pays two extra staff to keep the checkouts open. Which description of the extra staff is right?",
+          "options": [
+            {
+              "id": "a",
+              "label": "They are a hardware upgrade, because extra people stand next to the tills"
+            },
+            {
+              "id": "b",
+              "label": "They are a software licence, because the shop stays open that morning"
+            },
+            {
+              "id": "c",
+              "label": "Their wages are ordinary sales income, so they do not belong to the cost of the course"
+            },
+            {
+              "id": "d",
+              "label": "They are cover, a training cost, because the business is paying them so the learners can leave the tills"
+            }
+          ],
+          "correctOptionId": "d",
+          "feedback": {
+            "correct": "Correct. Cover is paid so that training can happen without closing the service. It belongs with the cost of training.",
+            "incorrect": "Not quite. Extra staff are not hardware or a software licence. Keeping the shop open does not cancel their wages."
+          },
+          "sourceType": "single"
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-12-training-productivity",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Training and reduced productivity",
+      "status": "available",
+      "summary": "Explain why output falls while employees learn, and why skills still need updating later.",
+      "href": null,
+      "difficulty": "standard",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Teaching",
+      "topics": []
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-training-productivity-h",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "heading",
+        "content": {
+          "text": "Training and reduced productivity",
+          "level": 2
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-training-productivity-p1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Productivity here means how much useful work is finished in a given time. During training, and in the days afterwards, employees often finish less. They look things up, correct mistakes and ask for help. A delivery team may scan parcels more slowly. A support team may take longer on each customer. This dip is a drawback of introducing technology, even when the technology will speed the work up later."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-training-productivity-p2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "The dip is not only on the first morning. Ongoing skills development means short refreshers when software changes or when new employees join. If the business never returns to training, people invent their own methods and the system is used unevenly. The cost is real, and it is also how the business protects the benefit it expects."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-training-productivity-c1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "callout",
+        "content": {
+          "tone": "info",
+          "title": "Say what the customer or the team feels",
+          "text": "A slower week matters if queues grow, orders leave late or mistakes reach customers. Describe that impact, not only the fact that people are learning."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-training-productivity-q1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-training-productivity-q1",
+          "prompt": "A cafe introduces tablet ordering. For two weeks, each order takes longer and the lunch queue grows. Which explanation is the strongest?",
+          "options": [
+            {
+              "id": "a",
+              "label": "The queue grows because tablets remove the need for any employee practice"
+            },
+            {
+              "id": "b",
+              "label": "Employees are still learning the screens, so productivity drops for a while and customers wait longer"
+            },
+            {
+              "id": "c",
+              "label": "Longer orders show that training has already removed every cost"
+            },
+            {
+              "id": "d",
+              "label": "Queues only grow when hardware is free"
+            }
+          ],
+          "correctOptionId": "b",
+          "feedback": {
+            "correct": "Correct. Learning time reduces how much work is finished, and the impact is a longer queue for customers.",
+            "incorrect": "Not quite. The slowdown happens because people are still learning, not because practice is unnecessary. A longer queue is a drawback, not proof that the costs have gone."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-training-productivity-q2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-training-productivity-q2",
+          "prompt": "Why might a business plan a short refresher six months after the first course?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A refresher deletes the original training cost from the accounts"
+            },
+            {
+              "id": "b",
+              "label": "After six months every employee uses every feature perfectly without help"
+            },
+            {
+              "id": "c",
+              "label": "Software and teams change, so skills slip or new employees miss the original course, and uneven use creates mistakes"
+            },
+            {
+              "id": "d",
+              "label": "Refreshers are only for training AI models, not people"
+            }
+          ],
+          "correctOptionId": "c",
+          "feedback": {
+            "correct": "Correct. Ongoing skills development keeps the system in proper use as the software and the team change.",
+            "incorrect": "Not quite. Later training does not erase the first cost, and people do not stay perfectly skilled on their own. A refresher is for employees, which is separate from training an AI model."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-training-productivity-q3",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-training-productivity-q3",
+          "prompt": "A parcel depot gives staff new handheld scanners. In the first week, scans take longer, a few parcels are logged twice, and vans leave twenty minutes late. Explain this drawback for the business. Use this order: the drawback, why it happens, then the impact.",
+          "guidance": "Name the slowdown or the mistakes, link them to people still learning, and say how late vans or repeat scans affect deliveries or customers. Do not copy a full answer from the page. Write at least 200 characters. Paste is disabled.",
+          "minChars": 200
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-12-change-meaning",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Understanding change management",
+      "status": "available",
+      "summary": "Explain change management as planning a change, introducing it, and helping employees adapt.",
+      "href": null,
+      "difficulty": "standard",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Teaching",
+      "topics": []
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-change-meaning-h",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "heading",
+        "content": {
+          "text": "Understanding change management",
+          "level": 2
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-change-meaning-p1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Change management is the process of planning, introducing and managing changes inside an organisation while helping employees adapt. It is more than an email that says a new system arrives on Monday. Someone works out who is affected, what will change in the working day, how the reason will be explained, how people will be supported, and how the business will know whether the change is working."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-change-meaning-p2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Managing change has its own costs. Employees spend time in briefings. A coordinator may be taken off other work. Guides, floor walkers and extra support in the first weeks all cost money or time. Managing change poorly has costs too, and they are usually worse. People do not know why they must change, they keep the old method, mistakes rise, and the business has paid for technology that is barely used."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-change-meaning-c1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "callout",
+        "content": {
+          "tone": "info",
+          "title": "Reason, plan, support, check",
+          "text": "Tell people why the change is happening. Plan who is affected and when. Support them while they adapt. Then check whether the new way is actually working. Skipping the human parts is still a decision, and it has consequences."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-change-meaning-q1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-change-meaning-q1",
+          "prompt": "Which description best matches change management?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Planning and introducing a change while helping employees adapt to the new way of working"
+            },
+            {
+              "id": "b",
+              "label": "Buying the cheapest hardware and leaving employees to find out about it on the day"
+            },
+            {
+              "id": "c",
+              "label": "A one-line poster that names the software and nothing else"
+            },
+            {
+              "id": "d",
+              "label": "Deleting the old system overnight with no plan for the next morning's customers"
+            }
+          ],
+          "correctOptionId": "a",
+          "feedback": {
+            "correct": "Correct. Change management covers the plan, the introduction and the support people need while their work changes.",
+            "incorrect": "Not quite. A purchase, a poster or a sudden switch without a plan leaves employees to cope alone. That is not managing the change."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-change-meaning-q2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-change-meaning-q2",
+          "prompt": "Which pair correctly shows a cost of managing change and a consequence of managing it poorly?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A robot's purchase price is a change-management fee. Poor communication makes that robot free"
+            },
+            {
+              "id": "b",
+              "label": "Change management has no cost if the software is already installed. Poor management only affects the supplier"
+            },
+            {
+              "id": "c",
+              "label": "Briefings remove every drawback. Skipping them makes employees learn faster"
+            },
+            {
+              "id": "d",
+              "label": "Paid time in briefings is a cost of managing change. If nobody explains the change, employees may ignore the new system and the investment is wasted"
+            }
+          ],
+          "correctOptionId": "d",
+          "feedback": {
+            "correct": "Correct. The time spent explaining and supporting people is a real cost. Skipping it can mean the technology is paid for and then not used properly.",
+            "incorrect": "Not quite. The robot's price is hardware, not the cost of managing people. Poor communication does not make equipment free, and it does not speed up learning."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-change-meaning-q3",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-change-meaning-q3",
+          "prompt": "Why should employees be told the reason for a new system, not only the go-live date?",
+          "options": [
+            {
+              "id": "a",
+              "label": "The reason is secret, so employees should only receive a date"
+            },
+            {
+              "id": "b",
+              "label": "People adapt more willingly when they understand the problem the business is trying to solve and what will change in their own work"
+            },
+            {
+              "id": "c",
+              "label": "A go-live date already explains every change to roles and customers"
+            },
+            {
+              "id": "d",
+              "label": "Reasons are only needed when the technology is used at home"
+            }
+          ],
+          "correctOptionId": "b",
+          "feedback": {
+            "correct": "Correct. The reason connects the change to the business problem. People can then make sense of what they are being asked to do differently.",
+            "incorrect": "Not quite. A date says when, not why. Employees who do not understand the purpose are more likely to resist or to use the old method."
+          },
+          "sourceType": "single"
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-12-resistance",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Resistance to change",
+      "status": "available",
+      "summary": "Explain why employees may resist new technology, including worries about jobs and changed responsibilities.",
+      "href": null,
+      "difficulty": "standard",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Teaching",
+      "topics": []
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-resistance-h",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "heading",
+        "content": {
+          "text": "Resistance to change",
+          "level": 2
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-resistance-p1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Resistance means employees push back against the change. They may complain, quietly keep the old method, or avoid the new system. This is common, and it is not just being awkward. Working practices are habits that help people feel competent. A new system can make skilled people feel like beginners again."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-resistance-p2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Common reasons include: they were not told why the change is happening; their daily tasks will change; their responsibilities will grow or shrink; they worry the technology will be used to watch them; or they fear their job will disappear. Job-security worries are serious even when the business intends to change tasks rather than remove jobs. If resistance is ignored, the drawback spreads: errors continue, two ways of working run in conflict, and customers feel the inconsistency."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-resistance-c1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "callout",
+        "content": {
+          "tone": "info",
+          "title": "Resistance is information",
+          "text": "What people resist often shows a real gap: missing explanation, missing training, or a role that has not been thought through. Treating the worry as part of the plan is cheaper than discovering it after launch."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-resistance-q1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-resistance-q1",
+          "prompt": "A delivery team is unhappy about new handheld scanners. Which explanation of their resistance is the strongest?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Drivers resist because the scanner brand is printed in blue"
+            },
+            {
+              "id": "b",
+              "label": "Resistance only happens when customers buy the scanners for home use"
+            },
+            {
+              "id": "c",
+              "label": "The scanners change how each delivery is recorded, and some drivers worry the tracking will be used to judge them"
+            },
+            {
+              "id": "d",
+              "label": "A scanner that is easy to hold means nobody will worry about changes to the job"
+            }
+          ],
+          "correctOptionId": "c",
+          "feedback": {
+            "correct": "Correct. The drawback comes from a change to working practices and from a believable worry about how the information will be used.",
+            "incorrect": "Not quite. Colour and who buys a device for home use do not explain workplace resistance. An easy grip does not remove worries about being judged or about a changed routine."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-resistance-q2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-resistance-q2",
+          "prompt": "Why might a skilled employee resist a system that management says will make their job easier?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Their role and responsibilities may change, and they may fear looking incompetent or losing the parts of the job they value"
+            },
+            {
+              "id": "b",
+              "label": "If managers say the job will be easier, the employee has no reason to think about their role"
+            },
+            {
+              "id": "c",
+              "label": "A tool that saves time also guarantees that nobody will lose tasks they value"
+            },
+            {
+              "id": "d",
+              "label": "Employees only resist when the new system takes longer, so an easier job removes the concern"
+            }
+          ],
+          "correctOptionId": "a",
+          "feedback": {
+            "correct": "Correct. Even a helpful tool can change someone's role. That can feel like a loss of skill or status, which is a people drawback.",
+            "incorrect": "Not quite. Calling the job easier, or promising that valued tasks will stay, does not remove the worry. The resistance is a reaction to the changed role."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-resistance-q3",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-resistance-q3",
+          "prompt": "Two nurses want to keep a paper board instead of a new electronic one. One is worried about making a mistake in front of patients. The other is worried the board will be used to time how fast they work. Explain why they may resist, and one impact on the hospital if the concern is ignored.",
+          "guidance": "Use this order: the drawback, why it happens, then the impact on the hospital. Use the nurses' concerns. Do not write a speech for a manager to read out, and do not invent a promise that no job will ever change. Write at least 200 characters. Paste is disabled.",
+          "minChars": 200
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-12-support-staff",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Supporting employees through change",
+      "status": "available",
+      "summary": "Explain why businesses need to support employees, and what useful support looks like.",
+      "href": null,
+      "difficulty": "standard",
+      "estimatedDurationMinutes": 4,
+      "activityType": "Teaching",
+      "topics": []
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-support-staff-h",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "heading",
+        "content": {
+          "text": "Supporting employees through change",
+          "level": 2
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-support-staff-p1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Support means the business helps employees adapt, rather than handing over a login and walking away. Useful support includes a clear explanation of what will change in the job, time to practise, a named person to ask, simple guides, and an honest account of how roles will be affected. Listening matters. If people fear for their jobs, silence makes the fear larger."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-support-staff-p2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Businesses need this support because unsupported employees make more mistakes, avoid the system, or give customers uneven service. The technology's benefit then fails to appear, even though the hardware and software have been paid for. Support has a cost, in time and sometimes in extra staffing for the first weeks. That cost is there to protect the investment. Poor support is usually more expensive, because the business pays twice: once for the technology and again to undo the confusion."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-support-staff-c1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "callout",
+        "content": {
+          "tone": "info",
+          "title": "Honest support",
+          "text": "Promising that nothing about the job will change is rarely true, and people stop trusting it. Better support says which tasks will change, what help is available, and where a human still makes the decision."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-support-staff-q1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-support-staff-q1",
+          "prompt": "Which action is the best example of supporting employees through a new system?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Send the login on Sunday night and expect full speed on Monday morning"
+            },
+            {
+              "id": "b",
+              "label": "Explain what will change in the role, give time to practise, and name someone who can help in the first weeks"
+            },
+            {
+              "id": "c",
+              "label": "Tell employees their jobs cannot possibly change, even when tasks are moving to the system"
+            },
+            {
+              "id": "d",
+              "label": "Remove the old process and the new training on the same morning, with nobody to ask"
+            }
+          ],
+          "correctOptionId": "b",
+          "feedback": {
+            "correct": "Correct. Support connects the reason, practice time and a person to ask, so employees can adapt without being left to fail in front of customers.",
+            "incorrect": "Not quite. A sudden login, a promise that is hard to believe, or removing help on day one leaves people unsupported. Support is planned help while they adapt."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-support-staff-q2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-support-staff-q2",
+          "prompt": "Why does a business need to support employees when it introduces technology, even though support costs time?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Support is only a legal poster and has no effect on how people work"
+            },
+            {
+              "id": "b",
+              "label": "Once the software is paid for, employee confidence no longer affects results"
+            },
+            {
+              "id": "c",
+              "label": "Support removes the need to explain the reason for the change"
+            },
+            {
+              "id": "d",
+              "label": "Without support, mistakes and avoidance rise, so the business may pay for a system that does not deliver the expected benefit"
+            }
+          ],
+          "correctOptionId": "d",
+          "feedback": {
+            "correct": "Correct. Support costs time, and it is how the business gives employees a fair chance to use the system well. Skipping it puts the benefit at risk.",
+            "incorrect": "Not quite. Confidence and help change the result. Paying for software does not, by itself, mean people can use it. Support includes explanation, it does not replace it."
+          },
+          "sourceType": "single"
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-12-gradual",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Gradual technology implementation",
+      "status": "available",
+      "summary": "Explain testing with a small group, learning from it, and only then rolling a change out more widely.",
+      "href": null,
+      "difficulty": "standard",
+      "estimatedDurationMinutes": 4,
+      "activityType": "Teaching",
+      "topics": []
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-gradual-h",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "heading",
+        "content": {
+          "text": "Gradual technology implementation",
+          "level": 2
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-gradual-p1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Gradual implementation means the business does not switch everyone on the same morning. It tests the technology with one team, one shop or one type of job, watches what happens, fixes problems, and only then extends it. A hospital might trial a scheduling screen on one ward. A courier might trial drones on one estate. Pixel Forge Games might have one squad test a virtual reality build before the whole studio changes its process."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-gradual-p2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "A trial has a cost. For a while the business may run the new way and the old way together, and someone must monitor the results. Monitoring means checking whether the change is working: errors, time taken, employee confidence, customer complaints, and whether the expected benefit is starting to appear. The payoff is that a fault is found before every site is affected. A sudden switch can look faster, but a fault then hits the whole business at once."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-gradual-c1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "callout",
+        "content": {
+          "tone": "info",
+          "title": "Wider rollout is a decision",
+          "text": "Moving from the trial to everyone else should depend on what the trial showed. If the trial created long delays or strong resistance, fix the training and the plan before the next group starts."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-gradual-q1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-gradual-q1",
+          "prompt": "What is the main reason to test a new system with one team before a wider rollout?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Problems in training, compatibility or workload can be found and fixed while most of the business is still on the old method"
+            },
+            {
+              "id": "b",
+              "label": "A trial guarantees that every later site will have zero costs"
+            },
+            {
+              "id": "c",
+              "label": "One team can stand in for legal testing, so no one needs to check results"
+            },
+            {
+              "id": "d",
+              "label": "The old method must be destroyed on day one or the trial does not count"
+            }
+          ],
+          "correctOptionId": "a",
+          "feedback": {
+            "correct": "Correct. A limited trial contains the damage. The business learns while most work continues in the familiar way.",
+            "incorrect": "Not quite. A trial does not cancel later costs, and it only helps if someone checks the results. Keeping the old method available during the trial is part of the point."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-gradual-q2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-gradual-q2",
+          "prompt": "A trial of drone drops on one housing estate causes missed deliveries and confused drivers. What is the most sensible next step?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Roll out to the whole town immediately so the estate does not feel singled out"
+            },
+            {
+              "id": "b",
+              "label": "Stop measuring missed deliveries so the trial looks successful"
+            },
+            {
+              "id": "c",
+              "label": "Pause the wider rollout, find out whether the cause is training, the route system or the drone process, and fix that before more estates are added"
+            },
+            {
+              "id": "d",
+              "label": "Treat the missed deliveries as proof that drones can never be used anywhere"
+            }
+          ],
+          "correctOptionId": "c",
+          "feedback": {
+            "correct": "Correct. Monitoring is there to guide the decision. A weak trial is a reason to fix the change, not to hide the figures or to expand the problem.",
+            "incorrect": "Not quite. Expanding at once spreads the disruption. Hiding the figures removes the point of a trial. One troubled estate does not, by itself, prove the idea can never work after the cause is fixed."
+          },
+          "sourceType": "single"
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-12-disruption",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Disruption to business operations",
+      "status": "available",
+      "summary": "Explain downtime, slower work and dependence on technology while a new system is introduced.",
+      "href": null,
+      "difficulty": "standard",
+      "estimatedDurationMinutes": 4,
+      "activityType": "Teaching",
+      "topics": []
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-disruption-h",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "heading",
+        "content": {
+          "text": "Disruption to business operations",
+          "level": 2
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-disruption-p1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Operations are the everyday activities that keep the business running: serving customers, making or moving products, and keeping records. Introducing technology can interrupt those activities. There may be downtime, when a system or a workspace is unavailable. There may be a period of reduced productivity while people learn. If something fails halfway, orders, appointments or deliveries queue up."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-disruption-p2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Dependence is a later drawback. Once the business relies on the new system and drops the old method, a fault stops the work. A shop that no longer keeps a paper fallback cannot sell if the new till is down. A depot that plans every route through one system cannot dispatch if that system is offline. This is an operational drawback. Detailed security and privacy risks belong to a later week. Here the point is the effect on the work itself."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-disruption-c1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "callout",
+        "content": {
+          "tone": "info",
+          "title": "Temporary does not mean harmless",
+          "text": "A morning of downtime can still lose sales, delay care or push deliveries into the next day. Say who waits and what the business cannot do during that time."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-disruption-q1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-disruption-q1",
+          "prompt": "A warehouse closes its packing floor for a morning while robots are bolted down. Orders due out that morning miss the collection. What is this an example of?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A pure benefit, because any installation automatically speeds the same morning's orders"
+            },
+            {
+              "id": "b",
+              "label": "Disruption and downtime: installation stops normal operations, so customers' orders leave late"
+            },
+            {
+              "id": "c",
+              "label": "A software subscription, because the floor was closed"
+            },
+            {
+              "id": "d",
+              "label": "Proof that the robots will have no further costs after lunch"
+            }
+          ],
+          "correctOptionId": "b",
+          "feedback": {
+            "correct": "Correct. The installation stops the packing operation for a time, and the impact is late orders. That is a drawback even if the robots help later.",
+            "incorrect": "Not quite. Closing the floor does not speed that morning's work, and it is not a software fee. Later costs can still exist after the robots are switched on."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-disruption-q2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-disruption-q2",
+          "prompt": "Why is dependence on a new system an operational drawback?",
+          "options": [
+            {
+              "id": "a",
+              "label": "If the system fails and the old way of working has been removed, the business may be unable to serve customers until it is restored"
+            },
+            {
+              "id": "b",
+              "label": "Dependence means the system can never fail once it has been paid for"
+            },
+            {
+              "id": "c",
+              "label": "A backup process makes downtime impossible, so it never needs planning"
+            },
+            {
+              "id": "d",
+              "label": "Customers prefer to wait whenever a system is down, so sales are unaffected"
+            }
+          ],
+          "correctOptionId": "a",
+          "feedback": {
+            "correct": "Correct. Relying on one system without a workable fallback turns a technical fault into a stoppage for the business.",
+            "incorrect": "Not quite. Payment does not stop faults. A fallback has to be planned, and customers do not treat a stoppage as harmless. Dependence matters because work may stop with the system."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-disruption-q3",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-disruption-q3",
+          "prompt": "Which impact belongs with reduced productivity during implementation, rather than with a long-term benefit?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Six months later, the same team completes more tasks per hour than before"
+            },
+            {
+              "id": "b",
+              "label": "Annual energy bills fall because a sensor switches machines off at night"
+            },
+            {
+              "id": "c",
+              "label": "Customers in another region can now place orders online"
+            },
+            {
+              "id": "d",
+              "label": "In the first fortnight, employees complete fewer tasks per hour because they are still learning the new process"
+            }
+          ],
+          "correctOptionId": "d",
+          "feedback": {
+            "correct": "Correct. Fewer tasks per hour while people learn is a short-term drop in productivity. The other results are possible later benefits, which were the subject of Week 11.",
+            "incorrect": "Not quite. More tasks later, lower energy bills and new online orders are benefits. The drawback is the slower rate while the new process is being learned."
+          },
+          "sourceType": "single"
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-12-compatibility",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Compatibility with existing systems",
+      "status": "available",
+      "summary": "Explain the cost and disruption when new technology does not work with systems the business already has.",
+      "href": null,
+      "difficulty": "standard",
+      "estimatedDurationMinutes": 4,
+      "activityType": "Teaching",
+      "topics": []
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-compatibility-h",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "heading",
+        "content": {
+          "text": "Compatibility with existing systems",
+          "level": 2
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-compatibility-p1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Compatibility means the new technology can work with what is already there: computers, networks, tills, stock systems, patient records or delivery software. If it cannot, the business pays for integration, replaces more equipment than it planned, or asks employees to run two processes. A drone system that cannot read the existing address list forces staff to type every address again. An artificial intelligence (AI) customer-service tool that cannot see orders will give answers employees then have to correct."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-compatibility-p2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Incompatibility is both a cost and a drawback. The cost is the extra work, software or hardware needed to bridge the gap. The drawback is delay, mistakes and frustration. Sometimes the honest decision is to delay the project until the existing system can cope, or to choose a technology that fits. Buying first and discovering the clash later is how budgets overrun."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-compatibility-c1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "callout",
+        "content": {
+          "tone": "info",
+          "title": "Check the join before the purchase",
+          "text": "Ask what the new tool must read and update. If that list includes a system the business already depends on, compatibility is part of the investment decision, not a surprise for week two."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-compatibility-q1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-compatibility-q1",
+          "prompt": "A new booking system cannot share information with the clinic's existing patient records. What is the most likely impact?",
+          "options": [
+            {
+              "id": "a",
+              "label": "The two systems will start sharing data on their own because both are digital"
+            },
+            {
+              "id": "b",
+              "label": "Patient records can be thrown away, because a new booking screen replaces the need for a history"
+            },
+            {
+              "id": "c",
+              "label": "Staff type details into both systems, which costs time and creates a risk of mismatched records, unless the business pays to connect them"
+            },
+            {
+              "id": "d",
+              "label": "Incompatibility only affects video games, not clinics"
+            }
+          ],
+          "correctOptionId": "c",
+          "feedback": {
+            "correct": "Correct. If the systems do not connect, people bridge the gap by hand or the business pays for integration. Either way there is a cost, and mistakes become more likely.",
+            "incorrect": "Not quite. Digital systems do not automatically understand each other. Throwing away the history would harm patients. The clash is an operational problem for the clinic."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-compatibility-q2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-compatibility-q2",
+          "prompt": "Why can poor compatibility change an investment decision?",
+          "options": [
+            {
+              "id": "a",
+              "label": "The extra cost and the risk of errors may be large enough that a different technology, or a delay, is the better choice"
+            },
+            {
+              "id": "b",
+              "label": "Compatibility problems are free to solve, so they never change a decision"
+            },
+            {
+              "id": "c",
+              "label": "A business should ignore its current systems once a new product is fashionable"
+            },
+            {
+              "id": "d",
+              "label": "Errors between two systems always cancel each other out"
+            }
+          ],
+          "correctOptionId": "a",
+          "feedback": {
+            "correct": "Correct. If connecting the new tool costs too much or risks the records the business relies on, the original plan may no longer be sensible.",
+            "incorrect": "Not quite. Fixes are not free, and current systems still run the business. Errors between systems add risk, they do not cancel out."
+          },
+          "sourceType": "single"
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-12-compare",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Comparing costs and benefits",
+      "status": "available",
+      "summary": "Use a fictional classroom example to see why a useful technology may not make money in its first year.",
+      "href": null,
+      "difficulty": "standard",
+      "estimatedDurationMinutes": 6,
+      "activityType": "Classification",
+      "topics": []
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-compare-h",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "heading",
+        "content": {
+          "text": "Comparing costs and benefits",
+          "level": 2
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-compare-p1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Week 11 asked what a business might gain. This activity puts simple costs next to those gains. A technology can be worth considering and still lose money at first, because the setup is paid before the yearly savings arrive."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-compare-p2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Classroom example, with fictional figures, for a small warehouse adding Internet of Things (IoT) scanners and a cloud dashboard. Hardware costs £4,000. Installation and integration cost £3,000. Staff training costs £2,000. Those are the initial costs: £4,000 + £3,000 + £2,000 = £9,000."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-compare-p3",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Each month the warehouse pays £500 for the software subscription and £100 for maintenance. That is £600 a month. Over a year it is £600 times 12 = £7,200. Those are the ongoing costs. The warehouse hopes to save £12,000 in the year from less wasted stock and less time spent counting."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-compare-p4",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "In the first year the total cost is £9,000 + £7,200 = £16,200. The first-year net financial benefit is £12,000 - £16,200 = -£4,200. The minus sign means the warehouse spends £4,200 more than it saves in year 1. In the second year there is no new initial spend. Ongoing costs are still £7,200 and the saving is still £12,000, so the net financial benefit is £12,000 - £7,200 = £4,800. That only holds if the figures stay the same and nothing else has to be bought."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-compare-c1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "callout",
+        "content": {
+          "tone": "info",
+          "title": "Money is not the only drawback",
+          "text": "These figures ignore disruption, resistance and compatibility problems. A positive figure in year 2 does not prove the project is painless. It shows why a business looks past the first year before it decides."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-compare-q1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "classification",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-compare-q1",
+          "prompt": "Sort each line from the classroom example.",
+          "categories": [
+            {
+              "id": "initial",
+              "label": "Initial cost"
+            },
+            {
+              "id": "ongoing",
+              "label": "Ongoing cost"
+            },
+            {
+              "id": "saving",
+              "label": "Expected saving"
+            }
+          ],
+          "items": [
+            {
+              "id": "f1",
+              "text": "Hardware: £4,000",
+              "correctCategoryId": "initial"
+            },
+            {
+              "id": "f2",
+              "text": "Installation and integration: £3,000",
+              "correctCategoryId": "initial"
+            },
+            {
+              "id": "f3",
+              "text": "Staff training: £2,000",
+              "correctCategoryId": "initial"
+            },
+            {
+              "id": "f4",
+              "text": "Monthly software subscription: £500",
+              "correctCategoryId": "ongoing"
+            },
+            {
+              "id": "f5",
+              "text": "Monthly maintenance: £100",
+              "correctCategoryId": "ongoing"
+            },
+            {
+              "id": "f6",
+              "text": "Expected annual savings: £12,000",
+              "correctCategoryId": "saving"
+            }
+          ],
+          "feedback": {
+            "correct": "Well sorted. The three setup amounts are initial costs. The monthly subscription and maintenance are ongoing. The £12,000 is a hoped-for saving, not a bill.",
+            "incorrect": "Not quite. Hardware, installation and the training course are paid to get started. The monthly software and maintenance bills return through the year. The £12,000 is the saving the warehouse hopes to make, so it is not a cost."
+          }
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-compare-q2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-compare-q2",
+          "prompt": "Which calculation gives the annual ongoing cost in the classroom example?",
+          "options": [
+            {
+              "id": "a",
+              "label": "£4,000 + £3,000 + £2,000 = £9,000"
+            },
+            {
+              "id": "b",
+              "label": "£500 + £100 = £600 a month, then £600 times 12 = £7,200"
+            },
+            {
+              "id": "c",
+              "label": "£500 times 12 = £6,000, leaving out maintenance"
+            },
+            {
+              "id": "d",
+              "label": "£12,000 - £9,000 = £3,000"
+            }
+          ],
+          "correctOptionId": "b",
+          "feedback": {
+            "correct": "Correct. Add the two monthly bills first, then multiply by 12. That yearly ongoing cost is £7,200. The £9,000 figure is the initial cost, not the ongoing cost.",
+            "incorrect": "Not quite. £9,000 adds the initial costs only. £6,000 forgets the £100 maintenance. £3,000 subtracts the initial cost from the saving and misses the ongoing bills. Add £500 and £100, then multiply £600 by 12."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-compare-q3",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-compare-q3",
+          "prompt": "What is the first-year net financial benefit in the classroom example?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A loss of £4,200, because first-year costs of £16,200 are higher than savings of £12,000"
+            },
+            {
+              "id": "b",
+              "label": "A gain of £4,800, which is the second-year figure"
+            },
+            {
+              "id": "c",
+              "label": "A gain of £12,000, counting the savings and ignoring the costs"
+            },
+            {
+              "id": "d",
+              "label": "A gain of £4,200, from swapping the sign on the first-year result"
+            }
+          ],
+          "correctOptionId": "a",
+          "feedback": {
+            "correct": "Correct. Year 1 includes the £9,000 setup plus £7,200 ongoing costs. £12,000 minus £16,200 is -£4,200, so the warehouse is £4,200 worse off in money terms that year.",
+            "incorrect": "Not quite. £4,800 is year 2, when the setup is not paid again. £12,000 ignores the costs. A gain of £4,200 flips the sign: the first year is a loss of £4,200."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-compare-q4",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-compare-q4",
+          "prompt": "Using the classroom figures, explain why this warehouse can be worse off by £4,200 in year 1 and better off by £4,800 in year 2, if costs and savings stay the same. Say what this means for the investment decision.",
+          "guidance": "Mention initial costs and ongoing costs in your own words. Explain that the setup is paid in year 1 and is not paid again in year 2. Then say why a business might still hesitate, or might still go ahead. Do not copy the worked figures out as your whole answer. Write at least 200 characters. Paste is disabled.",
+          "minChars": 200
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-12-scenario-retail",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Retail: an AI customer service system",
+      "status": "available",
+      "summary": "Identify software costs, training needs and disruption when a retailer introduces an AI customer-service tool.",
+      "href": null,
+      "difficulty": "standard",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Application",
+      "topics": []
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-scenario-retail-h",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "heading",
+        "content": {
+          "text": "Retail: an AI customer service system",
+          "level": 2
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-scenario-retail-p1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Riverside Retail sells homeware in shops and online. Customers wait too long for replies to questions about orders, returns and stock. The business wants to introduce an artificial intelligence (AI) customer-service system to answer common questions more quickly. Advisors would handle the conversations the system cannot finish."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-scenario-retail-p2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "The system is a monthly cloud subscription. It must be connected to the order and stock systems or it will guess. Advisors need training so they know when to trust an answer and when to take over. During the trial, a wrong answer about returns could annoy a customer and pull advisors off other work to correct it. The benefit of faster replies only helps if these costs and drawbacks are planned for."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-scenario-retail-c1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "callout",
+        "content": {
+          "tone": "info",
+          "title": "Stay with this scenario",
+          "text": "Think about software costs, training and disruption to customer service. Do not turn the answer into a security lesson. That topic comes later."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-scenario-retail-q1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-scenario-retail-q1",
+          "prompt": "Which set best matches the costs and drawbacks Riverside Retail should plan for?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Only the cost of building new shops, because customer service does not involve software"
+            },
+            {
+              "id": "b",
+              "label": "A one-off headset purchase and no further effect on advisors"
+            },
+            {
+              "id": "c",
+              "label": "The subscription, work to connect the tool to order records, advisor training, and wrong answers that disrupt customers during the trial"
+            },
+            {
+              "id": "d",
+              "label": "Faster replies only, because an AI system cannot create any drawback"
+            }
+          ],
+          "correctOptionId": "c",
+          "feedback": {
+            "correct": "Correct. The tool brings software costs, a training need and a real risk of poor answers while it is introduced. Faster replies are the hoped-for benefit, not the whole picture.",
+            "incorrect": "Not quite. This project is not a building project or a headset purchase. Faster replies are the aim. The business still has to pay for the tool, connect it, train people and cope with mistakes during the trial."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-scenario-retail-q2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-scenario-retail-q2",
+          "prompt": "The AI tool cannot see live order records, so it tells a customer their parcel was delivered when it is still in the shop. What is the impact?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Advisors must correct the mistake, the customer loses confidence, and the service is disrupted until the tool is connected properly or supervised"
+            },
+            {
+              "id": "b",
+              "label": "The mistake cancels the monthly subscription until the answer is corrected"
+            },
+            {
+              "id": "c",
+              "label": "A fast reply still counts as good service, even when the delivery status is wrong"
+            },
+            {
+              "id": "d",
+              "label": "The missing order link is only a hardware cost, so advisors do not need to step in"
+            }
+          ],
+          "correctOptionId": "a",
+          "feedback": {
+            "correct": "Correct. A compatibility gap becomes a customer-service problem. Staff time is spent repairing trust, which is the opposite of the time the tool was meant to save.",
+            "incorrect": "Not quite. A wrong delivery update does not cancel the bill, and it does harm the customer's confidence. The missing link to order records is a software integration problem with a direct effect on the team."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-scenario-retail-q3",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-scenario-retail-q3",
+          "prompt": "Why do the advisors still need training if the AI system is supposed to answer the simple questions?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Training is unnecessary because the system never makes a mistake"
+            },
+            {
+              "id": "b",
+              "label": "Only the AI model needs examples, so the advisors' work stays identical"
+            },
+            {
+              "id": "c",
+              "label": "Advisors should stop speaking to customers completely on the first day"
+            },
+            {
+              "id": "d",
+              "label": "They must know when an answer is unsafe to send, how to take over a conversation, and how their own job changes"
+            }
+          ],
+          "correctOptionId": "d",
+          "feedback": {
+            "correct": "Correct. The system changes the advisors' role into checking, correcting and taking over. That is an employee-training need, separate from any training of the AI model.",
+            "incorrect": "Not quite. The scenario expects mistakes and a human takeover. Advisors' work changes, so they need support even though the tool answers some questions itself."
+          },
+          "sourceType": "single"
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-12-scenario-health",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Healthcare: robotic-assisted surgery",
+      "status": "available",
+      "summary": "Consider hardware, specialist training, maintenance and changed procedures in a hospital.",
+      "href": null,
+      "difficulty": "standard",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Application",
+      "topics": []
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-scenario-health-h",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "heading",
+        "content": {
+          "text": "Healthcare: robotic-assisted surgery",
+          "level": 2
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-scenario-health-p1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Meadowbank Hospital is considering robotic-assisted surgery for some planned operations. The aim is precise work and, the supplier claims, quicker recovery for some patients. The robot is large, expensive equipment. Theatre staff would work differently: a surgeon may control the robot from a console, and nurses would set up and clear a more complex room."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-scenario-health-p2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "The hardware cost does not stop at delivery. The theatre may need installation work, and the robot will need a maintenance contract and spare parts. Surgeons and theatre teams need specialist training before they operate on patients. Procedures, checklists and who does which task will change. If the hospital rushes that change, the drawback is delay or risk in the operating list, not a smoother day."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-scenario-health-c1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "callout",
+        "content": {
+          "tone": "info",
+          "title": "Costs in this scenario",
+          "text": "Keep the focus on equipment, specialist training, maintenance and the change to working procedures. The benefit is possible. It is not a reason to skip those costs."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-scenario-health-q1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-scenario-health-q1",
+          "prompt": "Which cost is both a hardware cost and easy to miss if the hospital only budgets for the robot's purchase price?",
+          "options": [
+            {
+              "id": "a",
+              "label": "A social media campaign about the new robot"
+            },
+            {
+              "id": "b",
+              "label": "Installation in the theatre and a maintenance contract for servicing and parts"
+            },
+            {
+              "id": "c",
+              "label": "The wages the hospital already pays for its normal reception team"
+            },
+            {
+              "id": "d",
+              "label": "A monthly subscription for a game used in the staff room"
+            }
+          ],
+          "correctOptionId": "b",
+          "feedback": {
+            "correct": "Correct. Putting the robot into the theatre and keeping it serviced are hardware costs beyond the purchase invoice.",
+            "incorrect": "Not quite. Publicity, existing reception wages and an unrelated game are not the missing hardware costs. Installation and maintenance belong to the equipment."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-scenario-health-q2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-scenario-health-q2",
+          "prompt": "Why is specialist training a serious cost here, rather than a short optional tour of the machine?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Theatre staff can use any robot safely without practice because they already use phones"
+            },
+            {
+              "id": "b",
+              "label": "Training the surgeons is the same task as training the robot's AI model, so one invoice covers both"
+            },
+            {
+              "id": "c",
+              "label": "The procedure and people's responsibilities change, and practising on a complex system takes time away from the operating list"
+            },
+            {
+              "id": "d",
+              "label": "A maintenance contract teaches every nurse the new procedure automatically"
+            }
+          ],
+          "correctOptionId": "c",
+          "feedback": {
+            "correct": "Correct. The work itself changes, so training has to be deep enough for safe practice. That time is a cost to the operating list as well as a course fee.",
+            "incorrect": "Not quite. Existing clinical skill does not replace practice on this equipment. A service contract maintains the machine. It does not train the team. Training people and training a model are different costs."
+          },
+          "sourceType": "single"
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-12-scenario-logistics",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Logistics: drones for local deliveries",
+      "status": "available",
+      "summary": "Consider equipment, maintenance, training and changes to delivery operations for a parcel company.",
+      "href": null,
+      "difficulty": "standard",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Application",
+      "topics": []
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-scenario-logistics-h",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "heading",
+        "content": {
+          "text": "Logistics: drones for local deliveries",
+          "level": 2
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-scenario-logistics-p1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Northline Deliveries uses vans for local parcels. It wants to trial drones for light parcels on one housing estate, five mornings a week. The aim is faster short drops and less time spent by vans on those streets. Drivers and a small drone team would share the work. Vans would still cover parcels the drones cannot carry."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-scenario-logistics-p2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "The business would buy drones, batteries and a charging point. Those drones will need maintenance when parts wear out. Employees need training to prepare a drone, check the weather limits and deal with a failed flight. Operations change too: someone must decide which parcels leave the depot by drone, and what happens to a parcel if the drone cannot fly. Starting on one estate is a gradual trial. Rolling out to the whole town on day one would spread any problem."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-scenario-logistics-c1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "callout",
+        "content": {
+          "tone": "info",
+          "title": "Operations, not gadgets",
+          "text": "A grounded drone is a change to the delivery operation. The parcel still has to reach the customer, often by putting it back on a van at short notice."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-scenario-logistics-q1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-scenario-logistics-q1",
+          "prompt": "Which combination best describes the costs Northline should expect?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Drone equipment, a charging setup, maintenance, employee training, and time spent changing how parcels are sorted each morning"
+            },
+            {
+              "id": "b",
+              "label": "Only the fuel the vans already use, because drones replace every other cost"
+            },
+            {
+              "id": "c",
+              "label": "A single software icon on the drivers' phones and no change to the depot"
+            },
+            {
+              "id": "d",
+              "label": "Customer postage fees, which are income rather than a cost of introducing drones"
+            }
+          ],
+          "correctOptionId": "a",
+          "feedback": {
+            "correct": "Correct. Equipment, upkeep, training and a changed sorting process are all part of introducing the drones.",
+            "incorrect": "Not quite. Existing van fuel is not the drone project. A phone icon ignores the depot change. Postage customers pay is income, not the cost of bringing drones in."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-scenario-logistics-q2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-scenario-logistics-q2",
+          "prompt": "High winds ground the drones on a trial morning. Parcels for that estate are still in the depot at 11:00. What is the operational drawback?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Those parcels can wait for the next calm morning, so the depot does not need another way to deliver them today"
+            },
+            {
+              "id": "b",
+              "label": "A morning of grounded drones removes the need to maintain them later in the year"
+            },
+            {
+              "id": "c",
+              "label": "One windy morning means the trial result can be ignored when deciding the next estate"
+            },
+            {
+              "id": "d",
+              "label": "The planned drone drops stop, so the team must fit those parcels back onto vans or customers receive them later"
+            }
+          ],
+          "correctOptionId": "d",
+          "feedback": {
+            "correct": "Correct. Dependence on the weather interrupts the new operation, and the business still has to complete the deliveries another way. That is disruption, and it is why a small trial matters.",
+            "incorrect": "Not quite. The parcels still need a delivery that day, and the drones will still need maintenance. One windy morning is a reason to review the fallback before adding another estate."
+          },
+          "sourceType": "single"
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-12-scenario-games",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Pixel Forge Games: virtual reality games",
+      "status": "available",
+      "summary": "Apply hardware, software, training and process changes to Pixel Forge Games planning VR games.",
+      "href": null,
+      "difficulty": "standard",
+      "estimatedDurationMinutes": 5,
+      "activityType": "Application",
+      "topics": []
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-scenario-games-h",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "heading",
+        "content": {
+          "text": "Pixel Forge Games: virtual reality games",
+          "level": 2
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-scenario-games-p1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Pixel Forge Games builds games for ordinary screens. It is planning a virtual reality (VR) game. Developers and testers would need headsets. Several studio computers are not powerful enough, so some machines would be upgraded. The team would also need VR software licences on top of the tools they already pay for."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-scenario-games-p2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Most of the developers have never shipped a VR game. They would need training, and early work would be slower while they learn. Testing would change too. Testers need space to move, shorter sessions because some people feel unwell, and new checks for comfort and controls. The studio's current checklist, written for screen games, would not cover those points. Art, code and test teams would have to agree the new working practices."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-scenario-games-c1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "callout",
+        "content": {
+          "tone": "info",
+          "title": "Link the cost to the studio",
+          "text": "Name the cost or drawback, why Pixel Forge would face it, and what it does to development or testing. A list of gadgets without that impact is not enough."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-scenario-games-q1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-scenario-games-q1",
+          "prompt": "Which set is the most complete cost picture for Pixel Forge's VR plan?",
+          "options": [
+            {
+              "id": "a",
+              "label": "Headsets only, because computers, licences, training and testing stay exactly as they are"
+            },
+            {
+              "id": "b",
+              "label": "Headsets, upgraded development computers, VR software licences, developer training, and a changed testing process"
+            },
+            {
+              "id": "c",
+              "label": "A new studio logo, because brand is the only cost of a new game type"
+            },
+            {
+              "id": "d",
+              "label": "Lower costs in every area, because VR replaces the need for developers"
+            }
+          ],
+          "correctOptionId": "b",
+          "feedback": {
+            "correct": "Correct. The plan touches equipment, the computers that run it, software permission, people's skills and the way testing works.",
+            "incorrect": "Not quite. Existing computers may not be powerful enough, current licences may not cover VR, and people need to learn. A logo does not capture those costs, and VR does not remove the need for developers."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-scenario-games-q2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "single-choice",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-scenario-games-q2",
+          "prompt": "Why might testing become slower at the start of the VR project?",
+          "options": [
+            {
+              "id": "a",
+              "label": "The headset runs the comfort checks itself, so testers do not need a new process"
+            },
+            {
+              "id": "b",
+              "label": "Testing only slows down if the studio refuses to buy headsets"
+            },
+            {
+              "id": "c",
+              "label": "Testers need new checks, suitable space and shorter sessions, and they are learning a process the old checklist does not describe"
+            },
+            {
+              "id": "d",
+              "label": "The existing screen-game checklist already covers movement, space and how long a session should last"
+            }
+          ],
+          "correctOptionId": "c",
+          "feedback": {
+            "correct": "Correct. The drawback is a change to the testing process plus a learning period. That can slow output even after the headsets have been bought.",
+            "incorrect": "Not quite. The headset does not run the new checks by itself, and the old screen-game checklist does not cover movement and session length. The slowdown comes from those new checks and from people learning them."
+          },
+          "sourceType": "single"
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-scenario-games-q3",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "short-response",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-scenario-games-q3",
+          "prompt": "Explain two costs or drawbacks Pixel Forge Games should plan for if it develops VR games. For each one, use this order: the cost or drawback, why it happens, and the impact on development or testing.",
+          "guidance": "Choose two different points, such as equipment, licences, training or the change to testing. Explain the impact on the studio in your own words. There is no model answer to copy. Write at least 200 characters. Paste is disabled.",
+          "minChars": 200
+        }
+      }
+    ]
+  },
+  {
+    "schema": "lp.content.activity",
+    "schemaVersion": "0.1.0",
+    "id": "week-12-reflection",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Consolidation and reflection",
+      "status": "available",
+      "summary": "Explain costs and drawbacks of introducing an emerging technology, and how they affect an investment decision.",
+      "href": null,
+      "difficulty": "standard",
+      "estimatedDurationMinutes": 8,
+      "activityType": "Reflection",
+      "topics": []
+    },
+    "relationships": {
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "questions": [],
+      "assets": [],
+      "prerequisites": []
+    },
+    "blocks": [
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-reflection-h",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "heading",
+        "content": {
+          "text": "Consolidation and reflection",
+          "level": 2
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-reflection-p1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "This is formative practice. It is not official assignment evidence, and there is no model answer to copy. You are pulling the week together: hardware, software, training, change management and the effect on everyday work."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-reflection-p2",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "paragraph",
+        "content": {
+          "text": "Choose a business and one emerging technology it might introduce. You may use Riverside Retail, Meadowbank Hospital, Northline Deliveries or Pixel Forge Games, or another business you know. Explain costs and drawbacks. Do not stop at a list of devices."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-reflection-c1",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "callout",
+        "content": {
+          "tone": "info",
+          "title": "What to include",
+          "text": "For each cost or drawback, say why it happens and the impact on the business. Include at least one people issue, such as training, resistance or support. Say how the costs and drawbacks could affect the decision to invest, including whether the benefit might arrive later than the bills. Security and privacy can wait for a later week."
+        }
+      },
+      {
+        "schema": "lp.content.block",
+        "schemaVersion": "0.1.0",
+        "id": "week-12-reflection-q",
+        "version": "0.1.0",
+        "metadata": {},
+        "relationships": {},
+        "type": "reflection",
+        "content": {
+          "formative": true,
+          "questionId": "week-12-reflection-q",
+          "prompt": "Choose a business and one emerging technology. Explain two costs or drawbacks of introducing it. For each one, explain why it happens and the impact on the business. Then explain how those costs and drawbacks could affect the decision to invest.",
+          "minChars": 500,
+          "guidance": "Sentence starters: The business I chose is... The technology is... The first cost or drawback is... It happens because... The impact on the business is... The second cost or drawback is... It happens because... The impact is... These could affect the investment decision because... Write at least 500 characters. Paste is disabled."
+        }
+      }
+    ]
   }
 ]
