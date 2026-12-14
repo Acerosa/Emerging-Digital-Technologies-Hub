@@ -1,0 +1,33 @@
+---
+description: Student-facing content must teach emerging technologies, not course administration
+globs: content/**/*.{json,js,mjs,ts,tsx,md},scripts/author-week-*.js,src/**/*.{ts,tsx}
+alwaysApply: false
+---
+
+# Student-facing content standards (L2E)
+
+Students should learn the subject, not the structure of the course.
+
+## Keep administrative data internal
+
+Assessment criterion codes (AC1.1, AC2.1, AC2.2, AC2.3), learning outcome identifiers (LO1, LO2), qualification/unit references, planner references, catalogue versions, activity IDs, and evidence-mapping language belong in:
+
+- Author script header comments
+- Internal curriculum metadata / relationships
+- Staff and assessment documentation
+
+Do **not** place them in student-facing titles, intros, questions, options, classification labels, hints, feedback, scenarios, reflections, completion messages, or navigation labels.
+
+## Prohibited question patterns
+
+Do not ask students to identify assessment criteria, learning outcomes, week topics as curriculum labels, “what this week is about”, or how an activity maps to the assignment. Removing an AC code from a bad question is not enough if the question still tests course structure.
+
+## Required question design
+
+Every question must assess subject knowledge, understanding, application, comparison, consequence analysis, solution selection, explanation, or justification.
+
+Use accessible Level 2 British English. Expand acronyms on first use. Avoid em dashes. Prefer plausible distractors and feedback that explains misconceptions with realistic personal or business context.
+
+## Quality gate before publish
+
+Review every new activity’s student-facing text. Search for AC/LO codes and rewrite curriculum-awareness questions. Keep internal assessment mappings intact. Automated keyword checks supplement, never replace, educational review.

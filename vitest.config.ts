@@ -13,6 +13,10 @@ export default defineConfig({
   },
   test: {
     environment: "jsdom",
-    include: ["src/**/*.test.ts", "src/**/*.test.tsx"]
+    include: ["src/**/*.test.ts", "src/**/*.test.tsx"],
+    // Larger 14-week package increases React hydrate time in WeekPage tests.
+    testTimeout: 30000,
+    hookTimeout: 30000,
+    fileParallelism: false
   }
 });

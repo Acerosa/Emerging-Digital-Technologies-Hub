@@ -498,5 +498,93 @@
         "week-12-reflection"
       ]
     }
+  },
+  {
+    "schema": "lp.content.session",
+    "schemaVersion": "0.1.0",
+    "id": "week-13-session",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Week 13 session",
+      "kind": "session",
+      "summary": "One 1.5-hour session on risks of emerging technologies, including service disruption, data loss, privacy, security and data ownership.",
+      "sortOrder": 1,
+      "defaultOpen": true,
+      "status": "available"
+    },
+    "relationships": {
+      "week": "week-13",
+      "activities": [
+        "week-13-starter",
+        "week-13-risk-vs-problem",
+        "week-13-likelihood-impact",
+        "week-13-cost-vs-risk",
+        "week-13-disruption-meaning",
+        "week-13-redundancy",
+        "week-13-availability-scenario",
+        "week-13-classify-disruption",
+        "week-13-data-loss-meaning",
+        "week-13-backups",
+        "week-13-recovery",
+        "week-13-data-loss-scenario",
+        "week-13-privacy-meaning",
+        "week-13-privacy-vs-security",
+        "week-13-privacy-scenarios",
+        "week-13-classify-privacy",
+        "week-13-security-meaning",
+        "week-13-security-threats",
+        "week-13-security-controls",
+        "week-13-security-scenario",
+        "week-13-data-ownership",
+        "week-13-vendor-lockin",
+        "week-13-scenario-mixed",
+        "week-13-classify-risks",
+        "week-13-reflection"
+      ]
+    }
+  },
+  {
+    "schema": "lp.content.session",
+    "schemaVersion": "0.1.0",
+    "id": "week-14-session",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Week 14 session",
+      "kind": "session",
+      "summary": "One 1.5-hour session on legal and ethical issues of emerging technologies, including data protection, intellectual property, tracking, monitoring and responsible business use.",
+      "sortOrder": 1,
+      "defaultOpen": true,
+      "status": "available"
+    },
+    "relationships": {
+      "week": "week-14",
+      "activities": [
+        "week-14-starter",
+        "week-14-legal-meaning",
+        "week-14-ethical-meaning",
+        "week-14-legal-ethical-both",
+        "week-14-data-protection-basics",
+        "week-14-lawful-basis",
+        "week-14-individual-rights",
+        "week-14-breaches-special",
+        "week-14-copyright-basics",
+        "week-14-reuse-public",
+        "week-14-open-source",
+        "week-14-ip-classify",
+        "week-14-patents-basics",
+        "week-14-patents-not-ideas",
+        "week-14-ip-emerging",
+        "week-14-innovation-protect",
+        "week-14-tracking-intro",
+        "week-14-monitoring-lawful",
+        "week-14-consent-notice",
+        "week-14-collection-classify",
+        "week-14-scenario-games",
+        "week-14-scenario-retail",
+        "week-14-scenario-logistics",
+        "week-14-scenario-health",
+        "week-14-reflection"
+      ]
+    }
   }
 ]

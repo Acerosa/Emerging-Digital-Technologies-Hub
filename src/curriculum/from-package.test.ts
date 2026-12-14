@@ -24,13 +24,13 @@ describe("L2E package hydration", () => {
     expect(result.valid).toBe(true);
   });
 
-  it("exposes Weeks 1 to 12 for the learner home and week pages", () => {
+  it("exposes Weeks 1 to 14 for the learner home and week pages", () => {
     const weeks = homeWeeksFromPackage(pkg);
     expect(weeks.map((item) => item.label)).toEqual([
-      "Week 1", "Week 2", "Week 3", "Week 4", "Week 5", "Week 6", "Week 7", "Week 8", "Week 9", "Week 10", "Week 11", "Week 12"
+      "Week 1", "Week 2", "Week 3", "Week 4", "Week 5", "Week 6", "Week 7", "Week 8", "Week 9", "Week 10", "Week 11", "Week 12", "Week 13", "Week 14"
     ]);
     expect(weeks.map((item) => item.path)).toEqual([
-      "week-1/", "week-2/", "week-3/", "week-4/", "week-5/", "week-6/", "week-7/", "week-8/", "week-9/", "week-10/", "week-11/", "week-12/"
+      "week-1/", "week-2/", "week-3/", "week-4/", "week-5/", "week-6/", "week-7/", "week-8/", "week-9/", "week-10/", "week-11/", "week-12/", "week-13/", "week-14/"
     ]);
     expect(weeks[0].title).toBe("Introduction to New and Emerging Digital Technologies");
     expect(weeks[1].title).toBe("Internet of Things, RFID, NFC and Wearables");
@@ -44,6 +44,8 @@ describe("L2E package hydration", () => {
     expect(weeks[9].title).toBe("Why Organisations Invest in Emerging Technologies");
     expect(weeks[10].title).toBe("Benefits of Emerging Technologies");
     expect(weeks[11].title).toBe("Costs and Drawbacks of Emerging Technologies");
+    expect(weeks[12].title).toBe("Risks of Emerging Technologies");
+    expect(weeks[13].title).toBe("Legal and Ethical Issues of Emerging Technologies");
     expect(weeks[0].current).toBe(true);
     const week1 = weekPageFromPackage(pkg, "week-1");
     expect(week1?.sessions.map((item) => item.id)).toEqual(["week-1-session"]);
@@ -628,6 +630,96 @@ describe("L2E package hydration", () => {
       "week-12-reflection"
     ]);
     expect(week12.relationships?.learningOutcomes).toEqual(["lo2"]);
+    const activities = ids.map((id) => pkg.activities.find((item) => item.id === id));
+    expect(activities.every(Boolean)).toBe(true);
+    const types = new Set(activities.flatMap((activity) => (activity?.blocks || []).map((block) => String(block.type))));
+    for (const type of ["single-choice", "classification", "short-response", "reflection"]) {
+      expect(types.has(type), type).toBe(true);
+    }
+    expect(new Set(ids).size).toBe(25);
+  });
+
+  it("wires the Week 13 risks session with unique ids and a reflection", () => {
+    const published = structuredClone(bundled);
+    const week13 = published.weeks?.find((item) => item.id === "week-13");
+    if (!week13?.metadata) throw new Error("missing week-13");
+    week13.metadata.status = "available";
+    const page = weekPageFromPackage(published, "week-13");
+    const ids = page?.sessions[0]?.activities.map((item) => item.id) || [];
+    expect(page?.sessions.map((item) => item.id)).toEqual(["week-13-session"]);
+    expect(ids).toEqual([
+      "week-13-starter",
+      "week-13-risk-vs-problem",
+      "week-13-likelihood-impact",
+      "week-13-cost-vs-risk",
+      "week-13-disruption-meaning",
+      "week-13-redundancy",
+      "week-13-availability-scenario",
+      "week-13-classify-disruption",
+      "week-13-data-loss-meaning",
+      "week-13-backups",
+      "week-13-recovery",
+      "week-13-data-loss-scenario",
+      "week-13-privacy-meaning",
+      "week-13-privacy-vs-security",
+      "week-13-privacy-scenarios",
+      "week-13-classify-privacy",
+      "week-13-security-meaning",
+      "week-13-security-threats",
+      "week-13-security-controls",
+      "week-13-security-scenario",
+      "week-13-data-ownership",
+      "week-13-vendor-lockin",
+      "week-13-scenario-mixed",
+      "week-13-classify-risks",
+      "week-13-reflection"
+    ]);
+    expect(week13.relationships?.learningOutcomes).toEqual(["lo2"]);
+    const activities = ids.map((id) => pkg.activities.find((item) => item.id === id));
+    expect(activities.every(Boolean)).toBe(true);
+    const types = new Set(activities.flatMap((activity) => (activity?.blocks || []).map((block) => String(block.type))));
+    for (const type of ["single-choice", "classification", "short-response", "reflection"]) {
+      expect(types.has(type), type).toBe(true);
+    }
+    expect(new Set(ids).size).toBe(25);
+  });
+
+  it("wires the Week 14 legal and ethical session with unique ids and a reflection", () => {
+    const published = structuredClone(bundled);
+    const week14 = published.weeks?.find((item) => item.id === "week-14");
+    if (!week14?.metadata) throw new Error("missing week-14");
+    week14.metadata.status = "available";
+    const page = weekPageFromPackage(published, "week-14");
+    const ids = page?.sessions[0]?.activities.map((item) => item.id) || [];
+    expect(page?.sessions.map((item) => item.id)).toEqual(["week-14-session"]);
+    expect(ids).toEqual([
+      "week-14-starter",
+      "week-14-legal-meaning",
+      "week-14-ethical-meaning",
+      "week-14-legal-ethical-both",
+      "week-14-data-protection-basics",
+      "week-14-lawful-basis",
+      "week-14-individual-rights",
+      "week-14-breaches-special",
+      "week-14-copyright-basics",
+      "week-14-reuse-public",
+      "week-14-open-source",
+      "week-14-ip-classify",
+      "week-14-patents-basics",
+      "week-14-patents-not-ideas",
+      "week-14-ip-emerging",
+      "week-14-innovation-protect",
+      "week-14-tracking-intro",
+      "week-14-monitoring-lawful",
+      "week-14-consent-notice",
+      "week-14-collection-classify",
+      "week-14-scenario-games",
+      "week-14-scenario-retail",
+      "week-14-scenario-logistics",
+      "week-14-scenario-health",
+      "week-14-reflection"
+    ]);
+    expect(week14.relationships?.learningOutcomes).toEqual(["lo2"]);
     const activities = ids.map((id) => pkg.activities.find((item) => item.id === id));
     expect(activities.every(Boolean)).toBe(true);
     const types = new Set(activities.flatMap((activity) => (activity?.blocks || []).map((block) => String(block.type))));
