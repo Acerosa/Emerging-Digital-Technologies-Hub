@@ -11,7 +11,7 @@ export const APP_CONFIG = Object.freeze({
   submissionContractVersion: "0.1.0",
   schemaVersion: "0.1.0",
   contentPackageVersion: "0.1.0",
-  currentPhase: "Weeks 1 to 12: formative teaching on emerging digital technologies",
+  currentPhase: "Weeks 1 to 14: formative teaching on emerging digital technologies",
   navigation: Object.freeze([
     Object.freeze({ id: "home", label: "Home", path: "" }),
     Object.freeze({ id: "week-1", label: "Week 1", path: "week-1/" }),
@@ -26,6 +26,8 @@ export const APP_CONFIG = Object.freeze({
     Object.freeze({ id: "week-10", label: "Week 10: Why organisations invest in emerging technologies", path: "week-10/" }),
     Object.freeze({ id: "week-11", label: "Week 11: Benefits of emerging technologies", path: "week-11/" }),
     Object.freeze({ id: "week-12", label: "Week 12: Costs and drawbacks of emerging technologies", path: "week-12/" }),
+    Object.freeze({ id: "week-13", label: "Week 13: Risks of emerging technologies", path: "week-13/" }),
+    Object.freeze({ id: "week-14", label: "Week 14: Legal and ethical issues of emerging technologies", path: "week-14/" }),
     Object.freeze({ id: "course-guide", label: "Course Guide", path: "course-guide/" }),
     Object.freeze({ id: "resources", label: "Resources", path: "resources/" }),
     Object.freeze({ id: "help", label: "Help", path: "help/" }),
@@ -45,6 +47,8 @@ export const APP_CONFIG = Object.freeze({
     "week-10",
     "week-11",
     "week-12",
+    "week-13",
+    "week-14",
     "course-guide"
   ]),
   features: Object.freeze({

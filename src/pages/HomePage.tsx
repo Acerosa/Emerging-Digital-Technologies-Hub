@@ -15,6 +15,14 @@ const HOME_WEEK_COPY: Record<number, { description: string }> = {
   3: {
     description:
       "Cloud technology and related emerging technologies: SaaS, PaaS, IaaS, DaaS and more."
+  },
+  13: {
+    description:
+      "Risks of emerging technologies: service disruption, data loss, privacy, security and data ownership."
+  },
+  14: {
+    description:
+      "Legal and ethical issues: data protection, copyright, patents, tracking and responsible use."
   }
 };
 

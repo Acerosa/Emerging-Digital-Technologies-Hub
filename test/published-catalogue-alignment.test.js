@@ -228,11 +228,12 @@ test("Week 12 activities produce marking keys for choice and classification bloc
   assert.ok(keys.has("week-12-reflection-q"));
 });
 
-test("package includes Weeks 1 to 12 with expected activity totals", function () {
+test("package includes Weeks 1 to 14 with expected activity totals", function () {
   const pkg = requireEsm(
     path.join(root, "content/l2e-exploring-emerging-digital-technologies/package.json")
   );
-  assert.equal(pkg.activities.length, 272);
+  assert.equal(pkg.activities.length, 322);
+  assert.equal(pkg.version, "0.3.51");
   assert.deepEqual(
     pkg.weeks.map((week) => week.id),
     [
@@ -247,9 +248,33 @@ test("package includes Weeks 1 to 12 with expected activity totals", function ()
       "week-9",
       "week-10",
       "week-11",
-      "week-12"
+      "week-12",
+      "week-13",
+      "week-14"
     ]
   );
+  assert.equal(pkg.activities.filter((a) => a.id.startsWith("week-13-")).length, 25);
+  assert.equal(pkg.activities.filter((a) => a.id.startsWith("week-14-")).length, 25);
+  assert.equal(pkg.weeks.find((week) => week.id === "week-13")?.metadata?.status, "planned");
+  assert.equal(pkg.weeks.find((week) => week.id === "week-14")?.metadata?.status, "planned");
+});
+
+test("package Weeks 13 and 14 marking keys are coherent", async function () {
+  const { checkCatalogueAlignment } = await import(
+    path.join(root, "scripts/check-catalogue-alignment.mjs")
+  );
+  const pkg = requireEsm(
+    path.join(root, "content/l2e-exploring-emerging-digital-technologies/package.json")
+  );
+  const { rows, issues } = checkCatalogueAlignment(pkg);
+  assert.equal(issues.length, 0, issues.join("\n"));
+  const keys = new Set(rows.map((r) => r.questionId));
+  assert.ok(keys.has("week-13-starter-q1"));
+  assert.ok(keys.has("week-13-cost-vs-risk-q1:r1"));
+  assert.ok(keys.has("week-13-reflection-q"));
+  assert.ok(keys.has("week-14-starter-q1"));
+  assert.ok(keys.has("week-14-legal-ethical-both-q1:le1"));
+  assert.ok(keys.has("week-14-reflection-q"));
 });
 
 test("stale catalogue activity ids are not used by the learner package", function () {

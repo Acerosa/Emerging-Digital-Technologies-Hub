@@ -274,5 +274,51 @@
         "week-12-session"
       ]
     }
+  },
+  {
+    "schema": "lp.content.week",
+    "schemaVersion": "0.1.0",
+    "id": "week-13",
+    "version": "0.1.0",
+    "metadata": {
+      "teachingWeek": 13,
+      "title": "Risks of Emerging Technologies",
+      "status": "planned",
+      "professionalPractice": "Explain risks of emerging technologies for organisations",
+      "route": "week-13/"
+    },
+    "relationships": {
+      "curriculum": "l2e-exploring-emerging-digital-technologies-curriculum",
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "sessions": [
+        "week-13-session"
+      ]
+    }
+  },
+  {
+    "schema": "lp.content.week",
+    "schemaVersion": "0.1.0",
+    "id": "week-14",
+    "version": "0.1.0",
+    "metadata": {
+      "teachingWeek": 14,
+      "title": "Legal and Ethical Issues of Emerging Technologies",
+      "status": "planned",
+      "professionalPractice": "Explain legal and ethical issues of using emerging technologies",
+      "route": "week-14/"
+    },
+    "relationships": {
+      "curriculum": "l2e-exploring-emerging-digital-technologies-curriculum",
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "sessions": [
+        "week-14-session"
+      ]
+    }
   }
 ]
