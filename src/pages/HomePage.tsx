@@ -23,6 +23,18 @@ const HOME_WEEK_COPY: Record<number, { description: string }> = {
   14: {
     description:
       "Legal and ethical issues: data protection, copyright, patents, tracking and responsible use."
+  },
+  15: {
+    description:
+      "Research emerging technologies within a sector: needs, reliable sources and recording evidence."
+  },
+  16: {
+    description:
+      "Explain how organisations use emerging technologies in a chosen sector, with researched examples."
+  },
+  17: {
+    description:
+      "Consider impacts of emerging technologies on employees, customers and organisations."
   }
 };
 

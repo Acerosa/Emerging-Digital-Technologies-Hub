@@ -46,6 +46,9 @@ describe("L2E presentation", () => {
     expect(screen.queryByRole("link", { name: "Open Week 12" })).toBeNull();
     expect(screen.queryByRole("link", { name: "Open Week 13" })).toBeNull();
     expect(screen.queryByRole("link", { name: "Open Week 14" })).toBeNull();
+    expect(screen.queryByRole("link", { name: "Open Week 15" })).toBeNull();
+    expect(screen.queryByRole("link", { name: "Open Week 16" })).toBeNull();
+    expect(screen.queryByRole("link", { name: "Open Week 17" })).toBeNull();
     expect(screen.queryByRole("link", { name: /Task 1/i })).toBeNull();
     expect(screen.queryByRole("link", { name: /Foundations/i })).toBeNull();
     expect(screen.getAllByText(/Gateway/i).length).toBeGreaterThan(0);

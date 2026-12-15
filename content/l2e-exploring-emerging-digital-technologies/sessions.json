@@ -586,5 +586,137 @@
         "week-14-reflection"
       ]
     }
+  },
+  {
+    "schema": "lp.content.session",
+    "schemaVersion": "0.1.0",
+    "id": "week-16-session",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Week 16 session",
+      "kind": "session",
+      "summary": "One 1.5-hour session on emerging technology uses within a sector, including healthcare, education, retail, financial services, manufacturing, agriculture, logistics, games development and digital media.",
+      "sortOrder": 1,
+      "defaultOpen": true,
+      "status": "available"
+    },
+    "relationships": {
+      "week": "week-16",
+      "activities": [
+        "week-16-starter",
+        "week-16-name-vs-describe",
+        "week-16-use-vs-reason",
+        "week-16-sort-statements",
+        "week-16-health-uses",
+        "week-16-clinician-judgement",
+        "week-16-education-uses",
+        "week-16-health-education-sort",
+        "week-16-retail-uses",
+        "week-16-finance-uses",
+        "week-16-retail-finance-sort",
+        "week-16-shop-and-bank",
+        "week-16-predictive-maintenance",
+        "week-16-factory-uses",
+        "week-16-farm-and-freight",
+        "week-16-industry-sort",
+        "week-16-games-cloud",
+        "week-16-creative-tools",
+        "week-16-distribution-testing",
+        "week-16-games-media-sort",
+        "week-16-same-tech",
+        "week-16-same-problem",
+        "week-16-compare-sort",
+        "week-16-compare-practice",
+        "week-16-reflection"
+      ]
+    }
+  },
+  {
+    "schema": "lp.content.session",
+    "schemaVersion": "0.1.0",
+    "id": "week-17-session",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Week 17 session",
+      "kind": "session",
+      "summary": "One 1.5-hour session on impacts of emerging technologies for employees, customers and organisations, including stakeholder views and balanced recommendations.",
+      "sortOrder": 1,
+      "defaultOpen": true,
+      "status": "available"
+    },
+    "relationships": {
+      "week": "week-17",
+      "activities": [
+        "week-17-starter",
+        "week-17-six-ideas",
+        "week-17-sort-ideas",
+        "week-17-several-groups",
+        "week-17-employee-tasks",
+        "week-17-employee-jobs",
+        "week-17-employee-conditions",
+        "week-17-employee-write",
+        "week-17-customer-benefits",
+        "week-17-digital-exclusion",
+        "week-17-customer-limits",
+        "week-17-customer-sort",
+        "week-17-org-operations",
+        "week-17-org-dependence",
+        "week-17-org-trust",
+        "week-17-org-write",
+        "week-17-stakeholders",
+        "week-17-checkout-tracking",
+        "week-17-robotics-monitoring",
+        "week-17-stakeholder-write",
+        "week-17-balanced-shape",
+        "week-17-reduce-harm",
+        "week-17-recommendation",
+        "week-17-balanced-write",
+        "week-17-reflection"
+      ]
+    }
+  },
+  {
+    "schema": "lp.content.session",
+    "schemaVersion": "0.1.0",
+    "id": "week-15-session",
+    "version": "0.1.0",
+    "metadata": {
+      "title": "Week 15 session",
+      "kind": "session",
+      "summary": "One 1.5-hour session on researching emerging technologies within a sector, including sector needs, matching technologies, judging sources and recording evidence.",
+      "sortOrder": 1,
+      "defaultOpen": true,
+      "status": "available"
+    },
+    "relationships": {
+      "week": "week-15",
+      "activities": [
+        "week-15-sector-or-organisation",
+        "week-15-sectors-everyday",
+        "week-15-sectors-industry",
+        "week-15-sort-sectors",
+        "week-15-need-before-tool",
+        "week-15-name-the-need",
+        "week-15-need-or-tool",
+        "week-15-need-scenario",
+        "week-15-match-patterns",
+        "week-15-match-field-tools",
+        "week-15-match-quality",
+        "week-15-match-scenario",
+        "week-15-source-types",
+        "week-15-evidence-or-claim",
+        "week-15-sort-sources",
+        "week-15-source-scenario",
+        "week-15-paraphrase-check",
+        "week-15-write-paraphrase",
+        "week-15-research-record",
+        "week-15-reference-fields",
+        "week-15-investigate-health",
+        "week-15-investigate-retail",
+        "week-15-repair-a-note",
+        "week-15-compare-matches",
+        "week-15-reflection"
+      ]
+    }
   }
 ]

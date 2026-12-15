@@ -24,13 +24,13 @@ describe("L2E package hydration", () => {
     expect(result.valid).toBe(true);
   });
 
-  it("exposes Weeks 1 to 14 for the learner home and week pages", () => {
+  it("exposes Weeks 1 to 17 for the learner home and week pages", () => {
     const weeks = homeWeeksFromPackage(pkg);
     expect(weeks.map((item) => item.label)).toEqual([
-      "Week 1", "Week 2", "Week 3", "Week 4", "Week 5", "Week 6", "Week 7", "Week 8", "Week 9", "Week 10", "Week 11", "Week 12", "Week 13", "Week 14"
+      "Week 1", "Week 2", "Week 3", "Week 4", "Week 5", "Week 6", "Week 7", "Week 8", "Week 9", "Week 10", "Week 11", "Week 12", "Week 13", "Week 14", "Week 15", "Week 16", "Week 17"
     ]);
     expect(weeks.map((item) => item.path)).toEqual([
-      "week-1/", "week-2/", "week-3/", "week-4/", "week-5/", "week-6/", "week-7/", "week-8/", "week-9/", "week-10/", "week-11/", "week-12/", "week-13/", "week-14/"
+      "week-1/", "week-2/", "week-3/", "week-4/", "week-5/", "week-6/", "week-7/", "week-8/", "week-9/", "week-10/", "week-11/", "week-12/", "week-13/", "week-14/", "week-15/", "week-16/", "week-17/"
     ]);
     expect(weeks[0].title).toBe("Introduction to New and Emerging Digital Technologies");
     expect(weeks[1].title).toBe("Internet of Things, RFID, NFC and Wearables");
@@ -46,6 +46,9 @@ describe("L2E package hydration", () => {
     expect(weeks[11].title).toBe("Costs and Drawbacks of Emerging Technologies");
     expect(weeks[12].title).toBe("Risks of Emerging Technologies");
     expect(weeks[13].title).toBe("Legal and Ethical Issues of Emerging Technologies");
+    expect(weeks[14].title).toBe("Researching Emerging Technologies Within a Sector");
+    expect(weeks[15].title).toBe("Emerging Technology Uses Within a Sector");
+    expect(weeks[16].title).toBe("Impacts of Emerging Technologies");
     expect(weeks[0].current).toBe(true);
     const week1 = weekPageFromPackage(pkg, "week-1");
     expect(week1?.sessions.map((item) => item.id)).toEqual(["week-1-session"]);

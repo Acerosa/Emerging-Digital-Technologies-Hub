@@ -393,8 +393,18 @@ describe("L2E shared week visibility", () => {
     });
   });
 
-  it("H6 — Weeks 9 to 14 ship planned and stay locked until publication makes them available", () => {
-    for (const weekId of ["week-9", "week-10", "week-11", "week-12", "week-13", "week-14"] as const) {
+  it("H6 — Weeks 9 to 17 ship planned and stay locked until publication makes them available", () => {
+    for (const weekId of [
+      "week-9",
+      "week-10",
+      "week-11",
+      "week-12",
+      "week-13",
+      "week-14",
+      "week-15",
+      "week-16",
+      "week-17"
+    ] as const) {
       expect(bundled.weeks?.find((week) => week.id === weekId)?.metadata?.status).toBe("planned");
       const live = structuredClone(bundled);
       live.weeks = (live.weeks || []).filter((week) => week.id !== weekId);
@@ -490,6 +500,62 @@ describe("L2E shared week visibility", () => {
       cleanup();
     }
   }, 20000);
+
+  it("I8 — published Weeks 15 to 17 load with formative feedback while staying planned in source", async () => {
+    expect(bundled.weeks?.find((week) => week.id === "week-15")?.metadata?.status).toBe("planned");
+    expect(bundled.weeks?.find((week) => week.id === "week-16")?.metadata?.status).toBe("planned");
+    expect(bundled.weeks?.find((week) => week.id === "week-17")?.metadata?.status).toBe("planned");
+    const live = withWeekStatus(bundled, {
+      "week-15": "available",
+      "week-16": "available",
+      "week-17": "available"
+    });
+    applyLiveCurriculum(live);
+
+    render(<HomePage root="." livePackage={live} />);
+    expect(screen.getByRole("link", { name: "Open Week 15" }).getAttribute("href")).toBe("./week-15/");
+    expect(screen.getByRole("link", { name: "Open Week 16" }).getAttribute("href")).toBe("./week-16/");
+    expect(screen.getByRole("link", { name: "Open Week 17" }).getAttribute("href")).toBe("./week-17/");
+    cleanup();
+
+    for (const [weekId, activityId, wrongOption, feedback] of [
+      [
+        "week-15",
+        "week-15-sector-or-organisation",
+        /One named organisation only, such as a single hospital trust/,
+        /Not quite\. A single trust is an organisation/
+      ],
+      [
+        "week-16",
+        "week-16-starter",
+        /Artificial intelligence is banned in every UK hospital/,
+        /Not quite\. The sentence is weak/
+      ],
+      [
+        "week-17",
+        "week-17-starter",
+        /A self-checkout includes a scanner, a screen and a payment reader/,
+        /Not quite\. Features and purchases describe the tool/
+      ]
+    ] as const) {
+      const { container } = render(<WeekPage weekId={weekId} root=".." pkg={runtimeContentPackage(live)} />);
+      expect(screen.queryByRole("heading", { name: "Week not available yet" })).toBeNull();
+      expect(screen.getByRole("heading", { name: `${weekId.replace("week-", "Week ")} session` })).toBeTruthy();
+      expect(container.querySelectorAll(`[data-lp-activity^='${weekId}-']`).length).toBe(25);
+
+      const article = await waitFor(() => {
+        const node = container.querySelector(`[data-lp-activity="${activityId}"]`);
+        expect(node?.getAttribute("data-lp-bound")).toBe(activityId);
+        return node as HTMLElement;
+      });
+      fireEvent.click(within(article).getAllByRole("radio", { name: wrongOption })[0]);
+      fireEvent.click(within(article).getAllByRole("button", { name: "Check answer" })[0]);
+      await waitFor(() => {
+        expect(within(article).getByText(feedback)).toBeTruthy();
+      });
+      cleanup();
+    }
+  }, 30000);
   it("G — hub isolation: L2E package does not expose Unit 3 week ids", () => {
     expect(bundled.hub?.id).toBe("l2e-exploring-emerging-digital-technologies");
     expect(bundled.weeks?.every((week) => week.id.startsWith("week-"))).toBe(true);
