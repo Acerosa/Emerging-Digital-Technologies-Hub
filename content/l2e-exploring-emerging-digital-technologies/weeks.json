@@ -320,5 +320,74 @@
         "week-14-session"
       ]
     }
+  },
+  {
+    "schema": "lp.content.week",
+    "schemaVersion": "0.1.0",
+    "id": "week-15",
+    "version": "0.1.0",
+    "metadata": {
+      "teachingWeek": 15,
+      "title": "Researching Emerging Technologies Within a Sector",
+      "status": "planned",
+      "professionalPractice": "Research the use of emerging technologies within a sector",
+      "route": "week-15/"
+    },
+    "relationships": {
+      "curriculum": "l2e-exploring-emerging-digital-technologies-curriculum",
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "sessions": [
+        "week-15-session"
+      ]
+    }
+  },
+  {
+    "schema": "lp.content.week",
+    "schemaVersion": "0.1.0",
+    "id": "week-16",
+    "version": "0.1.0",
+    "metadata": {
+      "teachingWeek": 16,
+      "title": "Emerging Technology Uses Within a Sector",
+      "status": "planned",
+      "professionalPractice": "Explain emerging technology uses within a sector",
+      "route": "week-16/"
+    },
+    "relationships": {
+      "curriculum": "l2e-exploring-emerging-digital-technologies-curriculum",
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "sessions": [
+        "week-16-session"
+      ]
+    }
+  },
+  {
+    "schema": "lp.content.week",
+    "schemaVersion": "0.1.0",
+    "id": "week-17",
+    "version": "0.1.0",
+    "metadata": {
+      "teachingWeek": 17,
+      "title": "Impacts of Emerging Technologies",
+      "status": "planned",
+      "professionalPractice": "Explain impacts of emerging technologies and make a balanced recommendation",
+      "route": "week-17/"
+    },
+    "relationships": {
+      "curriculum": "l2e-exploring-emerging-digital-technologies-curriculum",
+      "learningOutcomes": [
+        "lo2"
+      ],
+      "assignment": "formative-practice",
+      "sessions": [
+        "week-17-session"
+      ]
+    }
   }
 ]
