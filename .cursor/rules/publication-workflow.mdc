@@ -1,0 +1,19 @@
+---
+description: Established L2E curriculum publication route — prefer git migrations over ad-hoc Supabase
+globs: content/**/*,scripts/author-week-*.js,docs/publication-workflow.md,supabase/**/*
+alwaysApply: false
+---
+
+# L2E publication workflow
+
+Follow `docs/publication-workflow.md`. Summary:
+
+1. Author locally with `scripts/author-week-N.js`; update the hub package.
+2. Validate locally (`typecheck`, tests, catalogue alignment, learner-bundle).
+3. Add a backend generated fixture + reviewed publish migration (dollar-quote both ends).
+4. Open hub and backend PRs; wait for CI (including backend Database Tests).
+5. After backend merge, apply with `npx supabase db query --remote --yes -f …`.
+6. Use `migration repair` only if history was not recorded after a verified apply.
+7. Verify production read-only; confirm hub Pages after hub merge.
+
+Do **not** request Supabase MCP or production write access for authoring, catalogue generation, or mid-stream audits. Preserve visibility via `preserve_entity_visibility_statuses`. Ship new weeks as `planned`. Never reset production or rewrite student records.
