@@ -57,7 +57,14 @@ declare module "@learning-platform/core" {
     auth: {
       signOut: () => Promise<void>;
       isSignedIn?: () => boolean;
-      subscribe?: (listener: (state: { status: string; session?: { user?: { id?: string } } }) => void) => () => void;
+      getState?: () => {
+        status: string;
+        session?: { user?: { id?: string } };
+      };
+      subscribe?: (listener: (state: {
+        status: string;
+        session?: { user?: { id?: string } };
+      }) => void) => () => void;
     };
     learner: {
       subscribe: (listener: (state: LearnerState) => void) => () => void;
@@ -80,7 +87,7 @@ declare module "@learning-platform/core" {
     enrolment?: unknown;
     features?: unknown;
     flags?: unknown;
-    initialise: () => Promise<unknown>;
+    initialise: () => Promise<{ status?: string }>;
     destroy: () => void;
     curriculum: {
       loadLatest: () => Promise<{

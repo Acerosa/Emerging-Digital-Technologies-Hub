@@ -1,8 +1,17 @@
 declare module "@learning-platform/core/advanced" {
+  /** Minimal client surface hubs rely on after createSupabaseClient. */
+  export type LearningPlatformSupabaseClient = {
+    auth: {
+      getSession: () => Promise<{
+        data: { session: { access_token?: string } | null };
+      }>;
+    };
+  };
+
   export function createSupabaseClient(
     config: { projectUrl: string; publishableKey: string; hubCode: string },
     dependencies?: { createClient?: unknown; client?: unknown; authStorage?: unknown }
-  ): unknown;
+  ): LearningPlatformSupabaseClient;
   export function createAuthStorageKey(projectUrl: string, hubCode: string): string;
   export function createFormativeMarkingService(options?: {
     auth?: { isSignedIn?: () => boolean };
