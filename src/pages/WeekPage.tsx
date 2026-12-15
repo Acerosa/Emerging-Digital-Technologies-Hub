@@ -10,7 +10,6 @@ import {
   applyPracticeResult,
   emptyPracticeProgress,
   isCatalogueReactType,
-  isPracticeCompletionCue,
   questionIdFor,
   type ActivityBlockDocument,
   type ActivityDocument,
@@ -113,6 +112,30 @@ function draftSliceFromState(draft: { responses?: unknown; checked?: unknown } |
   };
 }
 
+/** Rebuild in-hub practice panel state from hydrated draft `checked` flags (no stored marks). */
+export function practiceStateFromCheckedDrafts(
+  activities: ActivityDocument[],
+  drafts: Record<string, { responses?: Record<string, unknown>; checked?: Record<string, boolean> }>
+) {
+  let restored = emptyPracticeProgress();
+  for (const activity of activities) {
+    const checked = drafts[activity.id]?.checked || {};
+    const responses = drafts[activity.id]?.responses || {};
+    for (const block of activity.blocks || []) {
+      if (!isCompletableReactBlock(block as ActivityBlockDocument)) continue;
+      const qid = questionIdFor(block as ActivityBlockDocument);
+      if (!checked[qid]) continue;
+      restored = applyPracticeResult(restored, qid, {
+        completed: true,
+        correct: null,
+        attempts: 1,
+        responses: responses[qid]
+      });
+    }
+  }
+  return restored;
+}
+
 function sameDraftSlice(
   current: { responses: Record<string, unknown>; checked: Record<string, boolean> } | undefined,
   next: { responses: Record<string, unknown>; checked: Record<string, boolean> }
@@ -159,6 +182,8 @@ export function WeekPage({
 }) {
   const mountRef = useRef<HTMLDivElement>(null);
   const dismissedRef = useRef(false);
+  /** True once the learner Checks in this page session — do not clobber with hydrate. */
+  const liveProgressRef = useRef(false);
   const progressRef = useRef(emptyPracticeProgress());
   const [practice, setPractice] = useState<PracticeProgressAggregate>(
     aggregatePracticeProgress(emptyPracticeProgress(), { requiredBlocks: 0, scorableTotal: 0 })
@@ -196,6 +221,7 @@ export function WeekPage({
 
   useEffect(() => {
     progressRef.current = emptyPracticeProgress();
+    liveProgressRef.current = false;
     dismissedRef.current = false;
     setPractice(aggregatePracticeProgress(emptyPracticeProgress(), {
       requiredBlocks: requiredTotal,
@@ -208,6 +234,7 @@ export function WeekPage({
     if (!result.completed) return;
     if (!isCompletableReactBlock(block) && !isScorableReactBlock(block)) return;
 
+    liveProgressRef.current = true;
     progressRef.current = applyPracticeResult(progressRef.current, questionIdFor(block), result);
     const aggregate = aggregatePracticeProgress(progressRef.current, {
       requiredBlocks: requiredTotal,
@@ -215,7 +242,9 @@ export function WeekPage({
     });
     setPractice(aggregate);
 
-    if (isPracticeCompletionCue(result, aggregate) && !dismissedRef.current) {
+    // Full required-block coverage only — do not treat Core's early milestone cue
+    // (completedCount >= 2 / scoredItems >= 2) as whole-week completion.
+    if (result.completed && aggregate.complete && !dismissedRef.current) {
       setCompletionOpen(true);
     }
   }, [requiredTotal, scorableTotal]);
@@ -251,13 +280,24 @@ export function WeekPage({
         return [activity.id, { responses: {}, checked: {} }] as const;
       }
     })).then((entries) => {
-      if (!cancelled) setDraftByActivity(Object.fromEntries(entries));
+      if (cancelled) return;
+      const nextDrafts = Object.fromEntries(entries);
+      setDraftByActivity(nextDrafts);
+      // Drafts restore checked work; rebuild the practice panel from those flags.
+      // Do not overwrite Check results already recorded in this page session.
+      if (liveProgressRef.current) return;
+      const restored = practiceStateFromCheckedDrafts(activities, nextDrafts);
+      progressRef.current = restored;
+      setPractice(aggregatePracticeProgress(restored, {
+        requiredBlocks: requiredTotal,
+        scorableTotal
+      }));
     });
     return () => {
       cancelled = true;
       unsubscribers.forEach((unsubscribe) => unsubscribe());
     };
-  }, [content, model, platform, platformState, weekId]);
+  }, [content, model, platform, platformState, requiredTotal, scorableTotal, weekId]);
 
   const sessions = useMemo(() => {
     if (!content || !model) return [];
@@ -381,16 +421,16 @@ export function WeekPage({
           score={summaryScore}
           progress={coverage}
           completed={practiceComplete}
-          message="Check items to update progress. Scores update only when the server returns a mark. Formative practice only."
+          message="Checked items restore after refresh from your saved practice. Marks reappear when you Check again. Formative practice only — not Gateway assignment evidence."
           defaultCollapsed
         />
         <CompletionModal
-          open={completionOpen && practice.completedCount > 0}
-          title="Practice complete"
+          open={completionOpen && practiceComplete}
+          title="Week practice complete"
           badge={weekBadge}
           score={summaryScore}
           progress={coverage}
-          message="Keep practising. This score is formative feedback for this week, not Gateway assignment evidence."
+          message="You have checked every practice item for this week. Keep reviewing if you want. This is formative feedback, not Gateway assignment evidence."
           onClose={closeCompletion}
           onNext={closeCompletion}
           nextLabel="Continue"
