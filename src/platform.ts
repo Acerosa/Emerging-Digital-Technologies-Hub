@@ -1,5 +1,8 @@
 import { createPlatform } from "@learning-platform/core";
-import { createSupabaseClient } from "@learning-platform/core/advanced";
+import {
+  createSupabaseClient,
+  type LearningPlatformSupabaseClient
+} from "@learning-platform/core/advanced";
 import { createClient } from "@supabase/supabase-js";
 import { validateLearnerSafePackage } from "@learning-platform/content";
 import { createAuthGatedFetch } from "./auth-gated-fetch";
@@ -50,7 +53,7 @@ function curriculumAwareFetch(input: RequestInfo | URL, init?: RequestInit) {
 export function createHubPlatform(root: string, createPlatformFn = createPlatform) {
   ensureBundledConfigured();
   // Late-bound client so the auth gate can await getSession during restore.
-  let clientRef: { auth: { getSession: () => Promise<{ data: { session: { access_token?: string } | null } }> } } | null = null;
+  let clientRef: LearningPlatformSupabaseClient | null = null;
   const gatedFetch = createAuthGatedFetch(() => clientRef, curriculumAwareFetch);
 
   const client = createSupabaseClient({
@@ -63,7 +66,7 @@ export function createHubPlatform(root: string, createPlatformFn = createPlatfor
       global: { fetch: gatedFetch }
     })
   });
-  clientRef = client as typeof clientRef;
+  clientRef = client;
 
   const platform = createPlatformFn({
     hubCode: APP_CONFIG.hubId,
@@ -125,11 +128,11 @@ export function createHubPlatform(root: string, createPlatformFn = createPlatfor
   const coreInitialise = platform.initialise.bind(platform);
   async function initialise() {
     const started = Date.now();
-    const snapshot = await coreInitialise();
+    const snapshot: { status?: string } = await coreInitialise();
     await recoverLearnerAfterAuthRestore();
     const auth = platform.auth.getState?.();
     const learner = platform.learner.getState?.();
-    const platformStatus = platform.state.getState?.()?.status || snapshot?.status || null;
+    const platformStatus = platform.state.getState()?.status || snapshot.status || null;
     console.info("L2E_PLATFORM_STARTUP", {
       coreVersion: APP_CONFIG.coreVersion,
       hubCode: APP_CONFIG.hubId,
