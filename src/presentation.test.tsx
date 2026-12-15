@@ -119,7 +119,7 @@ describe("L2E presentation", () => {
     expect(screen.getByRole("heading", { name: "Week 1 session" })).toBeTruthy();
   });
 
-  it("opens CompletionModal with week badge and practice score after classification Check", async () => {
+  it("does not open week-completion modal after a single classification Check", async () => {
     const { container } = render(<WeekPage weekId="week-1" root=".." pkg={content} />);
     const classify = await waitFor(() => {
       const node = container.querySelector('[data-lp-activity="week-1-digital-technology"]');
@@ -127,7 +127,7 @@ describe("L2E presentation", () => {
       return node as HTMLElement;
     });
 
-    expect(screen.queryByRole("dialog", { name: /Practice complete/i })).toBeNull();
+    expect(screen.queryByRole("dialog", { name: /Week practice complete/i })).toBeNull();
 
     const selects = within(classify).getAllByRole("combobox");
     expect(selects.length).toBeGreaterThan(1);
@@ -137,16 +137,11 @@ describe("L2E presentation", () => {
     }
     fireEvent.click(within(classify).getByRole("button", { name: "Check types" }));
 
-    const dialog = await waitFor(() => screen.getByRole("dialog", { name: /Practice complete/i }));
-    expect(within(dialog).getByText(/Week 1:/i)).toBeTruthy();
-    expect(within(dialog).getByText(/practice feedback, not an official mark/i)).toBeTruthy();
-    expect(dialog.querySelector("[data-lp-progress-score]")).toBeTruthy();
-    expect(classify.querySelector("[data-lp-sort-board]")).toBeNull();
-
-    fireEvent.click(within(dialog).getByRole("button", { name: "Continue" }));
     await waitFor(() => {
-      expect(screen.queryByRole("dialog", { name: /Practice complete/i })).toBeNull();
+      expect(within(classify).getByText(/each description now matches|read each description again/i)).toBeTruthy();
     });
+    expect(screen.queryByRole("dialog", { name: /Week practice complete|Practice complete/i })).toBeNull();
+    expect(classify.querySelector("[data-lp-sort-board]")).toBeNull();
   });
 
   it("renders Week 1 single-choice and classification through React, with React reflection", () => {

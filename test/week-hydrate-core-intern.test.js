@@ -126,5 +126,8 @@ test("WeekPage does not start remote hydration until platform identity is ready"
   const source = read("src/pages/WeekPage.tsx");
   assert.match(source, /canHydrateRemote = platformState === "ready" \|\| platformState === "no-assignments"/);
   assert.match(source, /if \(!canHydrateRemote\) return;/);
-  assert.match(source, /\[content, model, platform, platformState, weekId\]/);
+  assert.match(
+    source,
+    /\[content, model, platform, platformState, requiredTotal, scorableTotal, weekId\]/
+  );
 });
