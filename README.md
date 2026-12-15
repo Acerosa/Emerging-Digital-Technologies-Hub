@@ -35,6 +35,13 @@ This hub conforms to Hub Security Baseline v1. Learner bundles exclude authorita
 
 Dependencies use `file:` siblings. CI checks out the same packages at reviewed tags before `npm ci`.
 
+## Publishing teaching content
+
+Additional weeks are published through the established git migration route
+(local authoring → hub package → backend fixture + migration → PRs → CI →
+authorised Supabase CLI apply → verify). See **`docs/publication-workflow.md`**.
+Do not use Supabase MCP for routine content publication.
+
 ## After creation
 
 1. Push to `Acerosa/Emerging-Digital-Technologies-Hub`.
